@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\(''advanced_researcher.py''\\).read\\(\\)\\); print\\(''✅ advanced_researcher.py syntax OK''\\)\")",
+      "Bash(python3 -c \"import py_compile; py_compile.compile\\(''super_researcher.py'', doraise=True\\); print\\(''✅ Syntax OK''\\)\")",
+      "Bash(ls -la /Users/dhruvarora/upstox_algo/*.py /Users/dhruvarora/upstox_algo/*.json)",
+      "Bash(python3 -m py_compile super_executor.py)",
+      "Bash(pip3 list:*)",
+      "Bash(python3 backtest_indicators.py)",
+      "Bash(python3 -c \"import yfinance\")",
+      "Bash(python3 -m pip install yfinance)",
+      "Bash(python3 -m pip install --upgrade pip)",
+      "Bash(python3 -m pip install 'yfinance>=0.2.36,<1.0')",
+      "Bash(python3 -m py_compile super_researcher.py)",
+      "Bash(python3 -m py_compile run_agentic.py)"
+    ]
+  }
+}

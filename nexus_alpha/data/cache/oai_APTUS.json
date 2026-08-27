@@ -1,0 +1,44 @@
+{
+  "symbol": "APTUS",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI overbought, ADX strong, Volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 285.5,
+    "reasoning": "The stock is in a strong uptrend with significant momentum and volume. Buying on breakout ensures entry into a continued rally."
+  },
+  "targets": {
+    "t1": 290.0,
+    "t2": 295.0,
+    "t3": 300.0,
+    "t4_trail": 305.0
+  },
+  "stop_loss_price": 275.0,
+  "intraday_target": 287.0,
+  "eod_prediction": 292.0,
+  "catalysts": [
+    "Strong market rally",
+    "Positive sector sentiment",
+    "High trading volume"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market correction",
+    "Negative sentiment from banking sector"
+  ],
+  "watch_condition": "Monitor for any reversal signals or significant market news.",
+  "analysis": "APTUS is currently exhibiting strong bullish momentum, supported by a high ADX and significant volume surge. Despite overbought conditions, the ongoing bull market suggests that these are signs of strength rather than exhaustion. The risk manager's caution is noted, but the overall market sentiment and technical indicators favor a continuation of the uptrend. Entry on breakout is recommended to capitalize on potential further gains.",
+  "council_debate": {
+    "quant": "APTUS is currently exhibiting strong momentum with an RSI of 76.51, indicating overbought conditions, and a substantial price increase of nearly 2.93% relative to its recent SMA of 20 days. The significant volume surge ratio of 6.10 and strong trend strength (ADX at 71.90) suggest that the bullish momentum could continue in the short term, despite the overbought signal.",
+    "risk_manager": "Given the current BLEED_HARVEST regime, with a VIX of 17.14 indicating moderate volatility and a PCR of 1.0 suggesting a neutral sentiment among options traders, the recent declines in banking stocks like Axis Bank and HDFC Bank, combined with negative sentiment from earnings reports, present a heightened downside risk for the broader market. The concerning performance from Shakti Pumps and the controversies surrounding HDFC Bank further underscore the potential for sustained bearish pressure, warranting caution in investment strategies at this juncture.",
+    "contrarian": "Buying APTUS at the current price of \u20b9283.10 is a risky proposition as the stock is significantly overbought, with an RSI of 76.51 indicating potential for a correction, coupled with a price well above its 20-day simple moving average (SMA) of \u20b9255.07. Furthermore, the relatively high debt-to-equity ratio of 157.02 suggests financial instability, which could pose risks if market conditions shift or economic cycles turn unfavorable."
+  },
+  "_cached_at": 1778220552.785766,
+  "_cache_price": 283.1000061035156,
+  "_cache_vol": 6.10169915148114
+}

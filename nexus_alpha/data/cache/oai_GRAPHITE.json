@@ -1,0 +1,38 @@
+{
+  "symbol": "GRAPHITE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with bullish technicals",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 716.25,
+    "reasoning": "The stock exhibits a strong volume surge at 3.46x average, indicating aggressive institutional buying. The bullish technical indicators, including a positive SuperTrend and VWAP above the current price, suggest a favorable entry point. The broker consensus is a strong buy, and the stock is outperforming the NIFTY, adding to the bullish sentiment."
+  },
+  "targets": {
+    "t1": 746.43,
+    "t2": 776.6,
+    "t3": 806.78,
+    "t4_trail": 836.95
+  },
+  "stop_loss_price": 670.99,
+  "intraday_target": 746.43,
+  "eod_prediction": 776.6,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive broker consensus",
+    "Bullish technical indicators"
+  ],
+  "risk_factors": [
+    "High RSI indicating potential overbought conditions",
+    "Market volatility due to geopolitical tensions"
+  ],
+  "watch_condition": "Monitor for any sudden reversal in volume or technical indicators.",
+  "analysis": "Graphite India Ltd (GRAPHITE) presents a compelling buy opportunity based on a confluence of technical, fundamental, and sentiment indicators. The stock is experiencing a significant volume surge, with 3.46x the average volume, suggesting strong institutional interest. The technical setup is bullish, with the SuperTrend indicator pointing upwards and the VWAP confirming buyer control. The stock's performance relative to the NIFTY is positive, further supporting the bullish case.\n\nFundamentally, the stock has a trailing PE of 42.47 and a forward PE of 15.85, indicating potential earnings growth. The price-to-book ratio of 2.39 is reasonable, and the profit margins are healthy at 12.18%. Despite a high debt-to-equity ratio of 4.57, the strong promoter ownership of 65.34% and institutional ownership of 11.81% provide confidence in the company's governance and future prospects.\n\nBroker research from reputable firms like ICICI Direct and Motilal Oswal supports a strong buy recommendation, with an analyst target price of \u20b9820.33. Recent news and social chatter do not indicate any negative catalysts, and the stock is not currently in a BB Squeeze breakout, suggesting room for further upside.\n\nOverall, the combination of strong volume, bullish technicals, and positive fundamental indicators make GRAPHITE a strong buy candidate in the current market regime.",
+  "_cached_at": 1776743353.651175,
+  "_cache_price": 716.25,
+  "_cache_vol": 3.455768615829521
+}

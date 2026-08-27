@@ -1,0 +1,42 @@
+{
+  "symbol": "CGCL",
+  "action": "WATCH",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.65,
+  "signals_aligned": 3,
+  "momentum_status": "Falling",
+  "indicator_confluence": "Bearish EMA cross, declining OBV, below 20-day SMA",
+  "risk_reward_ratio": 0.8,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 180.5,
+    "reasoning": "Wait for a potential dip to enter at a lower risk point, given the current bearish indicators."
+  },
+  "targets": {
+    "t1": 185.0,
+    "t2": 190.0,
+    "t3": 195.0,
+    "t4_trail": 200.0
+  },
+  "stop_loss_price": 178.0,
+  "intraday_target": 183.5,
+  "eod_prediction": 181.0,
+  "catalysts": [
+    "Potential reversal in market sentiment",
+    "Positive earnings report"
+  ],
+  "risk_factors": [
+    "Continued bearish momentum",
+    "Institutional selling pressure"
+  ],
+  "watch_condition": "Monitor for a breakout above 20-day SMA",
+  "analysis": "Despite the overall bullish market environment, Capri Global Capital Ltd (CGCL) is currently exhibiting bearish technical indicators. The stock is trading below its 20-day SMA, with a bearish EMA cross and declining OBV, suggesting continued downward pressure. Given the current market conditions, it is prudent to watch for a potential dip to enter at a lower risk point. A breakout above the 20-day SMA could signal a reversal, but caution is advised due to the prevailing bearish sentiment.",
+  "council_debate": {
+    "quant": "The current momentum for Capri Global Capital Ltd (CGCL) shows bearish characteristics, with a Relative Strength Index (RSI) of 45.68 indicating a neutral to slightly oversold condition, while the downward MACD histogram and the confirmation of a declining On-Balance Volume (OBV) underline the downside pressure on the stock. Furthermore, the stock is trading below its 20-day Simple Moving Average (SMA) and has a bearish EMA cross, reinforcing the likelihood of continued downward momentum unless a significant reversal occurs.",
+    "risk_manager": "In the current market environment characterized as SIDEWAYS with a VIX of 18.91 and a PCR of 1.0, there are signs of caution as FIIs have reduced their allocations to top bluechip stocks significantly, indicating potential bearish sentiment among institutional investors. Moreover, while some individual stocks have shown positive movements, like BLS International with a robust PAT growth, overall market sentiment remains vulnerable to negative shifts, underscored by the bearish trends in stocks such as Capri Global Capital, which is experiencing downward pressure despite its strong fundamentals.",
+    "contrarian": "Buying Capri Global Capital Ltd (CGCL) at \u20b9182.34 is a poor decision given the strong bearish trend indicators, including the MACD histogram showing negative momentum and the company's recent price action consistently trading below its 20-day simple moving average. Additionally, with recent volatility suggesting cautious investor sentiment and a declining On-Balance Volume (OBV), the stock's technicals indicate a likely continuation of downward pressure, making it a risky investment in the current market environment."
+  },
+  "_cached_at": 1779253732.6693,
+  "_cache_price": 182.33999633789062,
+  "_cache_vol": 4.284670892521519
+}

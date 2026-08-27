@@ -1,0 +1,37 @@
+{
+  "symbol": "ELECON",
+  "action": "SELL",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 5,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Volume surge with overbought RSI and declining volume bars",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 514.3,
+    "reasoning": "The stock is currently overbought with an RSI of 77.8, and the volume surge is not supported by strong bullish catalysts. The declining volume bars indicate a potential reversal."
+  },
+  "targets": {
+    "t1": 490.09,
+    "t2": 465.88,
+    "t3": 441.67,
+    "t4_trail": 417.46
+  },
+  "stop_loss_price": 550.615,
+  "intraday_target": 490.09,
+  "eod_prediction": 465.88,
+  "catalysts": [
+    "Recent acquisition of land for expansion",
+    "Strong broker consensus as a 'Strong Buy'"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Declining volume bars suggesting weakening momentum"
+  ],
+  "watch_condition": "Monitor for any reversal signals or unexpected bullish news catalysts.",
+  "analysis": "**1) Expected Target Price:**\n   - Analyst target price is \u20b9525.5, slightly above the current price, indicating limited upside potential.\n\n**2) Retail Chatter & Institutional News Catalysts:**\n   - No significant recent news catalysts. Social chatter is moderate but lacks strong bullish sentiment.\n\n**3) Volume Buildup:**\n   - Volume is 2.29x average, indicating significant activity, but the declining volume bars suggest weakening momentum.\n\n**4) Stake Increases:**\n   - Institutional ownership is relatively low at 8.96%, with no recent significant stake increases reported.\n\n**5) Broker Research Insights:**\n   - Brokers have a 'Strong Buy' consensus, but this is not supported by current technical indicators.\n\n**6) Fundamental Overview:**\n   - PE ratio is high at 33.9, suggesting overvaluation. ROE is moderate at 15.85%, and the debt-to-equity ratio is concerning at 11.824.\n\n**Conclusion:**\n   - Despite a bullish weekly trend and strong broker consensus, the technical indicators suggest a potential reversal. The stock is overbought with an RSI of 77.8, and the declining volume bars indicate weakening momentum. The lack of strong bullish catalysts and the high PE ratio further support a short position. Immediate entry is recommended with a target of \u20b9490.09 and a stop loss at \u20b9550.615.",
+  "_cached_at": 1777021665.1703382,
+  "_cache_price": 514.2999877929688,
+  "_cache_vol": 2.2934086375020546
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "AWL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Bullish MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 205.5,
+    "reasoning": "The stock is showing strong momentum indicators and is in a bull market rally. Buying on breakout ensures entry at a confirmed upward trend."
+  },
+  "targets": {
+    "t1": 210.0,
+    "t2": 215.0,
+    "t3": 220.0,
+    "t4_trail": 225.0
+  },
+  "stop_loss_price": 198.0,
+  "intraday_target": 207.0,
+  "eod_prediction": 212.0,
+  "catalysts": [
+    "Strong earnings growth",
+    "Bull market rally",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "Potential overbought conditions",
+    "Market volatility",
+    "Sector-specific vulnerabilities"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or negative news impacting the sector.",
+  "analysis": "AWL Agri Business Limited is currently exhibiting strong bullish momentum, supported by a robust ADX and MACD indicators. Despite being in overbought territory, the ongoing bull market rally suggests that overbought conditions may indicate strength rather than exhaustion. The stock's price is above key moving averages, and a volume surge further supports the bullish thesis. However, caution is advised due to potential market volatility and sector-specific risks. A breakout above the current price level would confirm the continuation of the upward trend, making it a suitable entry point for a buy setup.",
+  "council_debate": {
+    "quant": "AWL Agri Business Limited is exhibiting strong momentum indicators, as evidenced by an RSI of 66.66 and a significant volume surge ratio of 10.34, suggesting robust buying interest. With a price that is above both the 20-day SMA and VWAP, coupled with a bullish ADX of 43.28, the stock demonstrates a strong trend upward despite slightly being in an overbought territory.",
+    "risk_manager": "In the current sideways market regime characterized by moderate volatility (VIX at 17.5) and a put-call ratio of 1.0, downside risks remain heightened as prices stabilize without a clear directional trend. Additionally, while some stocks, such as AWL Agri, exhibit bullish signals with strong earnings growth, the overall market signals and mixed news suggest caution, as vulnerabilities may arise from negative breakouts among other stocks and potential overbought conditions in specific sectors.",
+    "contrarian": "Buying AWL Agri Business Limited at the current price of \u20b9204.13 is a poor decision due to its overbought status, with an RSI of 66.66 and stochastic readings indicating potential price exhaustion. Additionally, the stock is trading significantly above its 20-day SMA and close to its upper Bollinger Band, suggesting a high risk of a downward correction as it approaches its recent highs."
+  },
+  "_cached_at": 1777435491.465653,
+  "_cache_price": 204.1300048828125,
+  "_cache_vol": 10.337401092001395
+}

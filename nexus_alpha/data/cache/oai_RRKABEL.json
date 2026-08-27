@@ -1,0 +1,44 @@
+{
+  "symbol": "RR KABEL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI overbought, MACD bullish, OBV rising, ADX strong",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1935.5,
+    "reasoning": "The stock is in a powerful bull rally, and overbought conditions indicate extreme strength. Buying on breakout aligns with the current market momentum."
+  },
+  "targets": {
+    "t1": 1970.0,
+    "t2": 2000.0,
+    "t3": 2050.0,
+    "t4_trail": 2100.0
+  },
+  "stop_loss_price": 1890.0,
+  "intraday_target": 1950.0,
+  "eod_prediction": 1980.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Market correction",
+    "High volatility",
+    "Unexpected negative news"
+  ],
+  "watch_condition": "Monitor for sustained volume above average to confirm breakout strength.",
+  "analysis": "Despite overbought indicators, the current bull market suggests that these conditions reflect strong momentum rather than imminent reversal. The stock's alignment with key bullish indicators and the broader market rally supports a buy decision on breakout.",
+  "council_debate": {
+    "quant": "The momentum for RR KABEL is currently strong, as indicated by a high ADX of 47.01 and an RSI above 80, signaling overbought conditions and potential for a pullback, despite the price being significantly above the 20 SMA and VWAP. Additionally, the bullish trend is supported by a 2.35x volume surge ratio, although caution is warranted due to declining volume health relative to the 10-bar average.",
+    "risk_manager": "Despite the recent bullish momentum in small and midcaps, the current sideways market regime, coupled with RR Kabel exhibiting overbought conditions and a strong sell signal, suggests potential for a price correction. With the VIX at 17.18 and a put-call ratio of 1.0, downside risk appears heightened, warranting caution for investors considering entry or holding positions in overextended stocks like RR Kabel.",
+    "contrarian": "Buying R R KABEL LIMITED at the current price of \u20b91925.20 is risky due to its overbought technical indicators, including an RSI of 80.91, suggesting that the asset is ripe for a price correction. Additionally, the stock is trading significantly above its 20-day simple moving average (SMA) and near its upper Bollinger Band, indicating a potential pullback as market momentum may be exhausted at these elevated levels."
+  },
+  "_cached_at": 1778225393.116211,
+  "_cache_price": 1925.199951171875,
+  "_cache_vol": 2.348306129447418
+}

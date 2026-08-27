@@ -1,0 +1,44 @@
+{
+  "symbol": "CRAFTSMAN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, Volume Surge, ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 9115.5,
+    "reasoning": "The stock is in a strong uptrend with significant volume and momentum indicators supporting a breakout strategy."
+  },
+  "targets": {
+    "t1": 9200,
+    "t2": 9300,
+    "t3": 9450,
+    "t4_trail": 9600
+  },
+  "stop_loss_price": 8950,
+  "intraday_target": 9150,
+  "eod_prediction": 9250,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive industry outlook",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential profit-taking",
+    "Market sentiment shift",
+    "Global economic uncertainties"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or exhaustion in buying momentum.",
+  "analysis": "CRAFTSMAN is exhibiting strong bullish momentum, supported by high RSI and volume surge, indicating a potential breakout. Despite overbought conditions, the current bull market environment suggests that these are signs of strength rather than exhaustion. The ADX confirms a strong trend, and the stock's performance above key moving averages supports a buy strategy on breakout. However, caution is advised with a well-placed stop loss to mitigate potential downside risks.",
+  "council_debate": {
+    "quant": "CRAFTSMAN has shown strong momentum indicators with a high RSI of 81.83, indicating it is overbought, paired with a notable volume surge of 63.59%, which suggests substantial market interest driving the current price above both its 20-day SMA and VWAP. The ADX value of 56.47 confirms a strong trend, yet caution is warranted due to potential sell signals from the overextended momentum readings and exhaustion indicators.",
+    "risk_manager": "In the current sideways market regime, where the VIX stands at 17.18 and the put-call ratio is at 1.0, investor sentiment appears neutral, indicating a balance between calls and puts. However, the substantial bullish momentum seen in small- and mid-cap stocks like Craftsman Automation, despite overbought conditions, suggests potential downside risks if profit-taking occurs or if negative market sentiment develops, as indicated by signs of exhaustion in buying momentum.",
+    "contrarian": "Buying CRAFTSMAN at \u20b99111.5 is a terrible idea given its overbought conditions, with a staggering RSI of 81.83 and MFI nearing 99, suggesting a high probability of a sharp correction. Additionally, the stock is significantly above its 20-day moving average (17.69%), and with a trailing P/E ratio of 56.70, the valuation appears unsustainably stretched, increasing the risk of a substantial pullback as market sentiment shifts."
+  },
+  "_cached_at": 1778225697.961828,
+  "_cache_price": 9111.5,
+  "_cache_vol": 63.59027717794444
+}

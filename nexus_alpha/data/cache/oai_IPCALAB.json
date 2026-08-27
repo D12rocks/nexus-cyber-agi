@@ -1,0 +1,44 @@
+{
+  "symbol": "IPCALAB",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong bullish momentum with overbought conditions",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1665.0,
+    "reasoning": "The stock is in a strong bullish trend with potential for further upside despite overbought conditions. Buying on breakout aligns with the current market rally."
+  },
+  "targets": {
+    "t1": 1700.0,
+    "t2": 1725.0,
+    "t3": 1750.0,
+    "t4_trail": 1775.0
+  },
+  "stop_loss_price": 1620.0,
+  "intraday_target": 1680.0,
+  "eod_prediction": 1695.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "Volume decline",
+    "High debt-to-equity ratio"
+  ],
+  "watch_condition": "Monitor for sustained breakout above \u20b91665.00",
+  "analysis": "Despite the overbought RSI and declining volume, the strong bullish momentum and overall market rally suggest a buy opportunity on breakout. The risk is mitigated by setting a stop loss and targeting incremental gains.",
+  "council_debate": {
+    "quant": "The current momentum for IPCA Laboratories Ltd (IPCALAB) is characterized by a strong bullish trend, as indicated by an ADX value of 67.51 and a positive MACD histogram of 12.99, suggesting persistent upward price movement. However, caution is warranted due to the RSI being in the overbought zone at 72.87 and recent volume anomalies indicating a potential decline, as evidenced by three consecutive declining volume bars.",
+    "risk_manager": "In the current sideways market regime, characterized by a relatively stable VIX of 18.9 and a PCR of 1.0, downside risk remains elevated, particularly in light of foreign institutional investors significantly reducing their allocations in India's top blue-chip stocks, which may signal waning confidence. Additionally, stocks like Ipca Laboratories, despite strong momentum and fundamentals, exhibit overbought conditions and potential signs of \"buy exhaustion,\" suggesting that traders should exercise caution and consider positioning for volatility.",
+    "contrarian": "Buying IPCA Laboratories Ltd at the current price of \u20b91658.80 is a poor decision due to its overbought status, indicated by a staggering RSI of 72.87 and stochastics suggesting an impending bearish crossover. Additionally, the significant debt-to-equity ratio of 14.43 raises concerns about financial stability, while the recent slowing volume trends signal a potential lack of buyer conviction, making this a risky investment at this price point."
+  },
+  "_cached_at": 1779253528.196565,
+  "_cache_price": 1658.800048828125,
+  "_cache_vol": 1.3433401208404019
+}

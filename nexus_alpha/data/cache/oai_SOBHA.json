@@ -1,0 +1,44 @@
+{
+  "symbol": "SOBHA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, ADX, OBV all indicate strong momentum",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1450,
+    "reasoning": "The stock is in a strong bull rally with indicators showing sustained momentum. Buying on breakout ensures entry into a confirmed upward trend."
+  },
+  "targets": {
+    "t1": 1480,
+    "t2": 1500,
+    "t3": 1530,
+    "t4_trail": 1550
+  },
+  "stop_loss_price": 1400,
+  "intraday_target": 1465,
+  "eod_prediction": 1475,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "Sector volatility",
+    "Negative macroeconomic news"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91450 with sustained volume",
+  "analysis": "SOBHA Limited is exhibiting strong bullish momentum, supported by key technical indicators such as RSI, MACD, and ADX. Despite the overbought conditions, the current bull market environment suggests that these are signs of strength. The stock is poised for a breakout, and buying at this juncture aligns with the prevailing market trend. However, investors should remain vigilant of potential market corrections and sector-specific risks.",
+  "council_debate": {
+    "quant": "SOBHA Limited shows strong upward momentum, as evidenced by its high Relative Strength Index (RSI) at 67.85 and a robust trend strength indicated by an ADX of 28.09, suggesting sustained buying pressure. Additionally, volume anomalies such as a 1.43 surge ratio and confirmation from On-Balance Volume (OBV) highlight bullish market activity, corroborating the prevailing positive momentum.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 18.37 and a PCR of 1.0, the overall volatility is relatively stable, yet caution is warranted due to potential overbought conditions indicated by various technical indicators, such as Sobha Limited's RSI nearing 68 and strong momentum signals. Furthermore, despite the positive analyst outlook on certain stocks, investor sentiment could be swayed by negative news, such as the decline in RBL Bank shares, which indicates underlying nervousness among investors and poses a risk of sudden market corrections.",
+    "contrarian": "Buying SOBHA Limited at its current price of \u20b91437.40 is a poor decision due to its overbought conditions, as indicated by an RSI of 67.85 and a stochastic indicator in the overbought zone, signaling potential price correction. Additionally, the significant gap above its 20-day simple moving average and the deteriorating volume momentum suggest that any short-term gains may be unsustainable, making this a risky investment in a volatile real estate sector."
+  },
+  "_cached_at": 1777283250.3205152,
+  "_cache_price": 1437.4000244140625,
+  "_cache_vol": 1.430030588349294
+}

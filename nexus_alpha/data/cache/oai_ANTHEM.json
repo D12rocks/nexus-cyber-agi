@@ -1,0 +1,44 @@
+{
+  "symbol": "ANTHEM",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Bullish MACD, Positive OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 805.5,
+    "reasoning": "The stock is in a strong uptrend with a high ADX and positive volume indicators. Despite overbought conditions, the bull market context supports buying on breakouts."
+  },
+  "targets": {
+    "t1": 820.0,
+    "t2": 835.0,
+    "t3": 850.0,
+    "t4_trail": 865.0
+  },
+  "stop_loss_price": 780.0,
+  "intraday_target": 815.0,
+  "eod_prediction": 830.0,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive industry outlook",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "High P/E ratio",
+    "Potential market correction",
+    "FIIs reducing allocations"
+  ],
+  "watch_condition": "Monitor for any reversal signals near the upper Bollinger Band.",
+  "analysis": "ANTHEM Biosciences Ltd is exhibiting strong momentum with a high ADX and positive volume indicators. Despite the overbought conditions, the current bull market environment suggests that these are signs of strength rather than caution. The stock is poised for a breakout, and buying on strength is recommended. However, investors should remain vigilant of potential market corrections and consider setting a stop-loss to manage risk.",
+  "council_debate": {
+    "quant": "ANTHEM Biosciences Ltd exhibits strong momentum, reflected by a high ADX of 46.18 indicating a strong trend, alongside a significant volume surge ratio of 6.88, suggesting increased buying interest. Although the price is above the 20-day SMA, it is approaching the upper Bollinger Band, indicating potential overextension, necessitating cautious monitoring for any signs of reversal or pullback.",
+    "risk_manager": "In the current sideways market regime with a VIX of 18.92 and a PCR of 1.0, the recent news of foreign institutional investors (FIIs) slashing allocations in top blue-chip stocks may signal caution, pointing to potential downside risks for portfolios heavily weighted in these areas. Additionally, with Anthem Biosciences exhibiting a strong price position but accompanied by a bearish consensus signal and elevated macroeconomic concerns, investors should be vigilant of volatility and consider diversifying or hedging against corrections.",
+    "contrarian": "Buying ANTHEM Biosciences Ltd at \u20b9799.70 appears risky due to its overbought conditions, evidenced by an MFI of 80.30, and a trailing P/E ratio of 93.22, which suggests that the stock is significantly overvalued relative to its earnings. Additionally, the bearish signals, such as a strong ADX indicating trend strength and recent bearish news flow, indicate potential downward pressure, making it a poor investment choice at this time."
+  },
+  "_cached_at": 1779253772.136895,
+  "_cache_price": 799.7000122070312,
+  "_cache_vol": 6.882328577761783
+}

@@ -1,0 +1,43 @@
+{
+  "symbol": "AIIL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, OBV uptrend, above 20-day SMA",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 510.5,
+    "reasoning": "The stock is showing strong momentum and is in a bull rally. Buying on breakout aligns with the current market strength."
+  },
+  "targets": {
+    "t1": 525.0,
+    "t2": 540.0,
+    "t3": 555.0,
+    "t4_trail": 570.0
+  },
+  "stop_loss_price": 495.0,
+  "intraday_target": 520.0,
+  "eod_prediction": 530.0,
+  "catalysts": [
+    "Strong momentum indicators",
+    "Bull market conditions",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "High volatility",
+    "Potential pullback from overbought levels"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9510.5",
+  "analysis": "Authum Invest & Infra Ltd (AIIL) is currently exhibiting strong bullish momentum, supported by a high ADX and an upward trend in OBV. Despite the overbought status, the ongoing bull market suggests that overbought conditions may indicate strength rather than a reversal. The stock is trading above its 20-day SMA, and the volume surge ratio supports continued buying interest. Given the market's powerful bull rally, a breakout strategy is recommended, with a focus on buying above \u20b9510.5. The risk-reward ratio is favorable, and the potential for further gains is supported by the current market dynamics.",
+  "council_debate": {
+    "quant": "AUTHUM INVEST & INFRA LTD (AIIL) is currently exhibiting strong momentum, as indicated by a high ADX of 36.46 and an upward trend in the On-Balance Volume (OBV), which is confirming bullish activity. Additionally, the price is significantly above the 20-day simple moving average (SMA) and the volume surge ratio suggests sustained buying interest, reinforcing an optimistic outlook for continued upward movement.",
+    "risk_manager": "In a sideways market with the VIX at 18.73 and a put-call ratio of 1.0, there's a balanced sentiment, suggesting no significant bullish or bearish bias; however, the volatility regime is high. The recent news highlights mixed sentiments, particularly for stocks like PI Industries, which tumbled 7% after disappointing Q4 results, indicating that individual stock performance may pose downside risks amidst overall market stagnation.",
+    "contrarian": "Buying Authum Invest & Infra Ltd (AIIL) at \u20b9508.75 may be a bad idea due to its current overbought status indicated by a high Stochastic reading of 91.35, suggesting a potential price correction is imminent. Additionally, the stock is trading well above its 20-day simple moving average (SMA) and has reached near the upper Bollinger Band, raising concerns about sustainability and the risk of a pullback."
+  },
+  "_cached_at": 1779256028.1198971,
+  "_cache_price": 508.75,
+  "_cache_vol": 1.7858391663939384
+}

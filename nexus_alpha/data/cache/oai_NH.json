@@ -1,0 +1,44 @@
+{
+  "symbol": "NH",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Above 20-day SMA and VWAP, nearing overbought RSI",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1915.0,
+    "reasoning": "The stock is exhibiting strong momentum and is likely to break out further in a bull market."
+  },
+  "targets": {
+    "t1": 1950.0,
+    "t2": 1980.0,
+    "t3": 2020.0,
+    "t4_trail": 2050.0
+  },
+  "stop_loss_price": 1870.0,
+  "intraday_target": 1925.0,
+  "eod_prediction": 1940.0,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive sector outlook",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "Potential market volatility",
+    "Overbought technical indicators",
+    "High P/E ratio"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91915.0",
+  "analysis": "Narayana Hrudayalaya Ltd. is showing strong bullish momentum, trading above key moving averages. Despite overbought conditions, the bull market environment supports further upside potential. A breakout above \u20b91915.0 could lead to significant gains, with targets set at \u20b91950.0 and beyond. However, investors should remain cautious of potential volatility and overvaluation risks.",
+  "council_debate": {
+    "quant": "Narayana Hrudayalaya Ltd. (NH) exhibits bullish momentum indicators with a price of \u20b91908.0, currently trading above its 20-day simple moving average (SMA) and VWAP, indicating strong short-term price momentum. However, the RSI at 64.14 and a stochastic K at 96.30 suggest the stock is nearing overbought territory, which may temporarily cap further upward movement despite the overall positive outlook.",
+    "risk_manager": "In the current sideways market regime, characterized by a VIX of 18.73 and a put-call ratio of 1.0, there is a notable equilibrium in market sentiment, but this also indicates a potential for volatility as traders position themselves for upcoming developments. Given the mixed news flow, particularly with companies like PI Industries experiencing significant declines amidst broader positive movements, the downside risk remains heightened, necessitating vigilance in investment decisions as earnings reports and economic indicators continue to play a critical role.",
+    "contrarian": "Buying Narayana Hrudayalaya Ltd. (NH) at \u20b91908.0 is a risky move given its current overbought conditions, as evidenced by the RSI exceeding 70 and the stock nearing its upper Bollinger Band, indicating a potential price correction. Additionally, the weak trend strength and high trailing P/E ratio suggest that the stock may be overvalued, which could result in diminished returns for investors in the near term."
+  },
+  "_cached_at": 1779256148.317417,
+  "_cache_price": 1908.0,
+  "_cache_vol": 1.3342206814255941
+}

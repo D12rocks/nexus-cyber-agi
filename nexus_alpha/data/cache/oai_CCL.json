@@ -1,0 +1,39 @@
+{
+  "symbol": "CCL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 6,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, SuperTrend up, VWAP above, HMA up",
+  "risk_reward_ratio": 1.53,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 1160.7,
+    "reasoning": "The stock is showing a strong volume breakout with a 2.84x average volume, indicating significant buying interest. The SuperTrend is up, and the VWAP is above, suggesting buyers are in control. Despite the RSI being slightly overbought, the overall technical setup is bullish."
+  },
+  "targets": {
+    "t1": 1203.39,
+    "t2": 1246.09,
+    "t3": 1288.78,
+    "t4_trail": 1331.47
+  },
+  "stop_loss_price": 1096.66,
+  "intraday_target": 1203.39,
+  "eod_prediction": 1246.09,
+  "catalysts": [
+    "Volume surge",
+    "Positive broker consensus",
+    "Institutional stake increase"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Overbought RSI",
+    "Sector volatility"
+  ],
+  "watch_condition": "Monitor for any reversal signals if volume decreases or RSI exceeds 80.",
+  "analysis": "**Volume Surge:** The primary signal is a significant volume increase, 2.84x the average, indicating strong market interest and potential for a breakout. \n\n**Retail Chatter:** There is a noticeable increase in discussions on social platforms, although not directly related to stock performance, it indicates heightened awareness.\n\n**Institutional Stake:** Promoter ownership is high at 49.03%, and institutional ownership is at 24.03%, suggesting confidence from major stakeholders.\n\n**Broker Research:** The consensus from brokers is a 'BUY', with a target price slightly below the current market price, indicating potential for upward revision.\n\n**Fundamentals:** The stock has a high PE ratio of 40.21, which is a concern, but the forward PE of 30.73 suggests expected earnings growth. The debt-to-equity ratio is manageable at 77.989, and profit margins are healthy at 9.21%.\n\n**Technical Indicators:** The SuperTrend is up, and the VWAP is above, confirming a bullish trend. The RSI is slightly overbought at 70.1, but not at extreme levels. The HMA and OBV trends are also up, supporting the bullish case.\n\n**Conclusion:** Given the strong volume breakout, positive technical indicators, and supportive fundamentals, CCL is a BUY with a target range of \u20b91203.39 to \u20b91331.47. The risk-reward ratio is acceptable at 1.53, and the immediate entry is recommended to capitalize on the momentum.",
+  "_cached_at": 1775623263.306985,
+  "_cache_price": 1160.699951171875,
+  "_cache_vol": 2.843135347177619
+}

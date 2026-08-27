@@ -1,0 +1,35 @@
+{
+  "symbol": "IGL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 0,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 154.72,
+    "reasoning": "Current price is below the ATR-based support, indicating potential for a bounce back."
+  },
+  "targets": {
+    "t1": 150.32,
+    "t2": 145.92,
+    "t3": 0,
+    "t4_trail": 0
+  },
+  "stop_loss_price": 158.12,
+  "intraday_target": 150.32,
+  "eod_prediction": 152.0,
+  "catalysts": [],
+  "risk_factors": [
+    "Market volatility",
+    "Sector performance",
+    "Earnings announcements"
+  ],
+  "watch_condition": "Monitor for a breakout above \u20b9158.12 or a drop below \u20b9145.12 for clearer direction.",
+  "analysis": "The volume is significantly higher than average at 4.57x, indicating strong selling pressure. However, the momentum indicators such as RSI and MACD are not confirming a bullish reversal, suggesting that the stock is currently in a fading momentum phase. The lack of bullish signals combined with the current market regime suggests caution.",
+  "_cached_at": 1779256180.458129,
+  "_cache_price": 154.72000122070312,
+  "_cache_vol": 4.566216615305056
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "EMCURE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Rising",
+  "indicator_confluence": "MACD crossover, Positive OBV, High Volume",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1725.0,
+    "reasoning": "The stock is trading near its 52-week high, indicating potential for a breakout in a bull market. The MACD crossover and positive OBV suggest continued upward momentum."
+  },
+  "targets": {
+    "t1": 1750.0,
+    "t2": 1780.0,
+    "t3": 1800.0,
+    "t4_trail": 1820.0
+  },
+  "stop_loss_price": 1690.0,
+  "intraday_target": 1735.0,
+  "eod_prediction": 1745.0,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive earnings report",
+    "Sector-wide bullish sentiment"
+  ],
+  "risk_factors": [
+    "High volatility",
+    "Weak trend strength",
+    "Potential market correction"
+  ],
+  "watch_condition": "Monitor for sustained volume increase and breakout above \u20b91725",
+  "analysis": "Despite the weak trend strength and high volatility, the overall bullish market conditions and positive technical indicators suggest a potential breakout opportunity for EMCURE Pharmaceuticals. The MACD crossover and positive OBV align with the bull rally, making it a favorable buy setup. However, caution is advised due to potential downside risks highlighted by the risk manager and contrarian perspectives.",
+  "council_debate": {
+    "quant": "EMCURE Pharmaceuticals is currently exhibiting strong momentum with an RSI of 64.1 and a confirmation of upward movement as indicated by the On-Balance Volume (OBV) trend, despite the overall trend strength being classified as weak. However, the high volatility regime and a Chaikin oscillator reading of -27,309.81 suggest caution, as the price may experience increased fluctuations in the near term.",
+    "risk_manager": "In the current market context, characterized by a TRENDING_DOWN regime and a VIX of 17.75 indicating moderate volatility, EMCURE Pharmaceuticals presents notable downside risk due to its bearish momentum, as evidenced by its weak trend strength (ADX of 16.39) and recent price decline despite bullish signals from institutional buying and RSI readings above 64. Additionally, the presence of a PCR of 1.0 suggests an equilibrium in options sentiment, which, combined with a high market cap and weak volume signals, indicates potential vulnerability to further downside pressure amidst a broader market correction.",
+    "contrarian": "Buying EMCURE Pharmaceuticals at this price of \u20b91714.40 is risky, as the stock is currently trading near its 52-week high of \u20b91769, suggesting a potential for downside if it fails to maintain momentum. Additionally, bearish indicators such as a deteriorating volume trend and high valuation metrics (with a trailing PE of 37.63) raise concerns about future growth prospects and the sustainability of its current price level."
+  },
+  "_cached_at": 1777521182.328011,
+  "_cache_price": 1714.4000244140625,
+  "_cache_vol": 2.6689945617085713
+}

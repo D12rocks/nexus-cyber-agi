@@ -1,0 +1,35 @@
+{
+  "symbol": "BLUESTARCO",
+  "action": "SKIP",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 0,
+  "momentum_status": "Falling",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 1543.2,
+    "reasoning": "Current market conditions are bearish with conflicting indicators and a high VIX."
+  },
+  "targets": {
+    "t1": 1627.34,
+    "t2": 1711.47,
+    "t3": 1795.61,
+    "t4_trail": 1879.74
+  },
+  "stop_loss_price": 1417,
+  "intraday_target": 1543.2,
+  "eod_prediction": 1500,
+  "catalysts": [],
+  "risk_factors": [
+    "High PE ratio indicating overvaluation",
+    "Weak sector performance",
+    "High volatility in the market"
+  ],
+  "watch_condition": "Monitor for bullish signals and volume increase",
+  "analysis": "The stock is currently in a downtrend with weak bullish signals and high volatility. Given the current market regime and indicators, it is advisable to skip this trade.",
+  "_cached_at": 1775456776.380773,
+  "_cache_price": 1543.199951171875,
+  "_cache_vol": 3.073564350442766
+}

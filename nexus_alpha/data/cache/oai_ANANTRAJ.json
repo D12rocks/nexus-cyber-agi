@@ -1,0 +1,37 @@
+{
+  "symbol": "ANANTRAJ",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 2,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Mixed signals with some bullish indicators but overall trend is down",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 444.25,
+    "reasoning": "Current price is at a critical level with potential for a bounce if volume increases."
+  },
+  "targets": {
+    "t1": 468.29,
+    "t2": 492.33,
+    "t3": 516.37,
+    "t4_trail": 540.41
+  },
+  "stop_loss_price": 408.19,
+  "intraday_target": 468.29,
+  "eod_prediction": 444.25,
+  "catalysts": [
+    "Market sentiment shift",
+    "Sector recovery signs"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Overall market downtrend"
+  ],
+  "watch_condition": "Monitor for volume increase and bullish confirmation",
+  "analysis": "The stock shows mixed signals with a bullish MACD cross but is in a downtrend overall. Watch for volume to increase above 1.5x for a potential entry.",
+  "_cached_at": 1775118362.4178429,
+  "_cache_price": 444.25,
+  "_cache_vol": 1.3560242974427128
+}

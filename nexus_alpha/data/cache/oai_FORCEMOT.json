@@ -1,0 +1,37 @@
+{
+  "symbol": "FORCEMOT",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.4,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 20350,
+    "reasoning": "Current price is near the ideal entry point, but the overall market trend is down, suggesting caution."
+  },
+  "targets": {
+    "t1": 21495.5,
+    "t2": 22641,
+    "t3": 23786.5,
+    "t4_trail": 24932
+  },
+  "stop_loss_price": 18631.75,
+  "intraday_target": 21495.5,
+  "eod_prediction": 20350,
+  "catalysts": [
+    "Potential recovery in consumer demand",
+    "Improvement in market sentiment"
+  ],
+  "risk_factors": [
+    "Overall market downtrend",
+    "High VIX indicating volatility"
+  ],
+  "watch_condition": "Monitor for bullish signals or a reversal pattern",
+  "analysis": "FORCEMOT shows some bullish divergence in volume but lacks strong momentum indicators. Given the current market conditions, it is advisable to watch for a better entry point.",
+  "_cached_at": 1775545332.805426,
+  "_cache_price": 20350.0,
+  "_cache_vol": 1.832973203547716
+}

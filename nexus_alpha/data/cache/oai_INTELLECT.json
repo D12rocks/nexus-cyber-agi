@@ -1,0 +1,44 @@
+{
+  "symbol": "INTELLECT",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 5,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, EMA9, VAMA, OBV aligned",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 805.0,
+    "reasoning": "The stock is in a strong upward trend with aligned indicators and a bullish market environment. Buying on breakout capitalizes on momentum."
+  },
+  "targets": {
+    "t1": 820.0,
+    "t2": 835.0,
+    "t3": 850.0,
+    "t4_trail": 860.0
+  },
+  "stop_loss_price": 780.0,
+  "intraday_target": 815.0,
+  "eod_prediction": 825.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility",
+    "Sector-specific risks"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9805.0 with sustained volume.",
+  "analysis": "INTELLECT DESIGN ARENA is exhibiting strong bullish momentum, supported by aligned technical indicators and a favorable market environment. Despite the overbought conditions, the current bull rally suggests that buying on breakouts can be profitable. The stock's momentum is accelerating, and the risk-reward ratio is favorable for a buy setup. However, investors should remain cautious of potential volatility and sector-specific risks.",
+  "council_debate": {
+    "quant": "INTELLECT DESIGN ARENA exhibits strong momentum characteristics, as indicated by a bullish Relative Strength Index (RSI) of 70.59 and a rising Average Directional Index (ADX) of 33.08, signaling a robust upward trend. Additionally, with significant volume surge ratios (1.94) and a confirmed rising On-Balance Volume (OBV), the stock demonstrates healthy demand and strong buying interest, reinforcing the momentum outlook.",
+    "risk_manager": "In a sideways market characterized by a VIX of 17.18 and a Put-Call Ratio (PCR) of 1.0, the stability suggests caution for investors as external shocks could still trigger volatility. Recent stock news indicates mixed performances, such as declines in major bank stocks while tech firms like Intellect Design Arena experience upward momentum, highlighting the importance of selective exposure and risk management in portfolio strategies.",
+    "contrarian": "Buying INTELLECT at \u20b9799.0 is a poor decision given its current overbought condition, as indicated by a high RSI of 70.59 and stochastic readings in the overbought zone, suggesting a likely price correction ahead. Additionally, the significant market cap and high debt-to-equity ratio of 3.007 raise concerns about its financial stability, especially in a potentially volatile sector, making it a risky investment at this price point."
+  },
+  "_cached_at": 1778225339.138656,
+  "_cache_price": 799.0,
+  "_cache_vol": 1.9444713838829817
+}

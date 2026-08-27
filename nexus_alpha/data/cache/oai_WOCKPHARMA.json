@@ -1,0 +1,44 @@
+{
+  "symbol": "WOCKPHARMA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Bullish MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1635.0,
+    "reasoning": "The stock is showing strong momentum with a high ADX and bullish MACD crossover. The volume surge and OBV accumulation suggest continued buying interest. In a bull market, overbought conditions can indicate strength, making it a good candidate for a breakout buy."
+  },
+  "targets": {
+    "t1": 1680.0,
+    "t2": 1725.0,
+    "t3": 1780.0,
+    "t4_trail": 1860.0
+  },
+  "stop_loss_price": 1590.0,
+  "intraday_target": 1650.0,
+  "eod_prediction": 1675.0,
+  "catalysts": [
+    "Strong pharmaceutical sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "High RSI indicating overbought conditions",
+    "Global economic uncertainties"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91635.0 with sustained volume.",
+  "analysis": "WOCKPHARMA is exhibiting strong bullish momentum with a high ADX and bullish MACD crossover. The volume surge and OBV accumulation indicate strong buying interest. Despite the high RSI, in a bull market, this can signal strength. The stock is approaching a breakout level, making it a good candidate for a buy setup. However, caution is advised due to potential market corrections and global economic uncertainties.",
+  "council_debate": {
+    "quant": "WOCKHARDT LIMITED (WOCKPHARMA) exhibits strong momentum as indicated by its high ADX of 59.25, coupled with a bullish MACD crossover and a robust RSI of 65.31, suggesting sustained upward price movement. Additionally, the significant volume surge ratio of 2.44 and a confirming accumulation in the On-Balance Volume (OBV) further reinforce the momentum, indicating strong buying interest and potential for continued price appreciation.",
+    "risk_manager": "The current market context reflects a SIDEWAYS regime with increasing caution, highlighted by significant foreign institutional investors (FIIs) cutting their allocations to India's top bluechip stocks amid a sharp decline in the Sensex and Nifty indices. With a VIX at 19.34 and a put-call ratio (PCR) at 1.0, this suggests a balanced sentiment but raises concerns; the downturn in bluechips may be a leading indicator of potential weakness, posing downside risks to portfolios reliant on thematic or high-beta stocks.",
+    "contrarian": "Buying Wockhardt Limited (WOCKPHARMA) at its current price of \u20b91631.0 is a poor decision given its high relative strength index (RSI) of 65.3, indicating that the stock is in the overbought territory and may be due for a correction. Additionally, the stock is approaching its 52-week high of \u20b91868.8, raising the risk of a price pullback and suggesting a lack of significant upside potential in the near term."
+  },
+  "_cached_at": 1779251288.736243,
+  "_cache_price": 1631.0,
+  "_cache_vol": 2.441603256338698
+}

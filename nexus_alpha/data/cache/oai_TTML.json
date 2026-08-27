@@ -1,0 +1,38 @@
+{
+  "symbol": "TTML",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 6,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, RSI in sweet spot, VWAP above, SuperTrend UP",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 44.3,
+    "reasoning": "The stock exhibits a strong volume surge, indicating institutional interest, and aligns with bullish technical indicators such as VWAP above and SuperTrend UP. The RSI is in the sweet spot, suggesting potential for further upside."
+  },
+  "targets": {
+    "t1": 47.05,
+    "t2": 49.81,
+    "t3": 52.56,
+    "t4_trail": 55.32
+  },
+  "stop_loss_price": 40.17,
+  "intraday_target": 47.05,
+  "eod_prediction": 49.81,
+  "catalysts": [
+    "Strong volume surge indicating institutional buying",
+    "Positive technical indicators",
+    "Sectoral strength in communication services"
+  ],
+  "risk_factors": [
+    "High MFI indicating overbought conditions",
+    "Lack of recent broker upgrades or target price consensus"
+  ],
+  "watch_condition": "Monitor for any sudden reversal in volume or technical indicators.",
+  "analysis": "**Volume Surge & Institutional Interest:**\n- TTML has experienced a significant volume surge at 2.56x the average, suggesting aggressive institutional buying.\n- The stock's relative strength against NIFTY over the past 5 days further supports the bullish sentiment.\n\n**Technical Indicators:**\n- The stock is trading above the VWAP, indicating buyers are in control.\n- SuperTrend is UP, and ADX at 34.6 suggests a strong trend.\n- RSI at 63.3 is within the optimal range, allowing room for further upside.\n\n**Fundamental Overview:**\n- Promoter ownership is high at 74.36%, indicating confidence in the company's prospects.\n- Despite a negative price-to-book ratio, the stock's recent performance and volume suggest a potential turnaround.\n\n**Broker Research & News:**\n- While there is no recent broker consensus or target price, the stock's inclusion in multiple broker platforms indicates interest.\n- Recent news highlights the stock's significant past performance, adding to its appeal.\n\n**Risk Factors:**\n- The MFI is high at 88, indicating overbought conditions, which could lead to a pullback.\n- Lack of recent stake increases by mutual funds or institutional investors could be a concern.\n\n**Conclusion:**\nGiven the strong volume signals, bullish technical indicators, and sectoral strength, TTML presents a compelling buy opportunity. However, investors should remain cautious of potential overbought conditions and monitor for any changes in volume or technical trends.",
+  "_cached_at": 1776703197.197918,
+  "_cache_price": 44.29999923706055,
+  "_cache_vol": 2.560513350771625
+}

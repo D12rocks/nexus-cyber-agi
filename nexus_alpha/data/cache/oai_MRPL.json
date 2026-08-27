@@ -1,0 +1,44 @@
+{
+  "symbol": "MRPL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, RSI nearing bullish reversal, bullish weekly trend",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 170.5,
+    "reasoning": "Buying on breakout above resistance aligns with bullish market conditions and volume surge."
+  },
+  "targets": {
+    "t1": 175.0,
+    "t2": 180.0,
+    "t3": 185.0,
+    "t4_trail": 190.0
+  },
+  "stop_loss_price": 165.0,
+  "intraday_target": 172.0,
+  "eod_prediction": 178.0,
+  "catalysts": [
+    "Bull market rally",
+    "Volume surge",
+    "Potential reversal signals"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Recent price drop below support",
+    "Analyst sell recommendations"
+  ],
+  "watch_condition": "Monitor for breakout above 170.5 with sustained volume",
+  "analysis": "MRPL is showing signs of potential reversal with a volume surge and a bullish weekly trend. Despite its current price below the 20-day SMA, the broader bull market rally and the stock's rising momentum suggest a buying opportunity on a breakout above resistance levels. The risk is mitigated by the overall market conditions, though caution is advised due to the company's financial health and recent price weakness.",
+  "council_debate": {
+    "quant": "MRPL exhibits a moderate upward momentum as indicated by its volume surge with a 5.42 ratio, suggesting increased buyer interest despite recent price weakness relative to the 20-day simple moving average (SMA). The present Relative Strength Index (RSI) of 44.37, along with a bullish weekly trend, indicates potential for a reversal if it can regain momentum above key resistance levels.",
+    "risk_manager": "In the current sideways market regime, with a relatively low VIX at 17.04 and a PCR of 1.0 indicating a balanced sentiment, the downside risks for stocks like MRPL are tempered, yet vulnerabilities remain due to its recent price drop below key support levels and a supertrend showing a downward direction. Additionally, while recent corporate earnings reports reveal mixed performance across sectors, the general lack of bullish momentum and rising concerns from various analysts suggest that potential for significant declines could emerge if broader market conditions shift or specific stock fundamentals deteriorate further.",
+    "contrarian": "Buying MRPL at \u20b9166.67 is a risky proposition given its current price is below the 20-day simple moving average of \u20b9172.44, indicating a potential downtrend. Additionally, with analyst recommendations to sell and a significant debt-to-equity ratio of 108.06, the company's financial health appears precarious, making it an unfavorable investment choice at this moment."
+  },
+  "_cached_at": 1778218036.4331038,
+  "_cache_price": 166.6699981689453,
+  "_cache_vol": 5.42497393114764
+}

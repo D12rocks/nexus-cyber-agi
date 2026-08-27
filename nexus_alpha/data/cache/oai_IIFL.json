@@ -1,0 +1,44 @@
+{
+  "symbol": "IIFLFIN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "MACD crossover, volume surge, OBV rising",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 465.0,
+    "reasoning": "The stock is showing strong momentum indicators and is trading above key moving averages, suggesting a breakout potential."
+  },
+  "targets": {
+    "t1": 475.0,
+    "t2": 485.0,
+    "t3": 495.0,
+    "t4_trail": 505.0
+  },
+  "stop_loss_price": 450.0,
+  "intraday_target": 470.0,
+  "eod_prediction": 480.0,
+  "catalysts": [
+    "Strong earnings report",
+    "Bull market rally",
+    "Positive sector outlook"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Market volatility",
+    "Macroeconomic uncertainties"
+  ],
+  "watch_condition": "Monitor for sustained volume above average",
+  "analysis": "IIFL Finance Limited is currently exhibiting strong bullish momentum with a MACD crossover and significant volume surge, indicating robust buying interest. Despite the high debt-to-equity ratio, the broader bull market and positive earnings report provide a favorable backdrop for potential gains. The stock is trading above its EMA and SMA, suggesting further upside potential. However, investors should remain cautious of market volatility and macroeconomic factors that could impact performance.",
+  "council_debate": {
+    "quant": "IIFL Finance Limited is currently exhibiting positive momentum, evidenced by its bullish MACD crossover, confirming upward trends alongside a significant volume surge ratio of 7.57, indicating strong buying interest. Additionally, with an RSI of 51.39 and a healthy volume trend, the stock appears poised for potential upward movement, particularly as it trades above its EMA and SMA averages.",
+    "risk_manager": "In the current downward trending market characterized by a VIX of 18.5 and a put-call ratio of 1.0, investors should be cautious, as this suggests heightened volatility and potential bearish sentiment. Despite individual stock surges like IIFL Finance following strong earnings, broader market trends and macroeconomic factors may expose significant downside risks.",
+    "contrarian": "Buying IIFL Finance Limited at the current price of \u20b9459.40 is risky given its high debt-to-equity ratio of 401.13, indicating potential financial instability and over-leverage in a volatile market. Additionally, the stock's trend strength is classified as weak, suggesting that any upward price momentum may lack sustainability, making it a precarious investment at this time."
+  },
+  "_cached_at": 1777536185.134431,
+  "_cache_price": 459.3999938964844,
+  "_cache_vol": 7.569373675548858
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "RADICO",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 3600,
+    "reasoning": "The stock is in a strong bullish trend with momentum indicators supporting a breakout strategy. Despite being overbought, the bull market context suggests further upside potential."
+  },
+  "targets": {
+    "t1": 3650,
+    "t2": 3700,
+    "t3": 3750,
+    "t4_trail": 3800
+  },
+  "stop_loss_price": 3500,
+  "intraday_target": 3625,
+  "eod_prediction": 3680,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive industry news",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "High P/E ratio",
+    "Potential market volatility",
+    "Profit-taking"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b93600 with sustained volume.",
+  "analysis": "Radico Khaitan Ltd is exhibiting strong bullish momentum, supported by key indicators such as ADX and OBV. Despite the high RSI, the current bull market environment suggests that overbought conditions may lead to further price acceleration. The stock is poised for a breakout, and a buy setup is recommended with a focus on breakout levels and risk management.",
+  "council_debate": {
+    "quant": "The momentum indicators for RADICO KHAITAN LTD show a strong bullish trend, supported by an ADX of 30.7 indicating robust trend strength and a positive OBV confirming upward price movement. However, the RSI at 70 suggests the stock is approaching overbought territory, necessitating caution as it may experience a pullback or consolidation period.",
+    "risk_manager": "In the current sideways market with a VIX of 18.73 and a put-call ratio of 1.0, there is an elevated risk of volatility as investor sentiment reflects indecision and caution. Particularly for stocks like Radico Khaitan, which recently experienced a slight decline despite bullish indicators, potential downside risk could arise from profit-taking or shifts in market sentiment that may be triggered by upcoming earnings reports or broader economic news.",
+    "contrarian": "Buying Radico Khaitan Ltd (RADICO) at \u20b93586 is a risky proposition given its high trailing P/E ratio of 79.36, suggesting that the stock is overvalued relative to its earnings potential. Additionally, with an RSI of 70.29 indicating it is near overbought territory and the MACD histogram showing negative momentum, there is a strong likelihood of a price correction in the near future."
+  },
+  "_cached_at": 1779256106.825088,
+  "_cache_price": 3586.0,
+  "_cache_vol": 1.3452341314108713
+}

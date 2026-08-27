@@ -1,0 +1,132 @@
+import upstox_client
+import os
+import json
+from datetime import datetime
+from dotenv import load_dotenv
+
+class UpstoxManager:
+    def __init__(self, access_token=None):
+        load_dotenv(override=True)
+        self.api_key = os.getenv("UPSTOX_API_KEY")
+        self.api_secret = os.getenv("UPSTOX_API_SECRET")
+        self.access_token = access_token or self._load_token()
+        
+        # Initialize APIs
+        self.config = upstox_client.Configuration()
+        self.config.access_token = self.access_token
+        self.api_instance = upstox_client.ApiClient(self.config)
+        
+        self.order_api = upstox_client.OrderApi(self.api_instance)
+        self.user_api = upstox_client.UserApi(self.api_instance)
+        self.market_api = upstox_client.MarketQuoteApi(self.api_instance)
+        self.history_api = upstox_client.HistoryApi(self.api_instance)
+        self.portfolio_api = upstox_client.PortfolioApi(self.api_instance)
+
+        # Load Instrument Master for lookups
+        self.instruments = {}
+        try:
+            csv_path = os.path.join(os.path.dirname(__file__), "nse_instruments.csv")
+            if os.path.exists(csv_path):
+                import pandas as pd
+                df = pd.read_csv(csv_path)
+                self.instruments = dict(zip(df['tradingsymbol'], df['instrument_key']))
+        except Exception as e:
+            print(f"Error loading instruments: {e}")
+
+    def _get_instrument_key(self, symbol, exchange="NSE_EQ"):
+        if "|" in symbol: return symbol
+        return self.instruments.get(symbol)
+
+    def _load_token(self):
+        token_paths = ["access_token.txt", "nexus_alpha/access_token.txt", "../access_token.txt"]
+        for path in token_paths:
+            if os.path.exists(path):
+                with open(path, "r") as f:
+                    return f.read().strip()
+        return os.getenv("ACCESS_TOKEN")
+
+    def get_funds(self):
+        try:
+            api_response = self.user_api.get_user_fund_margin("2.0")
+            if api_response.status == "success":
+                data = api_response.data
+                
+                # 1. Try any possible path to get to available_margin
+                try:
+                    # Check if it's an object with .equity
+                    if hasattr(data, 'equity'):
+                        eq = data.equity
+                        if hasattr(eq, 'available_margin'):
+                            return float(eq.available_margin)
+                        if isinstance(eq, dict):
+                            return float(eq.get('available_margin', 0.0))
+                    
+                    # Check if it's a dict with ['equity']
+                    if isinstance(data, dict) or hasattr(data, '__getitem__'):
+                        eq = data.get('equity') if hasattr(data, 'get') else data['equity']
+                        if isinstance(eq, dict):
+                            return float(eq.get('available_margin', 0.0))
+                        if hasattr(eq, 'available_margin'):
+                            return float(eq.available_margin)
+                except Exception as e:
+                    pass
+
+                # 2. Last resort: just try to string-parse if everything else fails
+            return 0.0
+        except Exception as e:
+            print(f"Error fetching funds: {e}")
+            return 0.0
+
+    def get_ltp(self, symbol, exchange="NSE_EQ"):
+        try:
+            instrument_key = self._get_instrument_key(symbol, exchange)
+            if not instrument_key: return 0.0
+            
+            api_response = self.market_api.ltp(instrument_key, "2.0")
+            if api_response.status == "success":
+                data = api_response.data
+                if not data: return 0.0
+                
+                # Upstox returns keys in varied formats (ISIN vs SYMBOL). 
+                # Since we only request ONE instrument, we just take the first value.
+                first_key = list(data.keys())[0]
+                return float(data[first_key].last_price)
+            return 0.0
+        except Exception as e:
+            print(f"Error fetching LTP for {symbol}: {e}")
+            return 0.0
+
+    def place_order(self, symbol, qty, transaction_type, order_type="MARKET", product="MIS", price=0.0):
+        try:
+            instrument_key = self._get_instrument_key(symbol)
+            if not instrument_key: return {"success": False, "error": f"Instrument {symbol} not found"}
+
+            body = upstox_client.PlaceOrderRequest(
+                quantity=qty,
+                product=product,
+                transaction_type=transaction_type,
+                order_type=order_type,
+                price=price,
+                instrument_token=instrument_key,
+                disclosed_quantity=0,
+                trigger_price=0.0,
+                is_amo=False,
+                validity="DAY"
+            )
+            
+            api_response = self.order_api.place_order(body, "2.0")
+            if api_response.status == "success":
+                return {"success": True, "order_id": api_response.data.order_id}
+            return {"success": False, "error": api_response.status}
+        except Exception as e:
+            return {"success": False, "error": str(e)}
+
+    def get_positions(self):
+        try:
+            api_response = self.portfolio_api.get_positions("2.0")
+            if api_response.status == "success":
+                return api_response.data
+            return []
+        except Exception as e:
+            print(f"Error fetching positions: {e}")
+            return []

@@ -1,0 +1,38 @@
+{
+  "symbol": "ANGELONE",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 5,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Strong bullish signals but overbought conditions",
+  "risk_reward_ratio": 1.4,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 321.46,
+    "reasoning": "Current price is at a high RSI level, indicating potential overbought conditions. Waiting for a dip could provide a better entry point."
+  },
+  "targets": {
+    "t1": 335.47,
+    "t2": 349.49,
+    "t3": 363.5,
+    "t4_trail": 377.51
+  },
+  "stop_loss_price": 300.44,
+  "intraday_target": 335.47,
+  "eod_prediction": 349.49,
+  "catalysts": [
+    "Strong volume confirmation",
+    "Positive sector performance",
+    "Upcoming financial results"
+  ],
+  "risk_factors": [
+    "High RSI indicating potential reversal",
+    "Market volatility due to ranging conditions"
+  ],
+  "watch_condition": "Monitor for a dip or consolidation before entry.",
+  "analysis": "While ANGELONE shows strong bullish signals with significant volume, the high RSI suggests it may be overbought. A watch for a dip or consolidation is recommended before considering a buy.",
+  "_cached_at": 1776675694.809721,
+  "_cache_price": 321.4599914550781,
+  "_cache_vol": 4.847688027320898
+}

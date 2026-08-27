@@ -1,0 +1,42 @@
+{
+  "symbol": "CLEAN",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 2,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Strong momentum indicators but overbought conditions",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 800,
+    "reasoning": "Wait for a pullback to mitigate overbought risks and align with broader market conditions."
+  },
+  "targets": {
+    "t1": 830,
+    "t2": 850,
+    "t3": 870,
+    "t4_trail": 880
+  },
+  "stop_loss_price": 790,
+  "intraday_target": 825,
+  "eod_prediction": 820,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive industry trends"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "Economic news impacting sentiment"
+  ],
+  "watch_condition": "Monitor for a dip to \u20b9800 for a safer entry point.",
+  "analysis": "CLEAN Science & Tech Ltd exhibits strong momentum, but overbought indicators suggest caution. A watchful approach is recommended, waiting for a potential dip to enter at a more favorable price, considering the broader market's sideways movement and potential volatility.",
+  "council_debate": {
+    "quant": "CLEAN Science & Tech Ltd is currently experiencing strong upward momentum, as indicated by a robust ADX of 34.07 and bullish trends in indicators such as RSI (68.49) and MACD, despite being in overbought territory. The significant volume surge ratio of 16.15 and positive On-Balance Volume (OBV) further reinforce this bullish momentum, suggesting the potential for continued price appreciation in the near term.",
+    "risk_manager": "In the current sideways market environment, characterized by a relatively low VIX of 19.71 and a PCR of 1.0, the downside risk remains constrained but could be exacerbated by potential volatility driven by external economic factors and news, as indicated by the recent focus on Nifty's support levels. Despite positive developments in individual stocks like CLEAN Science & Tech, investor caution is warranted due to high RSI levels and overbought conditions, suggesting a possible correction could occur if broader market pressures arise.",
+    "contrarian": "Buying CLEAN Science & Tech Ltd at \u20b9816.75 might be ill-advised due to its overbought status, with an RSI of 68.49 and a Stochastic indicator showing readings in the overbought zone, suggesting that a price correction may be imminent. Additionally, despite recent momentum, the significant decrease in the Chaikin Oscillator indicates underlying weakness in buying pressure, which could imply potential volatility and risk for investors at current price levels."
+  },
+  "_cached_at": 1777136186.950963,
+  "_cache_price": 816.75,
+  "_cache_vol": 16.1480965697925
+}

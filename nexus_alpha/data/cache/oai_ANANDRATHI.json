@@ -1,0 +1,34 @@
+{
+  "symbol": "ANANDRATHI",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 5,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Multiple bullish indicators but high RSI indicates overbought conditions.",
+  "risk_reward_ratio": 1.4,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 3350,
+    "reasoning": "Current price is at a high RSI level, suggesting a potential pullback before a more favorable entry."
+  },
+  "targets": {
+    "t1": 3447.81,
+    "t2": 3545.63,
+    "t3": 3643.44,
+    "t4_trail": 3741.26
+  },
+  "stop_loss_price": 3203.28,
+  "intraday_target": 3447.81,
+  "eod_prediction": 3545.63,
+  "catalysts": [],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Potential market volatility due to ranging regime"
+  ],
+  "watch_condition": "Monitor for a dip or consolidation before considering entry.",
+  "analysis": "The stock shows strong bullish signals with healthy volume, but the RSI indicates it may be overbought. A pullback could provide a better entry point.",
+  "_cached_at": 1775622656.963846,
+  "_cache_price": 3350.0,
+  "_cache_vol": 2.75964746134836
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "SAREGAMA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 365.0,
+    "reasoning": "The stock is in a strong bull rally, and overbought conditions signal strength. A breakout above \u20b9365.00 confirms continuation."
+  },
+  "targets": {
+    "t1": 375.0,
+    "t2": 385.0,
+    "t3": 395.0,
+    "t4_trail": 400.0
+  },
+  "stop_loss_price": 350.0,
+  "intraday_target": 370.0,
+  "eod_prediction": 380.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive industry trends",
+    "Increased media coverage"
+  ],
+  "risk_factors": [
+    "High trailing P/E ratio",
+    "Potential market correction",
+    "Mixed news flow"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9365.00 with sustained volume.",
+  "analysis": "SAREGAMA is exhibiting strong bullish momentum with key indicators aligned. Despite overbought signals, the current bull market environment suggests buying on breakouts is favorable. The stock's position above key moving averages and a bullish MACD histogram supports a continuation of the upward trend. However, caution is advised due to external market pressures and a high P/E ratio.",
+  "council_debate": {
+    "quant": "SAREGAMA exhibits strong momentum indicators, with a relatively high RSI of 64.48 and a bullish MACD histogram of 3.17, indicating upward price momentum and potential continuation of the trend. Furthermore, the stock's price is above key moving averages (EMA9 and EMA21) and strong volume indicators confirm the upward trend, despite being in overbought zones for both the Stochastic and MFI indicators.",
+    "risk_manager": "In a sideways market environment, characterized by a VIX of 17.92 and a put-call ratio of 1.0, the downside risk for SAREGAMA India Limited may be exacerbated by its current overbought indicators, with an RSI of 64.48 and a stochastic reading indicating overbought conditions. Furthermore, the mixed news flow, along with a relatively high trailing P/E ratio of 36.09, suggests caution as external market pressures could trigger a pullback in stock prices despite recent bullish trends.",
+    "contrarian": "Buying Saregama at the current price of \u20b9359.45 seems ill-advised, as the stock is exhibiting overbought signals with an RSI of 64.48 and stochastic readings indicating it is in the overbought zone. Additionally, the market is signaling a bearish sentiment with a recent dip in volume momentum and a consensus score indicating a strong negative outlook, suggesting that further price declines might be imminent."
+  },
+  "_cached_at": 1777368793.9973178,
+  "_cache_price": 359.45001220703125,
+  "_cache_vol": 1.365535960758089
+}

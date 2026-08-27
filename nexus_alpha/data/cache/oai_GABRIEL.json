@@ -1,0 +1,37 @@
+{
+  "symbol": "GABRIEL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 864,
+    "reasoning": "Current price is at a critical level with potential for a bounce if volume remains strong."
+  },
+  "targets": {
+    "t1": 905.91,
+    "t2": 947.82,
+    "t3": 989.73,
+    "t4_trail": 1031.64
+  },
+  "stop_loss_price": 801.13,
+  "intraday_target": 905.91,
+  "eod_prediction": 864,
+  "catalysts": [
+    "Earnings report next week",
+    "Sector recovery signs"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Market volatility due to macroeconomic factors"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "GABRIEL is showing some bullish volume but lacks strong momentum indicators. Given the current downtrend and mixed signals, it's prudent to watch for a clearer entry point.",
+  "_cached_at": 1775448001.686445,
+  "_cache_price": 864.0,
+  "_cache_vol": 2.09861557940025
+}

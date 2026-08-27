@@ -1,0 +1,44 @@
+{
+  "symbol": "JPPOWER",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "ADX, Supertrend, EMA, OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 20.5,
+    "reasoning": "The stock is in a strong bull rally, and buying on breakout above resistance aligns with the current market momentum."
+  },
+  "targets": {
+    "t1": 21.0,
+    "t2": 21.5,
+    "t3": 22.0,
+    "t4_trail": 22.5
+  },
+  "stop_loss_price": 19.5,
+  "intraday_target": 20.8,
+  "eod_prediction": 21.2,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive market sentiment",
+    "Technical breakout"
+  ],
+  "risk_factors": [
+    "High VIX indicating volatility",
+    "Overbought RSI",
+    "Potential negative news impact"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b920.50 with sustained volume.",
+  "analysis": "Despite overbought conditions, the current bull market rally suggests that buying on breakout is a viable strategy. The ADX and Supertrend indicators support continued upward momentum, and the risk-reward ratio is favorable for a breakout trade.",
+  "council_debate": {
+    "quant": "JP Power is exhibiting strong momentum characteristics, as indicated by a high ADX of 51.93 and bullish trends across various indicators, including the MACD histogram and price's position relative to the 20-period SMA. However, the RSI is in the overbought territory at 70.22, suggesting that while current momentum is robust, caution is warranted for potential pullbacks as price approaches resistance levels.",
+    "risk_manager": "In the current sideways market regime, the relatively high VIX of 17.44 suggests increased volatility and uncertainty, amplifying the downside risk for stocks like Jaiprakash Power Ventures, which, despite recent strength, shows signs of overbought conditions with an RSI of 70.22 and a bearish stochastic cross. Coupled with negative news trends and a lack of strong fundamental catalysts, the potential for price corrections remains significant, particularly as market participants react to economic headlines and technical resistance levels.",
+    "contrarian": "Buying Jaiprakash Power Ventures Ltd. (JPPOWER) at \u20b920.20 is ill-advised given that the stock is currently overbought, as indicated by a high RSI of 70, and is trading significantly above its 20-day moving average (SMA). Additionally, with recent bearish signals emerging from Chaikin and stochastic indicators, along with a concerning consensus score, there is a strong likelihood that the stock may soon experience a price correction."
+  },
+  "_cached_at": 1777520142.386275,
+  "_cache_price": 20.200000762939453,
+  "_cache_vol": 1.377017880898199
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "FINCABLES",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, ADX, OBV, Keltner channels",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1150,
+    "reasoning": "The stock is in a strong bullish trend with high momentum indicators. Buying on breakout aligns with the current market rally."
+  },
+  "targets": {
+    "t1": 1180,
+    "t2": 1200,
+    "t3": 1225,
+    "t4_trail": 1250
+  },
+  "stop_loss_price": 1100,
+  "intraday_target": 1170,
+  "eod_prediction": 1190,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "High market volatility",
+    "Overbought conditions",
+    "Sector rotation risk"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91150 with sustained volume.",
+  "analysis": "Finolex Cables Ltd is exhibiting strong bullish momentum, supported by high RSI and ADX readings. Despite being in overbought territory, the current bull market conditions suggest that overbought signals indicate strength rather than weakness. The stock's upward volume and momentum indicators align with a buy setup, especially on a breakout above \u20b91150. However, investors should remain cautious of potential volatility and profit-taking, setting a stop loss at \u20b91100 to manage downside risk.",
+  "council_debate": {
+    "quant": "FINOLEX CABLES LTD (FINCABLES) exhibits strong momentum characteristics, as indicated by a high RSI of 81.74 and an ADX of 73, signaling a robust bullish trend. Additionally, the substantial volume surge ratio of 2.97 and confirmed upward volume on-balance (OBV) further strengthen the thesis that the stock is experiencing significant upward momentum, despite being in the overbought region.",
+    "risk_manager": "In the current sideways market regime, the elevated VIX of 17.18 suggests that volatility could remain a concern, especially given the mixed news flow surrounding stock performance, including significant rallies in small and mid-cap stocks along with profit forecasts that may not translate into strong sales. Furthermore, Finolex Cables, despite its recent price surge and strong momentum indicators, is in an overbought territory with RSI levels above 80, indicating potential downside risk as profit-taking could ensue amidst heightened market uncertainty.",
+    "contrarian": "Buying Finolex Cables Ltd at \u20b91136.5 is a risky proposition as the stock is currently in an overbought condition, indicated by a high RSI of 81.74 and Stochastic reading of 84.06, suggesting a potential price correction is imminent. Additionally, with a market cap of \u20b9173.76 billion and a trailing P/E ratio of 25.53, the valuation appears stretched, leaving investors vulnerable to significant downside potential as the sector's momentum weakens."
+  },
+  "_cached_at": 1778225481.373921,
+  "_cache_price": 1136.5,
+  "_cache_vol": 2.974242533997875
+}

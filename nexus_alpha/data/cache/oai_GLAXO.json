@@ -1,0 +1,37 @@
+{
+  "symbol": "GLAXO",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 0,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 2311.5,
+    "reasoning": "Current market conditions are bearish, and while GLAXO shows some bullish divergence, the lack of strong bullish signals suggests waiting for a clearer entry point."
+  },
+  "targets": {
+    "t1": 2385.37,
+    "t2": 2459.24,
+    "t3": 2533.11,
+    "t4_trail": 2606.99
+  },
+  "stop_loss_price": 2200.69,
+  "intraday_target": 2385.37,
+  "eod_prediction": 2315,
+  "catalysts": [
+    "Earnings report next week",
+    "Sector performance improvement"
+  ],
+  "risk_factors": [
+    "Market volatility due to high VIX",
+    "Potential sector downturn"
+  ],
+  "watch_condition": "Monitor for volume increase and bullish signals",
+  "analysis": "GLAXO is currently in a downtrend with weak bullish signals. The stock is showing some divergence in volume, but the overall market sentiment and lack of strong indicators suggest a cautious approach.",
+  "_cached_at": 1775129769.290695,
+  "_cache_price": 2311.5,
+  "_cache_vol": 1.3637585711547537
+}

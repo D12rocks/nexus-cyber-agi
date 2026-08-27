@@ -1,0 +1,44 @@
+{
+  "symbol": "NLCINDIA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Positive MACD, Positive OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 318.5,
+    "reasoning": "The stock is in a strong bullish trend with high ADX and positive momentum indicators. Despite overbought conditions, the bull market context suggests buying on breakout is optimal."
+  },
+  "targets": {
+    "t1": 325.0,
+    "t2": 332.0,
+    "t3": 340.0,
+    "t4_trail": 345.0
+  },
+  "stop_loss_price": 310.0,
+  "intraday_target": 322.0,
+  "eod_prediction": 328.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Potential profit-taking",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor volume trends for confirmation of breakout",
+  "analysis": "NLC India Limited is exhibiting strong bullish momentum, supported by high ADX and positive MACD. While overbought conditions suggest caution, the current bull market environment favors buying breakouts. The stock's upward trajectory is likely to continue, provided volume trends align with price movements.",
+  "council_debate": {
+    "quant": "NLC India Limited exhibits strong momentum signals, indicated by an RSI of 71.54 and an ADX of 48.28, suggesting a robust bullish trend. However, caution is warranted as key indicators such as the MFI and Stochastic suggest that the stock is currently overbought, which may precede a potential pullback.",
+    "risk_manager": "In the current sideways market regime, the VIX at 18.18 indicates relatively low volatility, while the PCR of 1.0 suggests a balanced sentiment among investors. However, the recent negative news surrounding companies like Edelweiss Financial and the mixed performance of stocks such as NLC India, which despite strong indicators is showing overbought conditions, signal potential downside risks that could lead to profit-taking and increased market volatility.",
+    "contrarian": "Buying NLC India Limited at this price of \u20b9316.20 is risky given its overbought conditions, characterized by a high RSI of 71.54 and an MFI of 89.48, indicating that the stock is likely due for a pullback. Additionally, the lack of strong volume support and the presence of declining volume trends suggest that the current upward momentum may not be sustainable, making it a precarious entry point."
+  },
+  "_cached_at": 1777543440.242295,
+  "_cache_price": 316.20001220703125,
+  "_cache_vol": 1.6521967599902032
+}

@@ -1,0 +1,42 @@
+{
+  "symbol": "CAMS",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 2,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Strong momentum but overbought",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 745.5,
+    "reasoning": "Wait for a pullback to mitigate overbought risks and improve risk-reward ratio."
+  },
+  "targets": {
+    "t1": 780.0,
+    "t2": 800.0,
+    "t3": 820.0,
+    "t4_trail": 830.0
+  },
+  "stop_loss_price": 730.0,
+  "intraday_target": 770.0,
+  "eod_prediction": 765.0,
+  "catalysts": [
+    "Strong corporate earnings",
+    "Positive sector news"
+  ],
+  "risk_factors": [
+    "Regulatory changes",
+    "Market sentiment shift"
+  ],
+  "watch_condition": "Monitor for a dip to the ideal entry point or a breakout above \u20b9770 with volume confirmation.",
+  "analysis": "CAMS is currently exhibiting strong momentum, but overbought indicators suggest caution. The stock's high P/E ratio and potential for a market correction necessitate a watchful approach. Waiting for a dip or a confirmed breakout could provide a better entry point with a favorable risk-reward ratio.",
+  "council_debate": {
+    "quant": "CAMS exhibits strong momentum signals, as indicated by a high ADX of 44.23 and a bullish trend characterized by the Supertrend and confirmation from the On-Balance Volume (OBV), suggesting that price movements are likely to continue in an upward direction. However, the stock is currently reaching overbought levels with an RSI of 68.34 and Stochastic readings indicating potential for corrective pullbacks, necessitating cautious positioning amidst strong buying momentum.",
+    "risk_manager": "In the current market regime characterized by a sideways trend, with a VIX of 19.71 indicating moderate volatility and a put-call ratio (PCR) at 1.0 suggesting balanced sentiment among investors, the potential for downside risks remains heightened, particularly given the overbought signals in key sectors like technology. With news highlighting significant corporate achievements alongside ongoing regulatory shifts, investors need to exercise caution and be vigilant about market reactions, as any failure to maintain support levels could trigger a swift corrective phase.",
+    "contrarian": "Buying CAMS at the current price of \u20b9760.80 is a risky proposition as the stock is showing signs of being overbought, with an RSI of 68.34 and stochastic indicators indicating a bearish crossover. Additionally, the high trailing P/E ratio of 40.82 suggests that the stock may be priced for perfection, making it vulnerable to corrections if market sentiment shifts or if company earnings fall short of expectations."
+  },
+  "_cached_at": 1777136436.539883,
+  "_cache_price": 760.7999877929688,
+  "_cache_vol": 1.682886817618494
+}

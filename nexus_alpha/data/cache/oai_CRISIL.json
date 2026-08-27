@@ -1,0 +1,39 @@
+{
+  "symbol": "CRISIL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with bullish technicals",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 4358.2,
+    "reasoning": "The stock is showing a strong volume surge at 2.69x average, indicating aggressive institutional buying. The technical indicators are bullish, with the SuperTrend and VWAP confirming buyers are in control. The stock has outperformed the NIFTY over the past five days, and the broker consensus is a BUY with a target price close to the first resistance level."
+  },
+  "targets": {
+    "t1": 4508.01,
+    "t2": 4657.82,
+    "t3": 4807.63,
+    "t4_trail": 4957.44
+  },
+  "stop_loss_price": 4133.48,
+  "intraday_target": 4508.01,
+  "eod_prediction": 4657.82,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive broker consensus",
+    "Recent financial performance with 18.49% YoY sales growth"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Overbought stochastic indicator",
+    "Potential market volatility due to geopolitical tensions"
+  ],
+  "watch_condition": "Monitor for any sudden reversal in volume or technical indicators.",
+  "analysis": "CRISIL Ltd is currently positioned as a strong BUY candidate based on the Nutana Core Criteria. The stock has demonstrated a significant volume surge, indicating robust institutional interest. The technical setup is bullish, with the SuperTrend and VWAP confirming upward momentum. Despite the RSI being slightly above the ideal range, the volume surge compensates for this, aligning with the agentic trading override criteria. \n\nFundamentally, CRISIL shows a high PE ratio, which may indicate overvaluation, but this is offset by strong profit margins and a positive broker consensus. The recent financial performance, with a notable 18.49% YoY sales growth, further supports the bullish sentiment. Institutional and promoter ownership remains high, providing a stable shareholder base.\n\nThe stock's recent outperformance against the NIFTY and the positive sentiment in broker research reports from ICICI Direct and HDFC Securities add to the confidence in a potential breakout. However, investors should be cautious of the high PE ratio and overbought stochastic indicator, which could signal a potential pullback if market conditions change.\n\nOverall, CRISIL presents a compelling opportunity for a long position, with a favorable risk-reward ratio and clear technical and fundamental catalysts supporting the bullish thesis.",
+  "_cached_at": 1776764691.0340421,
+  "_cache_price": 4358.2001953125,
+  "_cache_vol": 2.6928478189988403
+}

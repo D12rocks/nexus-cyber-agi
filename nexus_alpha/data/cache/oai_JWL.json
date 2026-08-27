@@ -1,0 +1,35 @@
+{
+  "symbol": "JWL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 272.4,
+    "reasoning": "Current price is at the ideal entry point, but the lack of strong bullish signals suggests waiting for a better confirmation."
+  },
+  "targets": {
+    "t1": 286.49,
+    "t2": 300.58,
+    "t3": 314.66,
+    "t4_trail": 328.75
+  },
+  "stop_loss_price": 251.27,
+  "intraday_target": 286.49,
+  "eod_prediction": 272.4,
+  "catalysts": [],
+  "risk_factors": [
+    "Market volatility",
+    "Weak bullish signals",
+    "High PE ratio"
+  ],
+  "watch_condition": "Monitor for stronger bullish signals or a breakout above resistance.",
+  "analysis": "JWL shows a healthy volume but lacks strong bullish indicators for a confident buy. The current market regime is ranging, which may limit upward movement.",
+  "_cached_at": 1775620538.40513,
+  "_cache_price": 272.3999938964844,
+  "_cache_vol": 1.951333270940833
+}

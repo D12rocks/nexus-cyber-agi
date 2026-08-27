@@ -1,0 +1,44 @@
+{
+  "symbol": "TARIL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong MACD, ADX, and volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 345.5,
+    "reasoning": "The stock is in a strong bull rally with momentum indicators supporting a breakout strategy. Despite overbought conditions, the market's bullish nature suggests further upside potential."
+  },
+  "targets": {
+    "t1": 360.0,
+    "t2": 375.0,
+    "t3": 390.0,
+    "t4_trail": 405.0
+  },
+  "stop_loss_price": 330.0,
+  "intraday_target": 350.0,
+  "eod_prediction": 355.0,
+  "catalysts": [
+    "Strong market rally",
+    "Positive sector performance",
+    "Institutional buying"
+  ],
+  "risk_factors": [
+    "Potential Q4 earnings miss",
+    "Market volatility",
+    "Global economic uncertainties"
+  ],
+  "watch_condition": "Monitor for sustained volume and price action above \u20b9345.5",
+  "analysis": "TARIL is exhibiting strong momentum with a robust ADX and confirming OBV, indicating sustained buying pressure. Despite the RSI nearing overbought levels, the current bull market environment suggests that overbought conditions may signal strength rather than a reversal. The stock is poised for a breakout, and buying on strength is recommended. However, investors should remain cautious of potential market volatility and company-specific risks.",
+  "council_debate": {
+    "quant": "TARIL currently exhibits strong momentum indicators, as evidenced by a robust ADX of 32.07 and a positively confirming On-Balance Volume (OBV), which suggests that buying pressure is high and sustaining upward movement in the price. However, with the RSI nearing overbought territory at 70.96 and a bearish stochastic crossover, caution is warranted as the stock may experience short-term pullbacks or volatility despite its strong trend.",
+    "risk_manager": "In the current sideways market regime with the VIX at 17.92 and a put-call ratio of 1.0, there is an elevated level of uncertainty that suggests a fragile market environment, particularly in light of mixed news narratives impacting individual stocks. For TARIL, despite recent bullish indicators, the stock's warning of a potential downturn due to deteriorating Q4 results and the broader market dynamics could pose substantial downside risk to investors.",
+    "contrarian": "Buying Trans & Rectifiers Ltd (TARIL) at its current price of \u20b9341.15 may be a poor decision due to its overbought status indicated by the high RSI of 65.49 and a stochastics reading suggesting a bearish cross, signaling potential price corrections ahead. Furthermore, the stock's price is still significantly below its 52-week high of \u20b9578.50, indicating a possible lack of upward momentum and highlighting the risks of investing in an asset that may be vulnerable to downward adjustments."
+  },
+  "_cached_at": 1777368493.477366,
+  "_cache_price": 341.1499938964844,
+  "_cache_vol": 2.055556250830455
+}

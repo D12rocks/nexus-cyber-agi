@@ -1,0 +1,44 @@
+{
+  "symbol": "GRSE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, High RSI, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 3105.0,
+    "reasoning": "The stock is in a powerful bull rally, and overbought conditions indicate extreme strength. Buying on breakout aligns with the current market momentum."
+  },
+  "targets": {
+    "t1": 3150.0,
+    "t2": 3200.0,
+    "t3": 3250.0,
+    "t4_trail": 3300.0
+  },
+  "stop_loss_price": 3050.0,
+  "intraday_target": 3125.0,
+  "eod_prediction": 3180.0,
+  "catalysts": [
+    "Strong quarterly results",
+    "Increased trading volume",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Market volatility",
+    "Potential for short-term corrections"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or exhaustion in momentum.",
+  "analysis": "Despite the overbought status, the current bull market conditions and strong momentum indicators suggest a continuation of the upward trend. The presence of a volume surge and strong ADX supports a buy setup on breakout, with a focus on managing risk through a well-defined stop loss.",
+  "council_debate": {
+    "quant": "GRSE is currently exhibiting strong momentum, with an RSI of 76.53 indicating overbought conditions, while a significant volume surge ratio of 5.52 suggests heightened trading activity that confirms this upward trend. However, the presence of \"BUY_EXHAUSTION\" and a signal direction of \"SELL\" indicates that a reversal may be imminent, warranting caution for potential short-term corrections.",
+    "risk_manager": "In a trending down market context, with the VIX at 17.75 and a put-call ratio of 1.0 indicating a balanced sentiment, downside risks remain heightened as market participants express uncertainty. Additionally, despite isolated bullish signals from stocks like GRSE following strong quarterly results, the overall lack of a broader uptrend and high market volatility suggest caution for investors considering new positions.",
+    "contrarian": "Buying Garden Reach Shipbuilders & Engineers Ltd (GRSE) at \u20b93103.0 is a terrible idea due to its overbought status, indicated by an RSI of 76.5 and a Money Flow Index (MFI) of 92.7, suggesting a high likelihood of a price correction. Additionally, with a trailing P/E ratio of 51.41 and significant distance from its 20-day simple moving average, any potential gains may be outweighed by the risk of a sharp decline as market sentiment shifts."
+  },
+  "_cached_at": 1777521000.894122,
+  "_cache_price": 3103.0,
+  "_cache_vol": 5.5190299046758575
+}

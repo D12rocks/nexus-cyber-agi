@@ -1,0 +1,38 @@
+{
+  "symbol": "KEC",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, bullish EMA, SuperTrend UP",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 587.0,
+    "reasoning": "The stock is showing a strong volume surge at 2.89x average, indicating aggressive institutional buying. The technical indicators are aligned with a bullish sentiment, and the stock is outperforming the NIFTY. The immediate entry is supported by the current price being above key moving averages and the SuperTrend indicator flipping to UP."
+  },
+  "targets": {
+    "t1": 611.72,
+    "t2": 636.44,
+    "t3": 661.15,
+    "t4_trail": 685.87
+  },
+  "stop_loss_price": 549.92,
+  "intraday_target": 611.72,
+  "eod_prediction": 636.44,
+  "catalysts": [
+    "Participation in IEEE Power & Energy Society Conference",
+    "Acceleration of CASA-1000 Project",
+    "Positive broker consensus and target price"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Market volatility due to geopolitical tensions"
+  ],
+  "watch_condition": "Monitor for any reversal signals or volume exhaustion",
+  "analysis": "**KEC International Ltd.** presents a compelling buy opportunity based on a confluence of technical, fundamental, and market sentiment factors. \n\n1. **Volume Surge**: The stock's volume is at 2.89x its average, a primary signal of institutional interest and potential breakout. \n\n2. **Technical Indicators**: The stock is in a bullish phase with the EMA 9/21 crossover, a rising RSI at 57.7, and a SuperTrend UP flip. The VWAP indicates buyers are in control, and the OBV trend confirms upward momentum.\n\n3. **Fundamental Strength**: Despite a high debt-to-equity ratio of 94.066, the forward PE of 14.91 suggests undervaluation relative to future earnings. The broker consensus is a BUY with a target price of \u20b9782.8, indicating significant upside potential.\n\n4. **Market Sentiment**: Recent news highlights KEC's involvement in significant projects like the CASA-1000, which could drive future revenue growth. The stock's participation in international conferences enhances its visibility and potential for new contracts.\n\n5. **Stakeholder Confidence**: Institutional ownership is robust at 76.97%, reflecting confidence in the company's long-term prospects.\n\n6. **Broker Research**: Positive insights from major brokers like Motilal Oswal and ICICI Direct reinforce the stock's potential for appreciation.\n\nGiven these factors, KEC International Ltd. is positioned for a potential breakout, making it a strong candidate for a buy in the current ranging market regime. The risk-reward ratio is favorable, and the stock's technical setup supports an immediate entry.",
+  "_cached_at": 1776765720.133834,
+  "_cache_price": 587.0,
+  "_cache_vol": 2.892967053609747
+}

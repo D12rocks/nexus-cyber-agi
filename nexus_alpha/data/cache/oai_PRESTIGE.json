@@ -1,0 +1,37 @@
+{
+  "symbol": "PRESTIGE",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1149,
+    "reasoning": "Current price is at a critical level with potential for a bounce, but the overall market sentiment is bearish."
+  },
+  "targets": {
+    "t1": 1203.86,
+    "t2": 1258.73,
+    "t3": 1313.59,
+    "t4_trail": 1368.46
+  },
+  "stop_loss_price": 1066.7,
+  "intraday_target": 1203.86,
+  "eod_prediction": 1150,
+  "catalysts": [
+    "Market correction",
+    "Sector recovery"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Overall market downtrend"
+  ],
+  "watch_condition": "Monitor for bullish signals and volume increase",
+  "analysis": "The stock shows a bullish divergence in OBV, but with a high PE and bearish market conditions, caution is advised. Watch for a potential reversal on increased volume.",
+  "_cached_at": 1775456227.4127538,
+  "_cache_price": 1149.0,
+  "_cache_vol": 3.793518315520404
+}

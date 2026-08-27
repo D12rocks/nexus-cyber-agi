@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ NEXUS SINGULARITY v5.6</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #050505;
+            --card: rgba(18, 18, 24, 0.9);
+            --accent: #3b82f6;
+            --emerald: #10b981;
+            --rose: #f43f5e;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            color: #f8fafc;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+        }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .bento-card {
+            background: var(--card);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .bento-card:hover { border-color: rgba(59, 130, 246, 0.3); transform: translateY(-2px); }
+        
+        .toggle-switch {
+            width: 32px; height: 16px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .toggle-switch.active { background: var(--accent); }
+        .toggle-switch::after {
+            content: '';
+            position: absolute;
+            top: 2px; left: 2px; width: 12px; height: 12px;
+            background: white; border-radius: 50%;
+            transition: 0.3s;
+        }
+        .toggle-switch.active::after { left: 18px; }
+
+        .terminal-stream {
+            font-size: 11px;
+            line-height: 1.5;
+            scrollbar-width: none;
+        }
+        .terminal-stream::-webkit-scrollbar { display: none; }
+
+        .glow-blue { box-shadow: 0 0 30px rgba(59, 130, 246, 0.1); }
+        .gradient-text {
+            background: linear-gradient(135deg, #fff 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="p-6 gap-6">
+
+    <!-- LEFT BAR: SETTINGS & TOGGLES -->
+    <div class="w-72 flex flex-col gap-6">
+        <div class="bento-card p-6 flex flex-col gap-6 grow">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center font-black text-blue-400">NX</div>
+                <div>
+                    <h1 class="text-sm font-black tracking-tighter uppercase italic">Nexus Alpha</h1>
+                    <p class="text-[9px] opacity-40 uppercase tracking-widest font-black">v5.6 Singularity</p>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex flex-col gap-2">
+                    <span class="text-[10px] opacity-40 uppercase font-black tracking-widest">Master Controls</span>
+                    <div class="space-y-4 mt-2">
+                        <div class="flex justify-between items-center group">
+                            <span class="text-xs font-semibold opacity-60">Notifications</span>
+                            <div class="toggle-switch active" onclick="this.classList.toggle('active')"></div>
+                        </div>
+                        <div class="flex justify-between items-center group">
+                            <span class="text-xs font-semibold opacity-60">Researcher Terminal</span>
+                            <div class="toggle-switch" onclick="this.classList.toggle('active')"></div>
+                        </div>
+                        <div class="flex justify-between items-center group">
+                            <span class="text-xs font-semibold opacity-60">Executor Terminal</span>
+                            <div class="toggle-switch active" onclick="this.classList.toggle('active')"></div>
+                        </div>
+                        <div class="flex justify-between items-center group text-rose-400">
+                            <span class="text-xs font-semibold">Live Execution</span>
+                            <div class="toggle-switch active" onclick="this.classList.toggle('active')"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2 pt-6 border-t border-white/5">
+                    <span class="text-[10px] opacity-40 uppercase font-black tracking-widest">Active Services</span>
+                    <div class="space-y-3 mt-2" id="service-list">
+                        <div class="flex items-center gap-2 text-[11px] font-bold opacity-30 uppercase">
+                            <div class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></div> OpenAlgo Bridge
+                        </div>
+                        <div class="flex items-center gap-2 text-[11px] font-bold opacity-30 uppercase">
+                            <div class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></div> Intelligence Hub
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-auto p-4 rounded-2xl bg-white/[0.02] border border-white/5">
+                <p class="text-[10px] leading-relaxed opacity-40 italic font-medium">"Everything in one place. One command away from the future."</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN DASHBOARD -->
+    <div class="grow flex flex-col gap-6">
+        
+        <!-- HUD METRICS -->
+        <div class="grid grid-cols-4 gap-6 shrink-0 h-32">
+            <div class="bento-card p-6 flex flex-col justify-between">
+                <span class="text-[9px] opacity-40 uppercase font-bold tracking-[0.2em]">Daily Alpha P&L</span>
+                <div class="flex items-baseline gap-2">
+                    <span id="pnl-val" class="text-3xl font-black gradient-text">₹0.00</span>
+                    <span class="text-[10px] text-emerald-400/60 font-bold uppercase tracking-widest">+ Live</span>
+                </div>
+            </div>
+            <div class="bento-card p-6 flex flex-col justify-between">
+                <span class="text-[9px] opacity-40 uppercase font-bold tracking-[0.2em]">Strategy Weight</span>
+                <div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
+                    <div class="h-full bg-blue-500 w-[84%]"></div>
+                </div>
+                <span class="text-xs opacity-60 font-bold uppercase tracking-widest">High Conviction Mode</span>
+            </div>
+            <div class="bento-card p-6 flex flex-col justify-between overflow-hidden">
+                <span class="text-[9px] opacity-40 uppercase font-bold tracking-[0.2em]">Signal Scanner</span>
+                <div id="active-ticker" class="text-base font-black tracking-tighter opacity-80 italic uppercase">SCANNING...</div>
+            </div>
+            <div class="bento-card p-6 flex flex-col justify-between">
+                <span class="text-[9px] opacity-40 uppercase font-bold tracking-[0.2em]">Margin Reserve</span>
+                <span id="margin-val" class="text-xl font-bold opacity-70">₹0.00</span>
+            </div>
+        </div>
+
+        <!-- WORKSPACE -->
+        <div class="grow flex gap-6 overflow-hidden">
+            <!-- AGENT CHAT & TERMINAL -->
+            <div class="grow flex flex-col gap-6">
+                <!-- AGENT TERMINAL -->
+                <div class="bento-card grow flex flex-col overflow-hidden">
+                    <div class="px-6 py-4 border-b border-white/5 flex justify-between items-center bg-white/[0.01]">
+                        <h3 class="text-xs font-black uppercase tracking-widest text-blue-500">Nexus Intelligence Terminal</h3>
+                        <div class="flex gap-4">
+                            <span class="text-[9px] font-mono opacity-20">MONOSTREAM_v5.6</span>
+                        </div>
+                    </div>
+                    <div id="terminal-content" class="p-6 grow overflow-y-auto terminal-stream mono">
+                        <div class="text-blue-400 opacity-60">[SINGULARITY_HUB] Establishing secure link...</div>
+                    </div>
+                </div>
+
+                <!-- AGENT COMMAND INPUT (CHAT) -->
+                <div class="h-20 bento-card flex items-center px-6 gap-4 glow-blue border-blue-500/20">
+                    <span class="text-xl opacity-30 font-black">❯</span>
+                    <input type="text" id="omni-input" 
+                           placeholder="Type '1' for Research, 'Chat' with AI, or send commands..."
+                           class="grow bg-transparent border-none outline-none text-base font-medium placeholder-white/10"
+                           autofocus>
+                    <div class="flex gap-2 items-center opacity-30 text-[10px] font-bold">
+                        <span>SENTINEL ACTIVE</span>
+                        <div class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL: ANALYTICS -->
+            <div class="w-80 flex flex-col gap-6 shrink-0">
+                <div class="bento-card h-64 p-2 overflow-hidden" id="chart-container">
+                    <!-- CHART -->
+                </div>
+                <div class="bento-card grow flex flex-col overflow-hidden p-6 gap-4">
+                    <span class="text-[9px] opacity-40 uppercase font-black tracking-widest">Active Signals</span>
+                    <div id="signals-list" class="space-y-4 overflow-y-auto pr-2">
+                        <p class="text-[10px] opacity-20 italic">No signals in queue...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ws = new WebSocket(`ws://${location.hostname}:8080/ws`);
+        const terminal = document.getElementById('terminal-content');
+        const tickerEl = document.getElementById('active-ticker');
+        const input = document.getElementById('omni-input');
+
+        ws.onmessage = (event) => {
+            const msg = JSON.parse(event.data);
+            
+            if (msg.type === 'log') {
+                const div = document.createElement('div');
+                div.className = 'mb-1';
+                const cat = msg.category.toUpperCase();
+                const color = msg.category === 'executor' ? 'text-amber-500' : 
+                             msg.category === 'researcher' ? 'text-blue-400' : 'text-slate-400';
+                
+                div.innerHTML = `<span class="${color} font-black opacity-40 mr-2 text-[9px]">${cat}</span> ${msg.text}`;
+                terminal.appendChild(div);
+                terminal.scrollTop = terminal.scrollHeight;
+
+                // Update ticker if researcher sends ticker
+                if (msg.category === 'researcher' && msg.text.includes('Scanning')) {
+                    const match = msg.text.match(/Scanning ([A-Z]+)/);
+                    if (match) tickerEl.innerText = match[1];
+                }
+            }
+
+            if (msg.type === 'account') {
+                const pnl = msg.data.total_pnl;
+                const pnlEl = document.getElementById('pnl-val');
+                pnlEl.innerText = `₹${pnl.toFixed(2)}`;
+                pnlEl.className = `text-3xl font-black gradient-text ${pnl >= 0 ? '' : 'text-rose-500'}`;
+                document.getElementById('margin-val').innerText = `₹${msg.data.margin.toLocaleString()}`;
+            }
+        };
+
+        input.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                const val = input.value.trim();
+                if (!val) return;
+
+                let target = 'agent';
+                if (['1', '2', '3'].includes(val)) target = 'researcher';
+                else if (['q', 'kill', 'exit'].includes(val)) target = 'executor';
+                else target = 'researcher'; // Default to researcher for command routing
+
+                ws.send(JSON.stringify({ type: 'input', name: target, text: val }));
+                
+                const myMsg = document.createElement('div');
+                myMsg.className = 'text-white/40 mt-2 font-bold italic text-[10px] uppercase tracking-widest';
+                myMsg.innerText = `❯ COMMAND: ${val}`;
+                terminal.appendChild(myMsg);
+                
+                input.value = '';
+            }
+        });
+
+        // Initialize HUD Chart
+        const chart = LightweightCharts.createChart('chart-container', {
+            layout: { background: { color: 'transparent' }, textColor: '#444' },
+            grid: { vertLines: { color: 'transparent' }, horzLines: { color: 'rgba(255,255,255,0.02)' } },
+            timeScale: { visible: false },
+        });
+        const series = chart.addAreaSeries({ lineColor: '#3b82f6', topColor: 'rgba(59, 130, 246, 0.1)', bottomColor: 'transparent' });
+        setInterval(() => series.update({ time: Date.now()/1000, value: 4500 + Math.random()*15 }), 3000);
+
+        window.onload = () => input.focus();
+    </script>
+</body>
+</html>

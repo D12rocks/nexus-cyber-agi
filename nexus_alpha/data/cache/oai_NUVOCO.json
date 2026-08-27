@@ -1,0 +1,44 @@
+{
+  "symbol": "NUVOCO",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong momentum indicators with volume support",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 335.5,
+    "reasoning": "The stock is in a strong upward trend with significant volume support, indicating a potential breakout above current resistance levels."
+  },
+  "targets": {
+    "t1": 345.0,
+    "t2": 355.0,
+    "t3": 365.0,
+    "t4_trail": 370.0
+  },
+  "stop_loss_price": 325.0,
+  "intraday_target": 340.0,
+  "eod_prediction": 345.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential market volatility",
+    "Economic uncertainty",
+    "High trailing P/E ratio"
+  ],
+  "watch_condition": "Monitor for any significant reversal in volume or price action.",
+  "analysis": "NUVOCO VISTAS CORP LTD is exhibiting strong bullish momentum, supported by volume anomalies and trading above key moving averages. Despite being in overbought territory, the current bull market conditions suggest that this is a sign of strength. The stock is poised for a breakout, and buying on breakout levels could yield favorable returns. However, caution is advised due to potential market volatility and economic uncertainties.",
+  "council_debate": {
+    "quant": "NUVOCO VISTAS CORP LTD is exhibiting strong momentum indicators, highlighted by an RSI of 66.62, suggesting the stock is nearing overbought territory, yet it is supported by substantial volume anomalies with a vol surge ratio of 5.84 and a confirmed upward trend in OBV. This momentum is further reinforced by its price trading significantly above both the 20-day SMA and VWAP, indicating bullish sentiment likely to continue unless a significant reversal in volume or price occurs.",
+    "risk_manager": "In a sideways market regime characterized by a VIX of 16.71 and a put-call ratio (PCR) of 1.0, there is a balanced sentiment towards risk, indicating a potential for increased volatility without a clear direction. While stocks like Nuvoco Vistas exhibit bullish signals, the overall economic context suggests caution, as fiscal stress and a mixed news flow may pose downside risks that could affect market stability and attractiveness.",
+    "contrarian": "Buying NUVOCO VISTAS CORP LTD at \u20b9334.05 is a poor decision, as the stock is currently in the overbought territory with an RSI of 76.96, suggesting it may be due for a decline. Additionally, despite a recent increase in price, the consensus indicators point to underlying weaknesses, including a high trailing P/E ratio of 33.21 and a deteriorating velocity, hinting at potential negative sentiment and a looming correction."
+  },
+  "_cached_at": 1778212387.9619021,
+  "_cache_price": 334.04998779296875,
+  "_cache_vol": 5.835068168550035
+}

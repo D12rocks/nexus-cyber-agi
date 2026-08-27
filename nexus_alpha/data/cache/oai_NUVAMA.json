@@ -1,0 +1,44 @@
+{
+  "symbol": "NUVAMA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1625.0,
+    "reasoning": "The stock is in a strong bullish momentum with significant volume support, indicating potential for further upside."
+  },
+  "targets": {
+    "t1": 1650.0,
+    "t2": 1700.0,
+    "t3": 1750.0,
+    "t4_trail": 1800.0
+  },
+  "stop_loss_price": 1580.0,
+  "intraday_target": 1640.0,
+  "eod_prediction": 1665.0,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive earnings report",
+    "Sectoral strength"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market pullback",
+    "Sector volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91625 with sustained volume.",
+  "analysis": "NUVAMA is exhibiting strong bullish momentum, supported by a high RSI and MACD histogram, indicating continued upward movement. Despite overbought conditions, the current bull market environment suggests that these are signs of strength. The volume surge further supports the bullish thesis, making it a favorable setup for buying on breakout.",
+  "council_debate": {
+    "quant": "NUVAMA's current momentum is exceptionally strong, highlighted by an RSI of 79.51 and a MACD histogram of 17.95, indicating sustained bullish momentum despite approaching overbought conditions with a stochastic reading of 91.64. The significant volume surge ratio of 11.12 further reinforces this bullish outlook, suggesting robust buying interest that may support the stock's price movement towards resistance levels above \u20b91758.57.",
+    "risk_manager": "Given the current sideways market regime and with a VIX of 17.18 indicating moderate volatility, the downside risk appears heightened as small price fluctuations can lead to larger impacts on sentiment. Additionally, the overbought indicators for Nuvama, such as its RSI at 79.51 and MFI at 80.63, suggest that the stock may experience a pullback despite its strong recent performance, especially in light of broader concerns reflected by mixed responses in related sectors.",
+    "contrarian": "Buying NUVAMA Wealth Manage Ltd. at its current price of \u20b91619.90 is a risky move, as the stock shows signs of being overbought with an RSI of 79.51 and a Stochastic level indicating extreme overbought conditions. Additionally, the high debt-to-equity ratio of 237.58 raises concerns about financial stability, which could lead to significant downside if market sentiment shifts."
+  },
+  "_cached_at": 1778225557.520202,
+  "_cache_price": 1619.9000244140625,
+  "_cache_vol": 11.117965767381312
+}

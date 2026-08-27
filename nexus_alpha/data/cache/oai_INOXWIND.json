@@ -1,0 +1,43 @@
+{
+  "symbol": "INOX WIND LIMITED",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 2,
+  "momentum_status": "Peaked",
+  "indicator_confluence": "Strong momentum but overbought",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 98.5,
+    "reasoning": "Wait for a pullback to enter at a more favorable price, reducing exposure to overbought conditions."
+  },
+  "targets": {
+    "t1": 110.5,
+    "t2": 115.0,
+    "t3": 120.0,
+    "t4_trail": 125.0
+  },
+  "stop_loss_price": 95.0,
+  "intraday_target": 107.0,
+  "eod_prediction": 106.5,
+  "catalysts": [
+    "Renewable energy sector growth",
+    "Government incentives for wind energy"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market sentiment shift",
+    "Economic instability"
+  ],
+  "watch_condition": "Monitor for a dip below \u20b9100 for potential entry.",
+  "analysis": "INOX WIND LIMITED shows strong momentum but is currently overbought, suggesting a potential pullback. While the renewable energy sector is promising, the stock's high debt and overbought indicators warrant caution. A watch strategy is recommended, looking for a dip to enter at a more favorable price.",
+  "council_debate": {
+    "quant": "INOX WIND LIMITED exhibits strong momentum indicators, with a high ADX of 57.80 suggesting a robust uptrend and an RSI near 68 indicating potential overbought conditions. Additionally, the confirmed upward trend in OBV and a significant volume surge ratio of 1.46 support the bullish price action, although caution is warranted due to the presence of declining volume bars and overbought stochastic readings.",
+    "risk_manager": "In a SIDEWAYS market with a VIX of 19.1 and a put-call ratio of 1.0, the current sentiment suggests a balanced risk environment where investor optimism may be tempered by a heightened awareness of volatility. The surge in stocks like INOX Wind and others in the renewable energy sector could indicate potential upside; however, the overbought indicators and declining volume could pose downside risks should market sentiment shift or economic factors destabilize.",
+    "contrarian": "Buying INOX Wind Limited at the current price of \u20b9104.13 is a terrible idea, as the stock is in the overbought zone with an RSI of 67.86, indicating a potential pullback. Additionally, despite recent price gains, the company is facing bearish sentiment reflected in its consensus score of -7 and a significant debt-to-equity ratio of 15.71, raising concerns about long-term sustainability and investor confidence."
+  },
+  "_cached_at": 1777270821.077076,
+  "_cache_price": 104.12999725341797,
+  "_cache_vol": 1.4577177782198067
+}

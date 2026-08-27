@@ -1,0 +1,42 @@
+{
+  "symbol": "SARDAEN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Bullish MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 610.5,
+    "reasoning": "The stock is in a strong bullish trend with momentum indicators supporting further upside. Despite overbought conditions, the bull market context suggests buying on breakout above resistance."
+  },
+  "targets": {
+    "t1": 630.0,
+    "t2": 645.0,
+    "t3": 660.0,
+    "t4_trail": 675.0
+  },
+  "stop_loss_price": 590.0,
+  "intraday_target": 620.0,
+  "eod_prediction": 635.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook"
+  ],
+  "risk_factors": [
+    "Overbought technical indicators",
+    "Resistance near 52-week high"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9610.5 with sustained volume.",
+  "analysis": "SARDAEN is exhibiting strong bullish momentum, supported by a high ADX and bullish MACD. Despite overbought conditions, the current bull market environment suggests that these are signs of strength. The stock is poised for a breakout above its resistance level, making it a compelling buy opportunity. However, traders should remain cautious of potential pullbacks if market sentiment shifts.",
+  "council_debate": {
+    "quant": "The momentum indicators for SARDAEN indicate a strong bullish trend, with a high ADX of 42.29 and bullish signals in both the On-Balance Volume and EMA measurements, suggesting continued upward price movement. However, caution is warranted due to the RSI nearing overbought levels at 65.33, which may signal a potential correction in the near term.",
+    "risk_manager": "In the current SIDEWAYS regime, characterized by a relatively stable VIX of 17.92 and a PCR of 1.0, the market exhibits moderate volatility but lacks definitive upward momentum, indicating potential for range-bound trading. Additionally, with Sarda Energy showing signs of overbought conditions (MFI at 92.83) and resistance levels near \u20b9630.59, there is heightened downside risk if market sentiment falters, particularly given the lack of news catalysts to sustain its recent rally.",
+    "contrarian": "Buying SARDAEN at its current price of \u20b9606 is questionable given its overbought conditions, indicated by an RSI of 65.33 and a high MFI of 92.83, suggesting a potential price correction. Furthermore, the stock is trading near its 52-week high of \u20b9639.75, which could limit further upside and amplify the risk of a significant pullback if market sentiment shifts."
+  },
+  "_cached_at": 1777368446.8407,
+  "_cache_price": 606.0499877929688,
+  "_cache_vol": 2.4681190746890738
+}

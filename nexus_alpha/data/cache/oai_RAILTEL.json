@@ -1,0 +1,42 @@
+{
+  "symbol": "RAILTEL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong upward momentum with bullish MACD and price above 20-day SMA",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 335.0,
+    "reasoning": "Buying on breakout as the stock shows strong momentum and bullish indicators despite overbought conditions."
+  },
+  "targets": {
+    "t1": 345.0,
+    "t2": 355.0,
+    "t3": 365.0,
+    "t4_trail": 370.0
+  },
+  "stop_loss_price": 320.0,
+  "intraday_target": 340.0,
+  "eod_prediction": 350.0,
+  "catalysts": [
+    "Recent significant order boosting stock price",
+    "Bull market rally supporting upward trends"
+  ],
+  "risk_factors": [
+    "Overbought conditions indicated by MFI",
+    "Potential macroeconomic shifts"
+  ],
+  "watch_condition": "Monitor for sustained breakout above \u20b9335.00",
+  "analysis": "RAILTEL is exhibiting strong upward momentum with bullish indicators, despite overbought conditions. In a powerful bull rally, overbought signals can indicate extreme strength. Buying on breakout aligns with the current market sentiment and momentum indicators.",
+  "council_debate": {
+    "quant": "RAILTEL is exhibiting strong upward momentum, supported by an RSI of 62.28, a bullish MACD histogram, and positive price movement significantly above its 20-day SMA, which indicates continued buying interest. However, caution is warranted as the MFI shows an overbought condition at 90.63, suggesting potential for a pullback despite the overall strong trend.",
+    "risk_manager": "In the current sideways market regime, the volatility index (VIX) at 17.45 suggests a moderate level of uncertainty, while a put-call ratio (PCR) of 1.0 indicates balanced sentiment among traders, reflecting caution amid recent stock surges. Despite positive individual stock movements, such as RailTel's recent gains driven by a significant order, broader downside risks persist due to potential macroeconomic shifts highlighted in Ray Dalio's navigation strategies for a changing economic landscape.",
+    "contrarian": "Buying RAILTEL at the current price of \u20b9331.67 may be a poor decision, as the stock is showing signs of being overbought, with an RSI of 62.28 and a Money Flow Index of 90.63, indicating a potential price correction. Additionally, the stock's relatively high trailing P/E ratio of 33.47 compared to its forward P/E of 25.71 and the consensus target price of \u20b9257.50 suggest that the stock may be overvalued relative to its growth prospects, making it a risky investment at this time."
+  },
+  "_cached_at": 1777355858.043891,
+  "_cache_price": 331.6700134277344,
+  "_cache_vol": 1.529075530243899
+}

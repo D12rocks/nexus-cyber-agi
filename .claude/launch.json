@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "auth-server",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["auth_server.py"],
+      "port": 8000
+    },
+    {
+      "name": "researcher",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["advanced_researcher.py", "--loop", "30"],
+      "port": 0
+    },
+    {
+      "name": "executor",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["advanced_executor.py", "--mode", "1"],
+      "port": 5050
+    },
+    {
+      "name": "nexus-gui",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["nexus_gui.py"],
+      "port": 0
+    }
+  ]
+}

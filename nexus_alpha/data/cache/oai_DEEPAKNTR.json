@@ -1,0 +1,44 @@
+{
+  "symbol": "DEEPAKNTR",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, ADX, OBV, MACD all indicate strong upward momentum.",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1900,
+    "reasoning": "The stock is in a strong bull rally with momentum indicators supporting further upside. Buying on breakout above recent highs aligns with the current market strength."
+  },
+  "targets": {
+    "t1": 1950,
+    "t2": 2000,
+    "t3": 2050,
+    "t4_trail": 2100
+  },
+  "stop_loss_price": 1850,
+  "intraday_target": 1925,
+  "eod_prediction": 1955,
+  "catalysts": [
+    "Strong sector momentum",
+    "Positive earnings outlook",
+    "Favorable macroeconomic conditions"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Potential profit-taking",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91900 with sustained volume.",
+  "analysis": "Deepak Nitrite Ltd is exhibiting strong bullish momentum, supported by high RSI and ADX values. Despite overbought conditions, the current bull market environment suggests that these are signs of strength rather than caution. The stock is poised for a breakout, and buying on strength aligns with the prevailing market trend. However, investors should remain vigilant of potential profit-taking and set appropriate stop-loss levels to mitigate downside risk.",
+  "council_debate": {
+    "quant": "DEEPAK NITRITE LTD (DEEPAKNTR) is currently exhibiting strong upward momentum, characterized by a high RSI of 80.8, significant volumetric support with a volume surge ratio of 2.01, and an ADX indicating strong trend strength at 71.8. However, the stock is in an overbought condition according to both the stochastic oscillator (97.1) and money flow index (89.7), suggesting a potential near-term pullback despite the prevailing bullish trend.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 17.04 and a put-call ratio of 1.0 indicating a balanced sentiment, the potential for downside risk remains heightened as stocks like Deepak Nitrite exhibit overbought conditions, evidenced by an RSI above 80 and an approaching bearish stochastic cross. Despite bullish signals from select stocks and overall strong sector momentum, caution is warranted as profit-taking may intensify due to overextended valuations and narrowing market breadth.",
+    "contrarian": "Buying Deepak Nitrite Ltd (DEEPAKNTR) at \u20b91877 is risky due to its overbought conditions, with an RSI of 80 and a stochastics reading indicating extreme overbought status, suggesting a correction is imminent. Additionally, the price is significantly above its 20-day SMA and near its 52-week high of \u20b92174, raising the likelihood of a pullback that could result in substantial losses for investors."
+  },
+  "_cached_at": 1778217662.2337248,
+  "_cache_price": 1877.0,
+  "_cache_vol": 2.012790546797526
+}

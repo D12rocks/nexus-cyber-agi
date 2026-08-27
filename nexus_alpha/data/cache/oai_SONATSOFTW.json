@@ -1,0 +1,44 @@
+{
+  "symbol": "SONATA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, MACD, and OBV alignment",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 950.0,
+    "reasoning": "The stock is exhibiting strong bullish momentum with a high ADX and significant volume surge, indicating a potential breakout opportunity."
+  },
+  "targets": {
+    "t1": 980.0,
+    "t2": 1000.0,
+    "t3": 1025.0,
+    "t4_trail": 1050.0
+  },
+  "stop_loss_price": 920.0,
+  "intraday_target": 970.0,
+  "eod_prediction": 990.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "High market volatility",
+    "Sector rotation risk"
+  ],
+  "watch_condition": "Monitor for breakout above 950 with sustained volume",
+  "analysis": "Sonata Software Ltd is currently in a strong uptrend, supported by high ADX and volume indicators. Despite overbought conditions, the ongoing bull market suggests that overbought signals may indicate strength rather than a reversal. The stock is poised for a breakout, and a buy setup is recommended on confirmation of the breakout above 950 with sustained volume.",
+  "council_debate": {
+    "quant": "SONATA SOFTWARE LTD exhibits strong momentum indicators, highlighted by an RSI of 73.05, which suggests the stock is nearing overbought conditions, and a robust ADX of 42.87, indicating a strong trending environment. Additionally, the significant volume surge ratio of 12.42, combined with a price that exceeds its 20-day SMA by 14.90%, reinforces the bullish momentum signal, suggesting potential continuation of upward price movement.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 17.18 and a put-call ratio of 1.0, the overall sentiment appears neutral, suggesting limited volatility but also an absence of strong directional momentum. However, with Sonata Software exhibiting signs of being overbought (RSI at 73.05) and the overall high volatility regime, investors need to remain vigilant about potential profit-taking and corrections, especially in light of mixed sector performance indicated by small and midcap stocks rallying amidst broader market uncertainty.",
+    "contrarian": "Despite Sonata Software\u2019s recent price surge, it is currently overbought with an RSI of 73 and a Stochastic reading indicating extreme overbought conditions, suggesting that a correction is imminent. Additionally, the market's volatility, as evidenced by the high GARCH volatility percentage, along with a declining consensus score, points to potential instability and heightened risks if one were to invest at this peak."
+  },
+  "_cached_at": 1778225530.879402,
+  "_cache_price": 304.1499938964844,
+  "_cache_vol": 12.41733791093402
+}

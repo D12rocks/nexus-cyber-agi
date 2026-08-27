@@ -1,0 +1,44 @@
+{
+  "symbol": "DEVYANI",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong momentum with high volume and ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 180.5,
+    "reasoning": "The stock is showing strong momentum with a high ADX and volume surge, indicating potential for a breakout above resistance."
+  },
+  "targets": {
+    "t1": 185.0,
+    "t2": 190.0,
+    "t3": 195.0,
+    "t4_trail": 200.0
+  },
+  "stop_loss_price": 175.0,
+  "intraday_target": 182.0,
+  "eod_prediction": 188.0,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market rally",
+    "High volume surge"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Market volatility",
+    "Negative profit margin"
+  ],
+  "watch_condition": "Monitor for breakout above resistance with sustained volume.",
+  "analysis": "Despite the overbought signals and financial concerns, the strong momentum and volume suggest a potential breakout in the current bull market. The risk is mitigated by the overall market rally, making it a favorable setup for a breakout trade.",
+  "council_debate": {
+    "quant": "Momentum for DEVYANI International Ltd. is currently strong, as indicated by an ADX of 42.13 and a price significantly above its 20-day SMA, suggesting a bullish trend that may continue in the near term. Despite recent overbought signals from the MFI and bearish stochastic cross, the high volume surge and strong trend indicators imply potential for upward movement, particularly with resistance levels above the current price.",
+    "risk_manager": "In the current trending down regime, with a VIX of approximately 17.75 and a put-call ratio of 1.0, downside risk remains elevated as market participants exhibit heightened caution. The negative performance of DEVYANI INTERNATIONAL LTD, despite its strong technical indicators, suggests a potential disconnect between market sentiment and stock fundamentals, which could expose investors to increased volatility and losses if broader market conditions do not improve.",
+    "contrarian": "Buying DEVYANI International Ltd right now is a risky move given its overbought status, with a high RSI of nearly 63 and a profit margin of -0.00804, indicating underlying financial struggles. Additionally, the stock is close to its upper Bollinger Band and has shown significant volatility with a rapid recent uptick in volume, suggesting potential short-term price corrections could be imminent."
+  },
+  "_cached_at": 1777521108.0809999,
+  "_cache_price": 122.68000030517578,
+  "_cache_vol": 5.899006686073266
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "BLUEJET",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, bullish Chaikin, above EMA9",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 435.5,
+    "reasoning": "The stock is in a strong uptrend with robust momentum indicators. Despite overbought conditions, the bull market context suggests buying on breakout opportunities."
+  },
+  "targets": {
+    "t1": 440.0,
+    "t2": 445.0,
+    "t3": 450.0,
+    "t4_trail": 455.0
+  },
+  "stop_loss_price": 428.0,
+  "intraday_target": 438.0,
+  "eod_prediction": 442.0,
+  "catalysts": [
+    "Strong market rally",
+    "Increased investor interest",
+    "Positive volume surge"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "High debt-to-equity ratio",
+    "Potential market fluctuations"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9435.5 with sustained volume.",
+  "analysis": "Despite overbought indicators, the strong ADX and bullish Chaikin suggest continued upward momentum. The current bull market environment supports buying breakouts, with a focus on managing risk through strategic stop-loss placement.",
+  "council_debate": {
+    "quant": "The current momentum for BLUE JET HEALTHCARE LTD is characterized by a strong uptrend, evidenced by an ADX value of 48.56 indicating robust trend strength, along with a healthy volume surge of 1.39, suggesting increased investor interest. Despite being in an overbought condition as indicated by the RSI of 62.85 and a stochastics reading in the overbought zone, the asset's proximity to the upper Bollinger Band indicates potential for continuation, albeit with caution advised.",
+    "risk_manager": "In the current BLEED_HARVEST regime, with a VIX of 17.89 and a PCR of 1.0, the market exhibits moderate risk sentiment, suggesting a stable yet cautious outlook amidst potential market fluctuations. BLUE JET HEALTHCARE LTD faces downside risk given its negative price change of -2.06% and overbought oscillator signals, indicating a possibility of correction despite underlying strengths in market momentum and volume trends.",
+    "contrarian": "Buying BLUEJET at \u20b9434.5 is precarious given its overbought conditions, with an RSI of 62.85 and stochastic indicators indicating bearish trends, suggesting potential for a significant price correction. Additionally, the stock is currently trading well above its 20-day simple moving average and has a high debt-to-equity ratio of 1.643, signaling financial instability that could deter long-term performance."
+  },
+  "_cached_at": 1777358236.448134,
+  "_cache_price": 434.5,
+  "_cache_vol": 1.3904863630993618
+}

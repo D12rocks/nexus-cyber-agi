@@ -1,0 +1,38 @@
+{
+  "symbol": "COFORGE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, SuperTrend up, EMA bullish",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 1232.5,
+    "reasoning": "The current price aligns with a strong volume breakout and bullish technical indicators, suggesting an immediate entry is optimal."
+  },
+  "targets": {
+    "t1": 1287.21,
+    "t2": 1341.91,
+    "t3": 1396.62,
+    "t4_trail": 1451.33
+  },
+  "stop_loss_price": 1150.44,
+  "intraday_target": 1287.21,
+  "eod_prediction": 1341.91,
+  "catalysts": [
+    "Nomura's positive outlook on Coforge as a top IT pick",
+    "Recent appointment of Sunil Fernandes as COO, enhancing operational efficiency",
+    "Strong institutional ownership and recent stake increases"
+  ],
+  "risk_factors": [
+    "High debt to equity ratio",
+    "Overbought stochastic indicator"
+  ],
+  "watch_condition": "Monitor for any reversal signals if volume declines or if RSI approaches overbought levels.",
+  "analysis": "**Coforge Limited Analysis**\n\n**1. Expected Target Price:**\n   - Based on the ATR formula, the target prices range from \u20b91287.21 to \u20b91451.33, with a stop loss at \u20b91150.44. The risk-reward ratio is favorable at 1.5.\n\n**2. Retail Chatter:**\n   - There is a noticeable increase in chatter on platforms like X and Reddit, particularly around the recent COO appointment and Nomura's endorsement.\n\n**3. Volume Buildup:**\n   - The volume is 3.55x the average, indicating strong market interest and a potential breakout scenario.\n\n**4. Stake Increases:**\n   - Institutional ownership is high at 68.21%, with recent stake increases suggesting confidence from large investors.\n\n**5. Broker Research:**\n   - Multiple brokers, including ICICI Direct and Moneycontrol, have a positive outlook on Coforge, with a consensus 'BUY' rating.\n\n**6. Fundamental Overview:**\n   - **PE Ratios:** Trailing PE is 36.90, and Forward PE is 22.36, indicating growth expectations.\n   - **Profit Margins:** At 7.88%, the margins are modest but stable.\n   - **Debt Ratios:** The debt to equity ratio is high at 10.88, which is a risk factor.\n   - **Price to Book:** At 5.99, it suggests the stock is trading at a premium.\n\n**Conclusion:**\nCoforge presents a compelling buy opportunity given the strong volume breakout, bullish technical indicators, and positive institutional sentiment. However, investors should be cautious of the high debt levels and monitor for any signs of reversal.",
+  "_cached_at": 1775621264.7794318,
+  "_cache_price": 1232.5,
+  "_cache_vol": 3.5485946389518035
+}

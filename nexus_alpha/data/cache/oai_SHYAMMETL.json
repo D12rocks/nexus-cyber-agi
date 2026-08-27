@@ -1,0 +1,44 @@
+{
+  "symbol": "SHYAMMETL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "MACD bullish cross, RSI above 60, volume surge, ADX strong",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1005,
+    "reasoning": "The stock is trading near its 52-week high, indicating strong momentum. A breakout above this level could lead to further gains."
+  },
+  "targets": {
+    "t1": 1020,
+    "t2": 1040,
+    "t3": 1060,
+    "t4_trail": 1080
+  },
+  "stop_loss_price": 980,
+  "intraday_target": 1015,
+  "eod_prediction": 1030,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential profit-taking at 52-week high",
+    "Foreign institutional investor exit pressures"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91001 with sustained volume",
+  "analysis": "SHYAM Metalics is exhibiting strong bullish momentum, supported by key technical indicators such as a bullish MACD cross and a strong ADX reading. Despite concerns about its high debt-to-equity ratio and potential overvaluation, the current bull market environment favors buying breakouts. The stock's proximity to its 52-week high suggests that a breakout could lead to further upside potential. Investors should watch for a breakout above \u20b91001 with sustained volume as a signal to enter the trade.",
+  "council_debate": {
+    "quant": "The momentum indicators for SHYAMMETL reflect a strong upward trend, evidenced by a bullish MACD cross, a healthy ADX reading of 30.98, and price trading notably above the 20-day SMA. Additionally, the volume analysis suggests increased buying interest, with a volume surge ratio of 1.31 and an OBV confirming the upward momentum, indicating potential for further gains in the near term.",
+    "risk_manager": "In the current sideways market regime, with a relatively low VIX of 18.91 suggesting subdued volatility, the risk of sharp declines remains tempered; however, the recent news indicates a cautious atmosphere, particularly with foreign institutional investors reducing their allocations in major blue-chip stocks, hinting at potential exit pressures. The mixed performance of sector-specific stocks, such as the downturn seen in BEL shares, underscores the need for vigilance as they may signal underlying weakness that could impact broader market stability.",
+    "contrarian": "Despite a seemingly strong low RSI and bullish signals, SHYAM Metalics may be overvalued, trading near its 52-week high of \u20b91001, which suggests a risk of price correction as investors may start to lock in profits. Additionally, the company's substantial debt-to-equity ratio of 8.133 raises concerns about financial stability, especially in a potentially volatile market environment where rising interest rates could impact leverage and profitability."
+  },
+  "_cached_at": 1779253681.277036,
+  "_cache_price": 905.2000122070312,
+  "_cache_vol": 1.314067604505203
+}

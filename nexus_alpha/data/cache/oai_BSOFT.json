@@ -1,0 +1,44 @@
+{
+  "symbol": "BSOFT",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Bullish divergence in OBV and volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 299.65,
+    "reasoning": "The stock is approaching the lower Bollinger Band, indicating a potential bounce opportunity."
+  },
+  "targets": {
+    "t1": 325.0,
+    "t2": 340.0,
+    "t3": 355.0,
+    "t4_trail": 370.0
+  },
+  "stop_loss_price": 290.0,
+  "intraday_target": 315.0,
+  "eod_prediction": 330.0,
+  "catalysts": [
+    "Bull market rally",
+    "Volume surge",
+    "Bullish divergence in OBV"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Market volatility",
+    "IT sector selling pressure"
+  ],
+  "watch_condition": "Monitor for a breakout above \u20b9320.90 with sustained volume.",
+  "analysis": "Despite the oversold RSI and deviation from the 20-day SMA, the significant volume surge and bullish divergence in OBV suggest a potential reversal. The broader bull market rally supports a buy setup, especially if the stock bounces off the lower Bollinger Band.",
+  "council_debate": {
+    "quant": "BSOFT's current momentum indicators show a strong trend strength with an ADX of 51.35, indicating a well-defined direction, although the current RSI of 33.65 suggests that the stock is oversold. Despite recent bearish momentum evidenced by the supertrend and a price below the 20-period SMA, a significant volume surge (2.19x) and bullish divergence in OBV could signal a potential reversal or bounce in momentum, especially as it approaches the lower Bollinger Band at \u20b9299.65.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 18.68 and a put-call ratio of 1.0, there is a cautious sentiment among investors that could suggest potential downside risk in the near term. The mixed signals in the news, particularly with significant selling in IT stocks despite ongoing bullish indicators in select equities like Birlasoft and Tejas Networks, underscore the importance of navigating market volatility carefully while assessing individual stock fundamentals and broader economic conditions.",
+    "contrarian": "Buying Birlasoft Limited (BSOFT) at its current price of \u20b9320.90 is a terrible idea given its RSI of 33.65, indicating it is oversold, and its significant deviation from the 20-day simple moving average (\u20b9351.03), suggesting a potential continued downtrend. Additionally, the high debt-to-equity ratio of 3.42 raises concerns about financial stability, further increasing the risk of a prolonged decline in stock value."
+  },
+  "_cached_at": 1779248675.090419,
+  "_cache_price": 320.8999938964844,
+  "_cache_vol": 2.191888384666129
+}

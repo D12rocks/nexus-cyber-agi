@@ -1,0 +1,35 @@
+{
+  "symbol": "VOLTAS",
+  "action": "SKIP",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Falling",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.1,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1232.4,
+    "reasoning": "Current market conditions are bearish with a high VIX and weak bullish signals."
+  },
+  "targets": {
+    "t1": 1296.51,
+    "t2": 1360.61,
+    "t3": 1424.72,
+    "t4_trail": 1488.83
+  },
+  "stop_loss_price": 1136.24,
+  "intraday_target": 1232.4,
+  "eod_prediction": 1210,
+  "catalysts": [],
+  "risk_factors": [
+    "High PE ratio indicating overvaluation",
+    "Weak sector performance",
+    "High volatility in the market"
+  ],
+  "watch_condition": "Monitor for bullish reversal signals and improved volume",
+  "analysis": "The stock is currently in a downtrend with weak bullish signals and a high VIX. Given the bearish market regime and the lack of strong bullish indicators, it is advisable to skip this trade.",
+  "_cached_at": 1775456064.2080152,
+  "_cache_price": 1232.4000244140625,
+  "_cache_vol": 2.2700833598585883
+}

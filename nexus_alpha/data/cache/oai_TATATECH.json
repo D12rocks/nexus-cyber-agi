@@ -1,0 +1,44 @@
+{
+  "symbol": "TATATECH",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, RSI, Volume Surge, Positive OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 675.5,
+    "reasoning": "The stock is in a strong uptrend with high ADX and volume surge, indicating potential for further breakout."
+  },
+  "targets": {
+    "t1": 690.0,
+    "t2": 705.0,
+    "t3": 720.0,
+    "t4_trail": 735.0
+  },
+  "stop_loss_price": 660.0,
+  "intraday_target": 680.0,
+  "eod_prediction": 695.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive market sentiment",
+    "Bull market rally"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "High valuation metrics",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9675.5 with sustained volume.",
+  "analysis": "TATA Technologies Limited (TATATECH) is exhibiting strong bullish momentum, supported by high ADX and volume surge. Despite overbought conditions, the current bull market environment suggests potential for further price appreciation. A breakout above \u20b9675.5 could lead to significant gains, with targets set at \u20b9690, \u20b9705, and \u20b9720. Caution is advised due to high valuation metrics and potential market volatility, but the overall sentiment remains bullish.",
+  "council_debate": {
+    "quant": "TATA Technologies Limited (TATATECH) is currently exhibiting strong momentum, indicated by a remarkably high ADX of 61.42, coupled with a robust MACD histogram of 4.69, suggesting an established upward trend. The volume parameters also confirm this bullish momentum, with a significant volume surge ratio of 2.47 and a healthy on-balance volume confirming the upward trajectory, reinforcing a favorable outlook for continued price appreciation.",
+    "risk_manager": "In the current sideways market regime characterized by a VIX of 18.73 and a PCR of 1.0, the notable rise in shares of Tata Technologies (TATATECH) could indicate speculative interest; however, with indicators such as overbought RSI levels and strong profit-taking sentiment, there exists a pronounced downside risk. Additionally, the mixed earnings performance across sectors, including major players like PI Industries and BPCL, suggests that the market may struggle to maintain upward momentum, emphasizing the need for cautious positioning in this environment.",
+    "contrarian": "Buying TATA Technologies Limited (TATATECH) at its current price of \u20b9672.25 is a risky move, primarily due to the stock being in an overbought condition, as indicated by an RSI of 73 and an MFI of 93, suggesting potential for a price correction. Furthermore, the high valuation metrics with a trailing P/E ratio of 50.01 and a price-to-book ratio of 7.64 raise concerns about sustainability in earnings growth and may indicate a lack of value at this price level."
+  },
+  "_cached_at": 1779255950.542086,
+  "_cache_price": 672.25,
+  "_cache_vol": 2.4719646824791566
+}

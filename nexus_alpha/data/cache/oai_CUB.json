@@ -1,0 +1,44 @@
+{
+  "symbol": "CUB",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Positive DI, Volume Surge, Positive MACD",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 210.5,
+    "reasoning": "The stock is in a strong uptrend with high ADX and volume surge, indicating potential for further gains."
+  },
+  "targets": {
+    "t1": 215.0,
+    "t2": 220.0,
+    "t3": 225.0,
+    "t4_trail": 230.0
+  },
+  "stop_loss_price": 205.0,
+  "intraday_target": 212.0,
+  "eod_prediction": 218.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Institutional buying interest"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "Economic policy changes",
+    "Global market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above 210.5 with sustained volume",
+  "analysis": "City Union Bank (CUB) is exhibiting strong bullish momentum supported by high ADX and positive DI. Despite the contrarian view of overbought conditions, the current bull market environment suggests that overbought signals may indicate strength rather than weakness. The stock's recent volume surge and positive MACD histogram further support a bullish outlook. Investors should consider buying on a breakout above 210.5, with a stop loss at 205.0 to manage downside risk. Targets are set at 215.0, 220.0, and 225.0, with a trailing stop at 230.0 to capture potential gains.",
+  "council_debate": {
+    "quant": "CUB has demonstrated a strong upward momentum characterized by an RSI of 62.56 and a significant volume surge ratio of 3.72, indicating robust buying interest. The bullish trend is further supported by a positive MACD histogram and a strong ADX of 37.49, positioning the asset favorably for continued upward movement.",
+    "risk_manager": "In a sideways market with low volatility indicated by a VIX of 17.92 and a neutral Put-Call Ratio (PCR) of 1.0, the potential for sharp price movements in either direction remains limited, suggesting an environment of cautious trading. However, the high relative strength and strong trend signals for City Union Bank (CUB) could present upside opportunities, yet investors should remain vigilant of overbought conditions and external economic factors that could introduce downside risks.",
+    "contrarian": "Buying City Union Bank Ltd (CUB) right now is a terrible idea due to its overbought market conditions, as indicated by a high RSI of 84.38 and recent price action that sharply deviates from its 20-day simple moving average (SMA), suggesting a significant risk of a price correction. Furthermore, the bearish signals from the Chaikin oscillator and the bearish crossover in the stochastic indicator highlight underlying weakness that could lead to a swift decline in share price."
+  },
+  "_cached_at": 1777368555.087589,
+  "_cache_price": 277.25,
+  "_cache_vol": 3.721060744266213
+}

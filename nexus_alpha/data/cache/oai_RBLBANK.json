@@ -1,0 +1,44 @@
+{
+  "symbol": "RBLBANK",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.78,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "MACD crossover, ADX strong, Volume surge, RSI above 65",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 250.75,
+    "reasoning": "The stock is showing strong momentum indicators with a MACD crossover and high ADX, suggesting a continuation of the bullish trend. The volume surge supports a breakout entry."
+  },
+  "targets": {
+    "t1": 260.0,
+    "t2": 270.0,
+    "t3": 280.0,
+    "t4_trail": 285.0
+  },
+  "stop_loss_price": 240.5,
+  "intraday_target": 255.0,
+  "eod_prediction": 265.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Institutional buying interest"
+  ],
+  "risk_factors": [
+    "Market correction due to external factors",
+    "Profit-taking at resistance levels",
+    "Negative news flow affecting financial sector"
+  ],
+  "watch_condition": "Monitor for sustained volume above average and price action above VWAP for continued bullish confirmation.",
+  "analysis": "RBL Bank is currently in a strong upward trend, supported by robust technical indicators such as a high ADX and a MACD crossover. Despite the overbought stochastic reading, the overall market conditions and volume surge suggest a continuation of the bullish momentum. The risk of a market correction exists, but the current bull rally environment favors buying breakouts. Entry should be considered on a confirmed breakout above recent highs, with a stop loss set to protect against potential downside.",
+  "council_debate": {
+    "quant": "RBL Bank's current momentum indicators suggest a strong upward trend, bolstered by a high ADX reading of 35.92 and a confirmed upward direction in On-Balance Volume (OBV), signaling robust buying interest. Despite being in an overbought Stochastic zone and a slightly negative daily price change, the underlying volume surge of 2.69 indicates potential for continued bullish momentum, supported by a price currently above critical moving averages and the VWAP.",
+    "risk_manager": "In the current sideways market regime, VIX levels at 18.18 indicate moderate uncertainty, while a PCR of 1.0 suggests a balanced sentiment among investors, potentially pointing to an increased risk of profit-taking or corrections. Given recent negative news affecting companies like Edelweiss Financial and the overall cautious trading environment, downside risk remains elevated, particularly for stocks showing signs of overbought conditions, such as RBL Bank, despite its recent bullish trends.",
+    "contrarian": "Buying RBL Bank now may be a terrible decision due to its relatively high price compared to recent averages, accompanied by an overbought stochastic reading (80.40) that suggests a potential reversal or correction. Additionally, the market sentiment is weakening, indicated by a consensus score of -5 and recent bad news flow, which could further dampen demand for the stock."
+  },
+  "_cached_at": 1777543577.586408,
+  "_cache_price": 337.8999938964844,
+  "_cache_vol": 2.6863539579930356
+}

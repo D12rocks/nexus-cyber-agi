@@ -1,0 +1,44 @@
+{
+  "symbol": "CANFINHOME",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Volume surge and bullish momentum outweigh overbought indicators",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 926.5,
+    "reasoning": "Buying interest is strong with a volume surge, and the market is in a bull rally. Overbought conditions in a bull market can indicate strength."
+  },
+  "targets": {
+    "t1": 940.0,
+    "t2": 960.0,
+    "t3": 980.0,
+    "t4_trail": 1000.0
+  },
+  "stop_loss_price": 900.0,
+  "intraday_target": 935.0,
+  "eod_prediction": 945.0,
+  "catalysts": [
+    "Strong buying interest",
+    "Bull market rally",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility",
+    "Overbought indicators"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9926.20 with sustained volume",
+  "analysis": "Despite overbought conditions, the strong volume surge and bullish market sentiment suggest potential for further price appreciation. The bull market context supports buying breakouts, and the risk-reward ratio is favorable for a buy setup.",
+  "council_debate": {
+    "quant": "The momentum in CAN FIN HOMES LTD (CANFINHOME) appears bullish with a significant volume surge ratio of 2.10, indicating strong buying interest despite the price nearing the upper Bollinger Band at \u20b9926.20, which often suggests overbought conditions. However, the RSI at 68.08 and the stochastic indicator in the overbought zone imply that while upward momentum may persist, caution is warranted as there could be a potential price pullback or consolidation in the near term.",
+    "risk_manager": "In the current sideways market regime, characterized by a VIX of 18.37 and a PCR of 1.0, there is a heightened risk of volatility despite the overall stability, especially as stocks like Can Fin Homes Ltd show signs of being overbought with an RSI of 68.08 and a bearish stochastic crossover. Furthermore, recent news indicating investor concerns about companies like RBL Bank and the license cancellation of Paytm Payments Bank may contribute to negative sentiment, potentially leading to a decline in broader market confidence.",
+    "contrarian": "Buying Can Fin Homes Ltd (CANFINHOME) at the current price of \u20b9916.45 is a poor decision given that the stock is in the overbought territory with an RSI of 68.08, indicating a potential price correction. Moreover, its high debt-to-equity ratio of 637.09 raises concerns about financial stability, while the weak trend strength (ADX of 18.7) suggests a lack of momentum to support further price appreciation."
+  },
+  "_cached_at": 1777283294.105067,
+  "_cache_price": 916.4500122070312,
+  "_cache_vol": 2.1049478837598663
+}

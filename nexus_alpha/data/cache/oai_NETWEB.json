@@ -1,0 +1,44 @@
+{
+  "symbol": "NETWEBTECH",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Chaikin oscillator, and volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 4050,
+    "reasoning": "The stock is in a strong uptrend with robust momentum indicators. Buying on breakout aligns with the current bull market conditions."
+  },
+  "targets": {
+    "t1": 4150,
+    "t2": 4250,
+    "t3": 4350,
+    "t4_trail": 4400
+  },
+  "stop_loss_price": 3950,
+  "intraday_target": 4100,
+  "eod_prediction": 4200,
+  "catalysts": [
+    "Strong ADX and Chaikin oscillator",
+    "Volume surge",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Market volatility",
+    "Economic uncertainty"
+  ],
+  "watch_condition": "Monitor for sustained breakout above \u20b94050 with increased volume.",
+  "analysis": "Despite overbought indicators, the strong ADX and Chaikin oscillator suggest continued upward momentum. In a bull market, overbought conditions can signal strength. Buying on breakout aligns with the current market rally, but caution is advised due to potential volatility.",
+  "council_debate": {
+    "quant": "NETWEB TECH INDIA LTD is currently exhibiting strong bullish momentum, as indicated by a high RSI of 70.24, an ADX of 49.86 signaling robust trend strength, and a positive OBV confirming upward price movement. However, high overbought indicators like Stochastic and Money Flow suggest caution, as they could indicate a near-term pullback or correction amidst substantial price gains above the 20-day SMA.",
+    "risk_manager": "In a trending down market characterized by increased volatility, as indicated by a VIX of 18.62 and a put-call ratio of 1.0, equities such as KFin Technologies and NETWEB Tech India Ltd are facing significant downside pressure, possibly exacerbated by recent news of a sharp decline in indices like Sensex and Nifty. Despite some positive stock-specific sentiments, such as the rise of Bajaj Finance shares and analysts maintaining bullish targets, overall market conditions suggest caution due to the prevailing bearish trend and heightened economic uncertainty.",
+    "contrarian": "Buying NETWEB Tech India Ltd at the current price of \u20b94037 is a terrible idea, as the stock is currently in the overbought territory with an RSI of 70.24 and a high trailing PE ratio of 126.70, suggesting that it may be significantly overvalued and due for a correction. Additionally, with signs of buyer exhaustion and declining volume momentum, the potential for a sharp downward adjustment is high, making it a risky entry point for investors."
+  },
+  "_cached_at": 1777523676.2246919,
+  "_cache_price": 4037.39990234375,
+  "_cache_vol": 1.5077917662829288
+}

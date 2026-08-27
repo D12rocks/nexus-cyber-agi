@@ -1,0 +1,37 @@
+{
+  "symbol": "KPITTECH",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.35,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 685.95,
+    "reasoning": "Current price is near the ideal entry point, but the lack of strong bullish signals suggests waiting for a clearer confirmation."
+  },
+  "targets": {
+    "t1": 716.26,
+    "t2": 746.56,
+    "t3": 776.87,
+    "t4_trail": 807.18
+  },
+  "stop_loss_price": 640.49,
+  "intraday_target": 700,
+  "eod_prediction": 690,
+  "catalysts": [
+    "Earnings report next week",
+    "Sector recovery potential"
+  ],
+  "risk_factors": [
+    "High market volatility",
+    "Weak overall market sentiment"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "KPITTECH shows potential with healthy volume but lacks strong bullish indicators. Given the current market trend, it's prudent to watch for a clearer setup before entering.",
+  "_cached_at": 1775447967.784148,
+  "_cache_price": 685.9500122070312,
+  "_cache_vol": 2.2887281835526125
+}

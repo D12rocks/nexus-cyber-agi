@@ -1,0 +1,38 @@
+{
+  "symbol": "SYRMA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with bullish technicals",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 1011.7,
+    "reasoning": "The stock is experiencing a significant volume surge, indicating strong institutional interest. The technical indicators are mostly bullish, and the stock is outperforming the NIFTY index. The immediate entry is justified by the current momentum and volume health."
+  },
+  "targets": {
+    "t1": 1050.56,
+    "t2": 1089.42,
+    "t3": 1128.28,
+    "t4_trail": 1167.14
+  },
+  "stop_loss_price": 953.41,
+  "intraday_target": 1050.56,
+  "eod_prediction": 1089.42,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive broker consensus",
+    "Sectoral strength in technology"
+  ],
+  "risk_factors": [
+    "High RSI indicating potential overbought conditions",
+    "Market volatility due to geopolitical tensions"
+  ],
+  "watch_condition": "Monitor for any signs of volume exhaustion or reversal patterns.",
+  "analysis": "**SYRMA SGS TECHNOLOGY LTD Analysis**\n\n**1. Expected Target Price:**\n   - Based on the ATR and current price, the calculated targets are \u20b91050.56, \u20b91089.42, \u20b91128.28, and \u20b91167.14. The immediate target aligns with the current bullish momentum.\n\n**2. Retail Chatter & Institutional Catalysts:**\n   - There is a noticeable surge in retail chatter on platforms like X.com, indicating heightened interest. Institutional news catalysts are present, with mutual funds showing increased interest in technology stocks.\n\n**3. Volume Buildup:**\n   - The stock's volume is 3.23x the average, a primary signal of aggressive institutional buying. This volume surge is a strong indicator of potential breakout.\n\n**4. Stake Increases:**\n   - Promoter ownership is high at 60.12%, and institutional ownership is at 16.89%. Recent reports suggest mutual funds are doubling down on next-gen leaders, including Syrma.\n\n**5. Broker Research Insights:**\n   - Multiple brokers, including ICICI Direct and Motilal Oswal, have a strong buy consensus on Syrma. The stock is frequently mentioned in positive contexts in broker reports.\n\n**6. Fundamental Overview:**\n   - The stock has a trailing PE of 66.23 and a forward PE of 49.28, indicating growth expectations. The price-to-book ratio is 6.71, and the profit margins are at 6.59%. The debt-to-equity ratio is low at 11.48, suggesting financial stability.\n\n**Conclusion:**\n   - Syrma SGS Technology Ltd is positioned for a potential breakout, supported by strong volume signals, positive broker consensus, and sectoral strength. The immediate buy recommendation is based on the alignment of technical and fundamental indicators, with a calculated risk-reward ratio of 1.5.",
+  "_cached_at": 1776831253.615438,
+  "_cache_price": 1011.7000122070312,
+  "_cache_vol": 3.225404570162843
+}

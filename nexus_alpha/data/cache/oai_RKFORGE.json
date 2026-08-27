@@ -1,0 +1,44 @@
+{
+  "symbol": "RKFORGE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 605.5,
+    "reasoning": "The stock is exhibiting strong bullish momentum with a high RSI and ADX, indicating a robust trend. The breakout above \u20b9602.5 suggests further upside potential."
+  },
+  "targets": {
+    "t1": 620.0,
+    "t2": 635.0,
+    "t3": 650.0,
+    "t4_trail": 660.0
+  },
+  "stop_loss_price": 590.0,
+  "intraday_target": 615.0,
+  "eod_prediction": 625.0,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market rally",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "Market volatility due to economic uncertainties",
+    "Potential foreign fund outflows",
+    "Upcoming tech earnings"
+  ],
+  "watch_condition": "Monitor for sustained volume and price action above \u20b9605.5",
+  "analysis": "Despite the overbought status, the current bull market conditions and strong technical indicators suggest a continuation of the upward trend. The risk manager's concerns are noted, but the overall bullish sentiment and momentum outweigh the contrarian view. A breakout above \u20b9602.5 is a strong buy signal in this context.",
+  "council_debate": {
+    "quant": "RKFORGE demonstrates strong bullish momentum with a high RSI of 69.55 and an ADX of 30.55, indicating a robust trend. Coupled with significant volume surges and the price trading above key technical indicators such as the VWAP and SMAs, the momentum setup suggests continued upward price action in the near term.",
+    "risk_manager": "In the current sideways market regime with a VIX of 17.39 and a put-call ratio of 1.0, downside risk appears to be moderate as investor sentiment remains cautious amidst foreign fund outflows from Indian shares. While individual stocks like Ramkrishna Forgings Ltd exhibit strong bullish signals, the broader economic uncertainties, including upcoming tech earnings and Federal Reserve decisions, may add volatility and potential downside in the short term.",
+    "contrarian": "Buying Ramkrishna Forgings Ltd (RKFORGE) at \u20b9602.5 is a risky proposition, given its current overbought status with an RSI of 69.5 and an MFI of 89.3, indicating a potential downturn is imminent. Furthermore, the lack of a confirmed trend with MACD showing no cross, combined with a projected analyst target of only \u20b9558, suggests significant downside risk in the near term."
+  },
+  "_cached_at": 1777452833.7898219,
+  "_cache_price": 602.5,
+  "_cache_vol": 6.489548841043055
+}

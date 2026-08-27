@@ -1,0 +1,43 @@
+{
+  "symbol": "GESHIP",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1695.5,
+    "reasoning": "The stock is showing strong bullish momentum with a high ADX and RSI, indicating potential for further upside. The breakout above the current resistance level could lead to significant gains."
+  },
+  "targets": {
+    "t1": 1720.0,
+    "t2": 1750.0,
+    "t3": 1785.0,
+    "t4_trail": 1800.0
+  },
+  "stop_loss_price": 1650.0,
+  "intraday_target": 1705.0,
+  "eod_prediction": 1725.0,
+  "catalysts": [
+    "Strong ADX and RSI indicating bullish momentum",
+    "Price trading above SMA20 and VWAP",
+    "Bull market rally"
+  ],
+  "risk_factors": [
+    "Potential market volatility due to FII allocation cuts",
+    "Overbought conditions may lead to short-term corrections"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91695.50 for entry confirmation.",
+  "analysis": "GESHIP is currently in a strong bullish phase, supported by high ADX and RSI values, indicating robust buying interest. Despite the overbought conditions, the ongoing bull market suggests that these are signs of strength rather than exhaustion. The stock's position above key moving averages and VWAP further supports the bullish thesis. However, investors should remain cautious of potential market volatility due to external factors such as FII allocation cuts. A breakout above \u20b91695.50 would confirm the continuation of the upward trend, making it an ideal entry point for capitalizing on the momentum.",
+  "council_debate": {
+    "quant": "GESHIP is currently experiencing strong bullish momentum, indicated by a high ADX value of 38.42, a rising On-Balance Volume (OBV), and an elevated Relative Strength Index (RSI) of 66.91, suggesting robust buyer interest. Additionally, the price is trading well above both its 20-day simple moving average (SMA) and the Volume-Weighted Average Price (VWAP), further reinforcing the momentum trend.",
+    "risk_manager": "In a SIDEWAYS regime with VIX at 18.91 and a PCR of 1.0, the market exhibits signs of low volatility and cautious investor sentiment, which may limit significant upside volatility. However, the recent news regarding FII allocation cuts in top bluechip stocks could signal potential downside risks, suggesting investors should remain vigilant and consider protective measures for their portfolios.",
+    "contrarian": "Buying GESHIP at the current price of \u20b91681.90 appears risky given its recent overbought status, as indicated by an RSI of 66.91 and an MFI reading of 91.90, suggesting potential price corrections ahead. Additionally, with the stock trading above its SMA20 and BB upper band, it may not have the sustainable momentum needed to justify further upside, making it a less attractive entry point for investors."
+  },
+  "_cached_at": 1779253468.860248,
+  "_cache_price": 1681.9000244140625,
+  "_cache_vol": 5.170669447774315
+}

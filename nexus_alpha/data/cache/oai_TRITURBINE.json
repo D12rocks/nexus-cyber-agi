@@ -1,0 +1,44 @@
+{
+  "symbol": "TRITURBINE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Bullish MACD, High RSI",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 665.5,
+    "reasoning": "The stock is in a strong uptrend with significant volume and momentum indicators supporting further upside potential. Buying on breakout ensures entry into a confirmed continuation of the trend."
+  },
+  "targets": {
+    "t1": 680.0,
+    "t2": 695.0,
+    "t3": 710.0,
+    "t4_trail": 725.0
+  },
+  "stop_loss_price": 640.0,
+  "intraday_target": 675.0,
+  "eod_prediction": 690.0,
+  "catalysts": [
+    "Strong earnings report",
+    "Sector rotation into industrials",
+    "Positive macroeconomic indicators"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "Sector-specific news",
+    "Unexpected geopolitical events"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or weakening momentum, particularly if RSI exceeds 80.",
+  "analysis": "Triveni Turbine Limited is exhibiting strong bullish momentum, supported by high ADX and bullish MACD signals. Despite the overbought RSI, the current bull market conditions suggest that overbought levels may indicate strength rather than a reversal. The stock's price action, coupled with significant volume, suggests a potential breakout opportunity. The risk-reward ratio is favorable, and the stock should be monitored for any signs of reversal or weakening momentum.",
+  "council_debate": {
+    "quant": "Triveni Turbine Limited (TRITURBINE) is currently exhibiting strong momentum, highlighted by an RSI of 73.17, suggesting overbought conditions, coupled with a significant volume surge ratio of 10.13, indicating heightened trading interest. Furthermore, the ADX at 35.11 shows a robust trend strength, supported by an upward trajectory in the price relative to key moving averages and Bollinger Bands, reinforcing the likelihood of sustaining upward momentum in the near term.",
+    "risk_manager": "In a sideways market with a VIX of 18.73, indicating low volatility and uncertainty, downside risk remains moderate but present, particularly as fundamental discrepancies among individual stocks, such as Zydus Lifesciences' surge and PI Industries' decline, may heighten volatility. The put-call ratio of 1.0 suggests a balanced sentiment among traders, yet stocks like Triveni Turbine, which is currently overbought with a high RSI of 73.17, could face corrections as market participants reassess their positions following the recent spikes.",
+    "contrarian": "Buying Triveni Turbine Limited (TRITURBINE) at \u20b9651.25 may be a poor decision given its overbought conditions indicated by an RSI of 73.17 and a Stochastic level at 90.39, suggesting that the stock is due for a correction. Additionally, the current price is significantly above the 20-day SMA of \u20b9583.34 and approaching its 52-week high, which could signal a potential pullback as profit-taking occurs among investors."
+  },
+  "_cached_at": 1779255906.4138439,
+  "_cache_price": 651.25,
+  "_cache_vol": 10.126631135915513
+}

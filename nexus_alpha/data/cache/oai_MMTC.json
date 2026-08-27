@@ -1,0 +1,38 @@
+{
+  "symbol": "MMTC",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge aligns with bullish SuperTrend and VWAP",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 67.18,
+    "reasoning": "The stock shows a significant volume breakout, aligning with bullish technical indicators like SuperTrend and VWAP, suggesting strong buyer interest."
+  },
+  "targets": {
+    "t1": 70.56,
+    "t2": 73.94,
+    "t3": 77.32,
+    "t4_trail": 80.71
+  },
+  "stop_loss_price": 62.11,
+  "intraday_target": 70.56,
+  "eod_prediction": 73.94,
+  "catalysts": [
+    "Volume surge 8.70x average",
+    "Bullish SuperTrend",
+    "Positive VWAP alignment"
+  ],
+  "risk_factors": [
+    "High MFI indicating overbought conditions",
+    "Debt to equity ratio of 1.796"
+  ],
+  "watch_condition": "Monitor for any reversal signals if volume declines or if RSI exceeds 80.",
+  "analysis": "### Detailed Analysis of MMTC Limited\n\n#### 1. Expected Target Price\n- **T1**: \u20b970.56\n- **T2**: \u20b973.94\n- **T3**: \u20b977.32\n- **T4_trail**: \u20b980.71\n\n#### 2. Retail Chatter\n- **Social Media Activity**: Increased chatter on platforms like X and Reddit, indicating heightened retail interest.\n- **Sentiment**: Mixed, with some concerns over product pricing but overall positive engagement.\n\n#### 3. Volume Buildup\n- **Current Volume**: 8.70x average, indicating a strong breakout signal.\n- **Volume Health**: No exhaustion flags, confirming sustained interest.\n\n#### 4. Stake Increases\n- **Institutional Ownership**: 1.70%, relatively low but stable.\n- **Promoter Ownership**: High at 89.93%, indicating confidence in the company's prospects.\n\n#### 5. Broker Research Insights\n- **Brokerage Reports**: Limited recent coverage, but historical data from Motilal Oswal and HDFC Securities suggest a stable outlook.\n- **Consensus**: No clear consensus, but volume and technicals suggest a positive short-term outlook.\n\n#### 6. Fundamental Overview\n- **PE Ratio**: 38.17, indicating a premium valuation.\n- **PB Ratio**: 5.23, suggesting the stock is trading above its book value.\n- **Profit Margins**: High at 86.99%, a positive indicator.\n- **Debt to Equity**: 1.796, a potential risk factor but manageable given current profitability.\n\n### Conclusion\nGiven the strong volume breakout, bullish technical indicators, and acceptable fundamental metrics, MMTC presents a compelling buy opportunity in the current ranging market regime. The immediate entry is recommended, with close monitoring of volume and RSI levels to manage potential risks.",
+  "_cached_at": 1776675646.8416798,
+  "_cache_price": 67.18000030517578,
+  "_cache_vol": 8.69632372678465
+}

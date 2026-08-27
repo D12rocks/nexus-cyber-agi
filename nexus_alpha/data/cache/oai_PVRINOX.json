@@ -1,0 +1,44 @@
+{
+  "symbol": "PVRINOX",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Rising RSI, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1095.5,
+    "reasoning": "The stock is in a strong upward trend with high ADX and volume surge, indicating potential for further gains."
+  },
+  "targets": {
+    "t1": 1120.0,
+    "t2": 1150.0,
+    "t3": 1180.0,
+    "t4_trail": 1200.0
+  },
+  "stop_loss_price": 1060.0,
+  "intraday_target": 1105.0,
+  "eod_prediction": 1115.0,
+  "catalysts": [
+    "Strong market rally",
+    "Positive sector sentiment",
+    "Increased consumer spending"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Potential market volatility",
+    "Foreign outflows from Indian shares"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91095.5 with sustained volume.",
+  "analysis": "PVR INOX Limited is exhibiting strong bullish momentum, supported by a high ADX and volume surge. Despite the high RSI indicating overbought conditions, the current bull market suggests buying on breakouts. The risk manager's caution is noted, but the overall market sentiment and technical indicators support a buy decision.",
+  "council_debate": {
+    "quant": "PVR INOX Limited is exhibiting strong bullish momentum, supported by a high ADX of 33.05 and a positive trend as indicated by the strong plus DI at 41.21, suggesting a robust upward trend. Additionally, with an RSI of 74.1 indicating overbought conditions and significant volume surges, the security shows strong potential for continued upward movement in the near term, albeit with caution due to potential exhaustion signals.",
+    "risk_manager": "In a sideways market with a VIX of 17.39 and a put-call ratio (PCR) of 1.0, the current environment suggests a cautious approach to risk management, as heightened volatility can lead to sudden market shifts. Given the recent foreign outflows from Indian shares and mixed earnings reports \u2013 including significant rallies in select stocks \u2013 there exists a potential for downside risk if negative sentiment escalates, indicating that investors should remain vigilant with their positions.",
+    "contrarian": "Buying PVR INOX Limited (PVRINOX) at this price of \u20b91084.75 is a poor choice, given its high relative strength index (RSI) of 74.1, indicating that the stock is likely overbought and may soon face a correction. Additionally, the steep trailing price-to-earnings (P/E) ratio of 490.57, coupled with weak profit margins and high debt-to-equity ratio, raises significant concerns about the sustainability of its current valuation as economic conditions shift."
+  },
+  "_cached_at": 1777453183.09272,
+  "_cache_price": 1084.75,
+  "_cache_vol": 1.546514902205881
+}

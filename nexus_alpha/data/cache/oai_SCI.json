@@ -1,0 +1,44 @@
+{
+  "symbol": "SCI",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Price above SMA, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 309.36,
+    "reasoning": "The stock is in a strong upward momentum with a high ADX and volume surge, indicating continued price appreciation."
+  },
+  "targets": {
+    "t1": 320.0,
+    "t2": 330.0,
+    "t3": 340.0,
+    "t4_trail": 345.0
+  },
+  "stop_loss_price": 300.0,
+  "intraday_target": 315.0,
+  "eod_prediction": 325.0,
+  "catalysts": [
+    "Strong upward momentum",
+    "Volume surge",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "Foreign outflows",
+    "Economic uncertainties",
+    "Potential mean reversion"
+  ],
+  "watch_condition": "Monitor for any significant changes in macroeconomic conditions or sentiment shifts.",
+  "analysis": "The Shipping Corporation of India (SCI) is currently experiencing strong upward momentum, supported by a high ADX and significant volume surge. Despite the overbought condition, the ongoing bull market suggests that this is a sign of strength. The risk manager's caution is noted, but the overall bullish sentiment and technical indicators support a BUY decision. The stock is expected to continue its upward trajectory, with potential targets set at \u20b9320, \u20b9330, and \u20b9340. A stop loss is placed at \u20b9300 to manage downside risk.",
+  "council_debate": {
+    "quant": "The Shipping Corporation of India (SCI) is currently experiencing strong upward momentum, as indicated by a high ADX of 54.35 and an RSI of 71.93, suggesting a robust trend with potential for continued price appreciation. Additionally, the significant volume surge ratio of 2.16 and an upward trajectory in the OBV confirm buyer interest, indicating a strong likelihood of sustaining this momentum in the near term.",
+    "risk_manager": "In the current sideways market regime, with a VIX of 17.15 indicating moderate volatility, downside risk for stocks like Shipping Corporation of India (SCI) is tempered by strong recent performance and bullish technical indicators, including a robust trend strength and a confirmed upward momentum. However, the significant foreign outflows from Indian equities and prevailing economic uncertainties signal the need for caution, as any negative shifts in sentiment or macroeconomic conditions could still pose threats to ongoing gains.",
+    "contrarian": "Buying Shipping Corporation of India (SCI) at its current price of \u20b9309.36 is risky due to its overbought condition, as indicated by an RSI of 71.93 and a stochastic oscillator in the overbought zone, suggesting a potential price correction. Additionally, the stock\u2019s recent strong performance has pushed it significantly above the 20-day simple moving average (SMA), which raises concerns about sustainability and indicates a high likelihood of mean reversion in the near term."
+  },
+  "_cached_at": 1777450585.669983,
+  "_cache_price": 309.3599853515625,
+  "_cache_vol": 2.1637897713432173
+}

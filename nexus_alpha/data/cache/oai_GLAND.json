@@ -1,0 +1,44 @@
+{
+  "symbol": "GLAND",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 2250,
+    "reasoning": "The stock is in a strong upward trend, and buying on a breakout above recent highs aligns with the current bull market momentum."
+  },
+  "targets": {
+    "t1": 2300,
+    "t2": 2350,
+    "t3": 2400,
+    "t4_trail": 2450
+  },
+  "stop_loss_price": 2200,
+  "intraday_target": 2275,
+  "eod_prediction": 2300,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive sector outlook",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Sector volatility",
+    "Potential profit-taking"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b92250 with sustained volume.",
+  "analysis": "Despite overbought indicators, the current bull market conditions suggest that GLAND Pharma is poised for further gains. The high ADX indicates a strong trend, and buying on a breakout aligns with the market's momentum. Caution is advised due to potential volatility, but the risk-reward ratio remains favorable.",
+  "council_debate": {
+    "quant": "GLAND Pharma has demonstrated strong momentum indicators, evidenced by a high ADX of 42.74, suggesting a robust trend in the price movement. However, with the RSI at 76.18 and Stochastic at 88.80 indicating overbought conditions, a potential pullback could occur despite the overall upward trend, necessitating caution for short-term traders.",
+    "risk_manager": "In the current sideways market with a VIX of 18.73 and a PCR of 1.0, Gland Pharma\u2019s stock is exhibiting signs of being overbought, evidenced by its high RSI of 76.18 and bearish stochastic signals, indicating potential downside risk. Moreover, given the recent volatility in the healthcare sector, particularly with the surge in Gland's share price following strong earnings, caution is warranted as profit-taking could lead to a price correction.",
+    "contrarian": "Buying GLAND Pharma Limited at the current price of \u20b92233.80 is ill-advised as the stock is in an overbought condition, evident from the high RSI of 76.18 and a Money Flow Index of 97.25, signaling potential for a price correction. Additionally, the market consensus is bearish, with analysts projecting a target of only \u20b92151.46, suggesting a limited upside and a significant risk of loss."
+  },
+  "_cached_at": 1779255864.9570591,
+  "_cache_price": 2233.800048828125,
+  "_cache_vol": 10.069389726771279
+}

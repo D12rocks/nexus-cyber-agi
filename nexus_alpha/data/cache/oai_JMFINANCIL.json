@@ -1,0 +1,42 @@
+{
+  "symbol": "JMFINANCIAL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 2,
+  "momentum_status": "Rising",
+  "indicator_confluence": "RSI and MACD bullish, but overbought conditions present",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 138.5,
+    "reasoning": "Wait for a pullback to reduce risk given overbought conditions."
+  },
+  "targets": {
+    "t1": 145.0,
+    "t2": 148.5,
+    "t3": 152.0,
+    "t4_trail": 155.0
+  },
+  "stop_loss_price": 135.0,
+  "intraday_target": 143.0,
+  "eod_prediction": 144.5,
+  "catalysts": [
+    "Strong quarterly earnings from sector peers",
+    "Positive sentiment in financial sector"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility"
+  ],
+  "watch_condition": "Monitor for a dip to ideal entry level or a breakout above \u20b9145 with volume.",
+  "analysis": "JM Financial Limited shows strong momentum with bullish indicators, but overbought conditions and high debt levels suggest caution. A watchful approach is recommended, waiting for a better entry point or confirmation of continued upward momentum.",
+  "council_debate": {
+    "quant": "JM Financial Limited is currently exhibiting strong upward momentum, as indicated by its RSI of 64.64, which suggests that the stock is gaining bullish strength while remaining below the overbought threshold. Additionally, the price is trading above key moving averages such as the 20-day SMA and the VWAP, combined with a high volume surge ratio of 1.66, reinforcing the bullish momentum and signaling potential for continued upward movement.",
+    "risk_manager": "In a sideways market with a VIX of 18.73 and a PCR of 1.0, the mixed signals from recent news, particularly the significant drop in RBL Bank shares despite impressive profit growth, indicate investor skepticism and highlight potential downside risks for stocks even amid positive broader trends, like rising prices in renewable energy and strong quarterly earnings from companies like Hindustan Zinc and India Cements. Consequently, the current market environment underscores the importance of selective stock picking and robust risk management strategies to navigate potential volatility, especially as some sectors experience sharp corrections amidst overall market stagnation.",
+    "contrarian": "Buying JM Financial Limited at \u20b9141 is a precarious decision given its current overbought conditions, as evidenced by a high RSI of 64.6 and a stochastics reading suggesting it is in an overbought zone. Additionally, the substantial debt-to-equity ratio of 104.1 raises concerns about financial stability and potential vulnerability to market fluctuations, making it a risky investment in a sector that is currently underperforming."
+  },
+  "_cached_at": 1777273594.167563,
+  "_cache_price": 141.0500030517578,
+  "_cache_vol": 1.6616974580298325
+}

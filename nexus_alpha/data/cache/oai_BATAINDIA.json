@@ -1,0 +1,35 @@
+{
+  "symbol": "BATAINDIA",
+  "action": "WATCH",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 646.1,
+    "reasoning": "Current market conditions are bearish, and while volume is strong, the lack of bullish signals suggests waiting for a clearer reversal."
+  },
+  "targets": {
+    "t1": 675.45,
+    "t2": 704.81,
+    "t3": 734.16,
+    "t4_trail": 763.51
+  },
+  "stop_loss_price": 602.07,
+  "intraday_target": 675.45,
+  "eod_prediction": 646.1,
+  "catalysts": [],
+  "risk_factors": [
+    "High PE ratio indicating overvaluation",
+    "Weak sector performance",
+    "High debt-to-equity ratio"
+  ],
+  "watch_condition": "Monitor for bullish signals or a reversal pattern before entering.",
+  "analysis": "BATAINDIA is currently in a downtrend with weak bullish signals despite high volume. The stock is showing signs of fading momentum, suggesting a cautious approach.",
+  "_cached_at": 1775448737.784863,
+  "_cache_price": 646.0999755859375,
+  "_cache_vol": 2.548210583105512
+}

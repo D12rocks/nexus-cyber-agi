@@ -1,0 +1,37 @@
+{
+  "symbol": "UBL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 1,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1510.1,
+    "reasoning": "Current price is at the ideal entry point, but lack of strong bullish signals suggests waiting for confirmation."
+  },
+  "targets": {
+    "t1": 1560.69,
+    "t2": 1611.27,
+    "t3": 1661.86,
+    "t4_trail": 1712.44
+  },
+  "stop_loss_price": 1434.22,
+  "intraday_target": 1560.69,
+  "eod_prediction": 1515,
+  "catalysts": [
+    "Positive sector performance",
+    "Increased consumer spending"
+  ],
+  "risk_factors": [
+    "Market volatility",
+    "Potential earnings miss"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "UBL shows healthy volume but lacks strong bullish indicators. The current market regime is ranging, suggesting caution before entering.",
+  "_cached_at": 1776831102.6285682,
+  "_cache_price": 1510.0999755859375,
+  "_cache_vol": 3.356351180636792
+}

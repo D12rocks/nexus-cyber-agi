@@ -1,0 +1,44 @@
+{
+  "symbol": "ENDURANCE TECHNO. LTD.",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Volume Surge, RSI above 60, MACD positive",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 2525.5,
+    "reasoning": "The stock is trading near its upper Bollinger Band, indicating potential for a breakout in a strong bull market."
+  },
+  "targets": {
+    "t1": 2550.0,
+    "t2": 2580.0,
+    "t3": 2610.0,
+    "t4_trail": 2650.0
+  },
+  "stop_loss_price": 2480.0,
+  "intraday_target": 2540.0,
+  "eod_prediction": 2560.0,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market rally",
+    "Elevated volume activity"
+  ],
+  "risk_factors": [
+    "Geopolitical tensions",
+    "High P/E ratio",
+    "Negative news sentiment"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b92525.50 with sustained volume.",
+  "analysis": "Despite the contrarian view highlighting overbought conditions and potential headwinds, the strong technical indicators and current bull market environment suggest a buying opportunity on breakout. The elevated volume and positive momentum indicators support a bullish outlook, with a focus on managing risks through a well-defined stop-loss and target strategy.",
+  "council_debate": {
+    "quant": "The momentum for ENDURANCE TECHNO. LTD. appears to be strong, as indicated by its RSI of 63.69 and a positive MACD histogram of 19.02, suggesting upward price potential. Additionally, the bullish trend is supported by elevated volume activity, with a volume surge ratio of approximately 3.98 and the price trading above key moving averages, indicating healthy buying interest.",
+    "risk_manager": "In the current sideways market regime, with a VIX of 17.18 indicating moderate volatility and a put/call ratio of 1.0 reflecting a balanced sentiment, stocks like Endurance Tech may face downside risks despite strong technical indicators. The recent negative news sentiment, particularly around volatility and geopolitical tensions, poses a risk to further price appreciation, suggesting caution even amidst bullish trends in mid and small-cap sectors.",
+    "contrarian": "Buying Endurance Technology Ltd. at \u20b92517.10 is a perilous decision, primarily due to its trading close to the upper band of its Bollinger Bands, suggesting it's overbought and due for a correction. Additionally, with a high price-to-earnings ratio and recent negative news flow, the stock faces significant headwinds that could lead to disappointing returns in the near term."
+  },
+  "_cached_at": 1778225718.900403,
+  "_cache_price": 2517.10009765625,
+  "_cache_vol": 3.9767605514822386
+}

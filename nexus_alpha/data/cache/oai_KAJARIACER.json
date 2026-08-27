@@ -1,0 +1,37 @@
+{
+  "symbol": "KAJARIACER",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 3,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Mixed signals with some bullish indicators but overall trend is down.",
+  "risk_reward_ratio": 1.35,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 974.05,
+    "reasoning": "Current price is at a resistance level with mixed signals; waiting for a dip could provide a better entry."
+  },
+  "targets": {
+    "t1": 1022.04,
+    "t2": 1070.04,
+    "t3": 1118.03,
+    "t4_trail": 1166.02
+  },
+  "stop_loss_price": 902.06,
+  "intraday_target": 1022.04,
+  "eod_prediction": 1000,
+  "catalysts": [
+    "Improved volume indicating potential interest",
+    "Sector performance showing resilience"
+  ],
+  "risk_factors": [
+    "Market trend is currently down",
+    "High PE ratio indicating potential overvaluation"
+  ],
+  "watch_condition": "Monitor for a breakout above \u20b9974.05 with increased volume.",
+  "analysis": "KAJARIACER shows some bullish indicators with strong volume, but the overall market trend is down. It's advisable to watch for a dip or a clearer bullish signal before entering.",
+  "_cached_at": 1775214396.043991,
+  "_cache_price": 974.0499877929688,
+  "_cache_vol": 2.8164818301735215
+}

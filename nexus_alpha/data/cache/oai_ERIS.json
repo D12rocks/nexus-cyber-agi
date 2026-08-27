@@ -1,0 +1,37 @@
+{
+  "symbol": "ERIS",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 4,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Mixed signals with caution on volume health",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1407.2,
+    "reasoning": "Current price is at the ideal entry point, but volume is not strong enough to confirm a bullish breakout."
+  },
+  "targets": {
+    "t1": 1460.14,
+    "t2": 1513.09,
+    "t3": 1566.03,
+    "t4_trail": 1618.97
+  },
+  "stop_loss_price": 1327.79,
+  "intraday_target": 1460.14,
+  "eod_prediction": 1450,
+  "catalysts": [
+    "Sector performance improvement",
+    "Potential news on healthcare regulations"
+  ],
+  "risk_factors": [
+    "Low volume confirmation",
+    "High PE ratio indicating overvaluation"
+  ],
+  "watch_condition": "Monitor for increased volume and bullish confirmation signals",
+  "analysis": "Eris Lifesciences is showing mixed signals with a strong SuperTrend and EMA alignment, but caution is warranted due to low volume and a bearish OBV. Watch for a potential dip entry to capitalize on upward momentum.",
+  "_cached_at": 1777002457.8817978,
+  "_cache_price": 1407.199951171875,
+  "_cache_vol": 1.383365401905032
+}

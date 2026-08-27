@@ -1,0 +1,44 @@
+{
+  "symbol": "ABSLAMC",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.78,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX with strong volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1154.5,
+    "reasoning": "The stock is exhibiting strong momentum with a high ADX and volume surge, indicating a potential breakout above resistance."
+  },
+  "targets": {
+    "t1": 1175.0,
+    "t2": 1190.0,
+    "t3": 1210.0,
+    "t4_trail": 1230.0
+  },
+  "stop_loss_price": 1120.0,
+  "intraday_target": 1165.0,
+  "eod_prediction": 1180.0,
+  "catalysts": [
+    "Strong upward momentum",
+    "Increased buying interest",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "Overbought conditions",
+    "Economic landscape uncertainties"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91153.80 with sustained volume",
+  "analysis": "Despite the overbought conditions indicated by stochastic and MFI, the high ADX and volume surge suggest a robust trend. In a bull market, these conditions often precede further upward movement. The risk manager's concerns are noted, but the overall bullish sentiment and market conditions favor a breakout strategy.",
+  "council_debate": {
+    "quant": "ABSLAMC is currently exhibiting strong upward momentum, with a high ADX reading of 47.66 indicating a robust trend and an RSI of 63.78 suggesting that the price is not yet overbought. Furthermore, the recent volume surge ratio of 2.18 confirms the momentum, highlighting increased buying interest that could propel the stock above resistance levels at \u20b91153.80.",
+    "risk_manager": "In a sideways market characterized by a VIX of 18.37 and a put-call ratio of 1.0, the current economic landscape presents potential downside risks despite the bullish sentiment surrounding select steel stocks and active investment in smallcaps. Additionally, the notable decline in Aditya Birla Sun Life AMC's Q4 performance, coupled with mixed signals on stock momentum and overbought conditions, raises concerns about the overall stability and potential corrections in the market.",
+    "contrarian": "Buying ABSLAMC at \u20b91065.0 appears precarious given that the asset is currently in an overbought condition, with both the stochastic and money flow indicators indicating high levels, suggesting potential price correction ahead. Furthermore, while the price is significantly above its 20-day simple moving average and above historical lows, the consensus score reflects strong bearish sentiment, raising concerns about its sustainability at these levels."
+  },
+  "_cached_at": 1777283106.243537,
+  "_cache_price": 1065.0,
+  "_cache_vol": 2.179483480750794
+}

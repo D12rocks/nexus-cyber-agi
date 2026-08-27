@@ -1,0 +1,44 @@
+{
+  "symbol": "AARTIIND",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High RSI and ADX with declining volume",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 510.5,
+    "reasoning": "The stock is in a strong bull rally, and buying on breakout ensures entry at a confirmed upward momentum."
+  },
+  "targets": {
+    "t1": 520.0,
+    "t2": 530.0,
+    "t3": 545.0,
+    "t4_trail": 555.0
+  },
+  "stop_loss_price": 495.0,
+  "intraday_target": 515.0,
+  "eod_prediction": 525.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "High valuation",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9510.5 with sustained volume",
+  "analysis": "Aarti Industries Ltd is currently exhibiting strong bullish momentum, supported by a high RSI and ADX. Despite being in the overbought zone, the ongoing bull market suggests that this is a sign of strength. The stock is poised for a breakout, and buying at this point could capitalize on further upward movement. However, investors should remain cautious of potential pullbacks due to high valuation and market volatility.",
+  "council_debate": {
+    "quant": "Aarti Industries Ltd (AARTIIND) exhibits strong momentum as indicated by a high RSI of 75.22 and a bullish ADX of 35.44, suggesting a persistent upward trend. However, with the stock currently in the overbought zone and showing declining volume bars, caution is warranted as it may face potential pullbacks or consolidation in the near term.",
+    "risk_manager": "In the current trending down market environment, Aarti Industries Ltd. displays a strong technical momentum but is exhibiting signs of overbought conditions, as indicated by a high RSI and stochastics. With the VIX at 19.13 and the PCR at 1.0, the potential for volatility and profit-taking increases, posing downside risks to the stock's price, particularly given the recent dip in volume and the presence of declining momentum bars.",
+    "contrarian": "Investing in Aarti Industries Ltd at the current price of \u20b9503.75 is risky, as the stock's RSI of 75.22 indicates it is significantly overbought, suggesting a potential price correction. Additionally, with a trailing P/E ratio of 48.40\u2014well above the industry average\u2014valuation concerns are heightened, making it a poor entry point for new investors."
+  },
+  "_cached_at": 1777526347.1860118,
+  "_cache_price": 503.75,
+  "_cache_vol": 1.2684673796541261
+}

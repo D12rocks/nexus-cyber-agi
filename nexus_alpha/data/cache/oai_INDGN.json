@@ -1,0 +1,44 @@
+{
+  "symbol": "INDGN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, ADX, OBV, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 505.5,
+    "reasoning": "The stock is showing strong momentum with bullish indicators. A breakout above \u20b9505.5 confirms continued upward movement."
+  },
+  "targets": {
+    "t1": 526.85,
+    "t2": 550.7,
+    "t3": 575.0,
+    "t4_trail": 590.0
+  },
+  "stop_loss_price": 490.0,
+  "intraday_target": 515.0,
+  "eod_prediction": 530.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market correction",
+    "Macroeconomic uncertainties"
+  ],
+  "watch_condition": "Monitor for breakout confirmation above \u20b9505.5",
+  "analysis": "Indegene Limited is exhibiting strong bullish momentum supported by key technical indicators. Despite the overbought condition, the current bull market environment suggests that overbought signals may indicate strength rather than a reversal. The stock is positioned for a breakout, with potential targets at \u20b9526.85 and \u20b9550.70. Risk management is crucial due to macroeconomic uncertainties and the company's high debt-to-equity ratio.",
+  "council_debate": {
+    "quant": "Indegene Limited (INDGN) is exhibiting strong momentum characteristics, evidenced by an RSI of 61.09, a strong ADX of 31.93, and positive volume trends, as indicated by a volume surge ratio of 1.59 and a confirming upward OBV. With the current price above key moving averages and bullish indicators pointing towards continued strength, there is a favorable environment for upward price movement towards resistance levels around \u20b9526.85 and \u20b9550.70.",
+    "risk_manager": "In the current market context characterized by a downward trend despite a moderate VIX of 19.35, the PCR at 1.0 suggests a neutral sentiment among investors, indicating potential for cautious trading. While specific stock movements like the positive performance of Indegene Limited may present short-term opportunities, the overall atmosphere remains clouded by macroeconomic factors that could lead to downside risks, necessitating astute risk management strategies.",
+    "contrarian": "Buying Indegene Limited (INDGN) at \u20b9503.0 may be a poor decision due to its overbought condition, as indicated by a high RSI of 61 and stochastic readings showing the stock is in an \"OVERBOUGHT\" zone, suggesting potential for a price correction. Additionally, the substantial debt-to-equity ratio of 4.257 raises concerns about financial stability, making it a risky investment in the long term."
+  },
+  "_cached_at": 1777528806.665426,
+  "_cache_price": 503.0,
+  "_cache_vol": 1.588793783252885
+}

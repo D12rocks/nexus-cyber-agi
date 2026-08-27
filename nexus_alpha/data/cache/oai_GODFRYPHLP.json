@@ -1,0 +1,44 @@
+{
+  "symbol": "GODFRYPHLP",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Bullish Supertrend, Above 20-day SMA",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 2256.0,
+    "reasoning": "The stock is exhibiting strong bullish momentum with a high ADX and confirmed upward trend in OBV. Despite overbought conditions, the bull market context suggests potential for further gains."
+  },
+  "targets": {
+    "t1": 2300.0,
+    "t2": 2350.0,
+    "t3": 2400.0,
+    "t4_trail": 2450.0
+  },
+  "stop_loss_price": 2200.0,
+  "intraday_target": 2280.0,
+  "eod_prediction": 2325.0,
+  "catalysts": [
+    "Strong consumer demand",
+    "Positive sector outlook",
+    "Recent volume surge"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility",
+    "Economic news impact"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or weakening momentum",
+  "analysis": "Godfrey Phillips India Ltd. is currently in a strong bullish phase, supported by technical indicators such as a high ADX and positive OBV trend. Despite the overbought RSI, the ongoing bull market suggests that this could be a sign of strength rather than a reversal. The stock's price above the 20-day SMA further supports a bullish outlook. However, investors should remain cautious of potential risks such as high debt levels and market volatility.",
+  "council_debate": {
+    "quant": "GODFREY PHILLIPS INDIA LTD (GODFRYPHLP) is currently exhibiting strong bullish momentum, indicated by a high ADX of 42.52 and a confirmed upward trend in On-Balance Volume (OBV), suggesting sustained buying pressure. Additionally, the recent volume surge (vol_surge_ratio of 1.74) and price sitting above the 20-day SMA (price_vs_sma20 of 8.09) further reinforce a favorable momentum setup, despite approaching overbought conditions as indicated by the RSI of 62.10 and Stochastic readings above 85.",
+    "risk_manager": "In the current sideways market regime, indicated by a VIX of 18.18 and a put-call ratio at 1.0, downside risk is heightened as investors remain cautious amid mixed performance in individual stocks, exemplified by Edelweiss Financial's 10% decline following a disappointing earnings report. Additionally, volatility indicators suggest a lack of clarity in market momentum, underscoring the importance of closely monitoring economic news and sector performance to gauge potential threats to portfolio stability.",
+    "contrarian": "Buying Godfrey Phillips India Ltd. at \u20b92256.0 is a poor decision given that the stock is currently in the overbought zone, with an RSI of 62.1 and a 20-day SMA price significantly lower at \u20b92087.2, suggesting a potential pullback. Furthermore, the high debt-to-equity ratio of 3.01 raises concerns about financial stability, and the absence of a clear breakout in several technical indicators adds to the uncertainty surrounding future returns."
+  },
+  "_cached_at": 1777543459.3135622,
+  "_cache_price": 2256.0,
+  "_cache_vol": 1.741663280991661
+}

@@ -1,0 +1,39 @@
+{
+  "symbol": "ABREL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with SuperTrend confirmation and positive VWAP alignment.",
+  "risk_reward_ratio": 1.51,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 1326.0,
+    "reasoning": "The stock has shown a significant volume breakout, with a 17.73x average volume surge, indicating strong buying interest. The SuperTrend has flipped to an upward trend, and the VWAP is above, suggesting buyers are in control. The RSI is in a favorable range, and the stock is outperforming the NIFTY index."
+  },
+  "targets": {
+    "t1": 1393.8,
+    "t2": 1461.6,
+    "t3": 1529.4,
+    "t4_trail": 1597.2
+  },
+  "stop_loss_price": 1224.3,
+  "intraday_target": 1393.8,
+  "eod_prediction": 1461.6,
+  "catalysts": [
+    "Recent \u20b91,600 crore bookings in Gurugram project.",
+    "Strong broker consensus with a 'Strong Buy' rating.",
+    "Positive sentiment from retail chatter on social platforms."
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio at 144.576.",
+    "Profit margins are negative, indicating potential financial instability.",
+    "Overbought stochastic indicator."
+  ],
+  "watch_condition": "Monitor for any reversal signals or volume exhaustion.",
+  "analysis": "Aditya Birla Real Estate Ltd (ABREL) presents a compelling buy opportunity based on the Nutana Core Criteria. The stock has experienced a massive volume surge, 17.73 times the average, indicating strong market interest. This is supported by a SuperTrend flip to an upward trend and a VWAP above the current price, suggesting buyers are in control. The RSI is at 63, within the sweet spot range, and the stock has outperformed the NIFTY index by 7.70% over the past five days.\n\nFundamentally, the stock has a strong broker consensus of 'Strong Buy,' with an analyst target price significantly higher than the current price. However, the high debt-to-equity ratio and negative profit margins are potential concerns. Recent news of \u20b91,600 crore bookings in a Gurugram project adds a positive catalyst, enhancing the stock's attractiveness.\n\nGiven the current market regime of 'RANGING,' the stock's strong volume breakout and bullish technical indicators make it a suitable candidate for a buy. The risk-reward ratio is acceptable at 1.51, with a stop-loss set at \u20b91224.30 to manage downside risk. The ideal entry is immediate, with targets set at \u20b91393.80, \u20b91461.60, \u20b91529.40, and a trailing target of \u20b91597.20.",
+  "_cached_at": 1775623296.587511,
+  "_cache_price": 1326.0,
+  "_cache_vol": 17.72975678617174
+}

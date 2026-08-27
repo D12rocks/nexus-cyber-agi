@@ -1,0 +1,37 @@
+{
+  "symbol": "EIHOTEL",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 298,
+    "reasoning": "Current price is at a critical level with potential for a bounce, but overall market sentiment is bearish."
+  },
+  "targets": {
+    "t1": 313.94,
+    "t2": 329.89,
+    "t3": 345.83,
+    "t4_trail": 361.77
+  },
+  "stop_loss_price": 274.09,
+  "intraday_target": 313.94,
+  "eod_prediction": 298,
+  "catalysts": [
+    "Earnings report next week",
+    "Sector recovery potential"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Market volatility due to macroeconomic factors"
+  ],
+  "watch_condition": "Monitor for bullish signals or volume increase",
+  "analysis": "EIHOTEL is currently in a downtrend with mixed signals. While volume is strong, other indicators suggest caution, making it a candidate to watch for potential entry on a dip.",
+  "_cached_at": 1775545343.355126,
+  "_cache_price": 298.0,
+  "_cache_vol": 16.663666435653333
+}

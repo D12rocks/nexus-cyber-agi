@@ -1,0 +1,37 @@
+{
+  "symbol": "360ONE",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Mixed signals with some bullish indicators and caution on volume health.",
+  "risk_reward_ratio": 1.35,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1071.9,
+    "reasoning": "Current price is near the ideal entry, but caution is advised due to the volume health."
+  },
+  "targets": {
+    "t1": 1111.13,
+    "t2": 1150.36,
+    "t3": 1189.59,
+    "t4_trail": 1228.81
+  },
+  "stop_loss_price": 1013.06,
+  "intraday_target": 1111.13,
+  "eod_prediction": 1150.36,
+  "catalysts": [
+    "Market sentiment improvement",
+    "Positive sector news"
+  ],
+  "risk_factors": [
+    "High D/E ratio",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for volume improvement and confirmation of bullish signals.",
+  "analysis": "The stock shows a mix of bullish indicators but is currently in a ranging market. Volume health is a concern, suggesting a cautious approach.",
+  "_cached_at": 1776830966.829447,
+  "_cache_price": 1071.9000244140625,
+  "_cache_vol": 13.278103858482591
+}

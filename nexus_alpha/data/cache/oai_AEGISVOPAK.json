@@ -1,0 +1,44 @@
+{
+  "symbol": "AEGIS VOPAK TERMINALS LTD",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong volume surge, positive OBV, high ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 215.0,
+    "reasoning": "The stock is showing strong bullish momentum with a high ADX and robust volume surge, indicating potential for further upward movement."
+  },
+  "targets": {
+    "t1": 220.0,
+    "t2": 225.0,
+    "t3": 230.0,
+    "t4_trail": 235.0
+  },
+  "stop_loss_price": 205.0,
+  "intraday_target": 218.0,
+  "eod_prediction": 222.0,
+  "catalysts": [
+    "Strong volume surge",
+    "Positive OBV",
+    "High ADX"
+  ],
+  "risk_factors": [
+    "High trailing P/E ratio",
+    "Bearish stochastic crossover",
+    "Declining velocity"
+  ],
+  "watch_condition": "Monitor for any significant shifts in market sentiment or profit-taking that could impact the stock's upward trajectory.",
+  "analysis": "Despite the high trailing P/E ratio and recent bearish stochastic crossover, the strong bullish momentum, supported by a high ADX and robust volume surge, suggests potential for further upward movement. In the current bull market, buying breakouts is advisable, and the stock's positive momentum indicators outweigh the contrarian concerns.",
+  "council_debate": {
+    "quant": "AEGIS VOPAK TERMINALS LTD is currently experiencing strong bullish momentum, supported by a high ADX of 25.89, indicating increasing trend strength, and a robust volume surge ratio of 3.96, suggesting active buying interest. Additionally, the price is trading above its 20-day SMA, with a healthy RSI of 63.23, further reinforcing positive momentum for potential upward price continuation.",
+    "risk_manager": "In the current sideways market regime, characterized by a VIX of 17.18 and a PCR of 1.0, Aegis Vopak's stock, despite showing positive momentum and strong volume surges, poses potential downside risks as it trades above its 20-day SMA amidst declining overall delivery volume. Investors should be cautious, as the relatively high valuation metrics and analyst signals indicate that further price corrections could occur should market sentiment shift or profit-taking ensue in this volatile environment.",
+    "contrarian": "Buying AEGIS VOPAK TERMINALS LTD at \u20b9211.94 could be a risky move given its high trailing P/E ratio of 169.51, suggesting overvaluation compared to historical performance and earnings. Furthermore, the recent bearish stochastic crossover, combined with a declining velocity, indicates that the stock may not sustain its current upward trend and could face downward pressure in the near term."
+  },
+  "_cached_at": 1778225743.4572139,
+  "_cache_price": 211.94000244140625,
+  "_cache_vol": 3.9573186665314735
+}

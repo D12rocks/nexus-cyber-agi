@@ -1,0 +1,44 @@
+{
+  "symbol": "DATAPATTNS",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Positive MACD, Strong OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 4200,
+    "reasoning": "The stock is in a strong bull rally with high ADX and positive MACD, indicating potential for further upside."
+  },
+  "targets": {
+    "t1": 4300,
+    "t2": 4400,
+    "t3": 4500,
+    "t4_trail": 4550
+  },
+  "stop_loss_price": 4050,
+  "intraday_target": 4250,
+  "eod_prediction": 4350,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "Declining volume trends",
+    "Potential market correction"
+  ],
+  "watch_condition": "Monitor for sustained volume increase on breakout",
+  "analysis": "Despite the overbought conditions, the strong ADX and positive MACD suggest continued upward momentum. The declining volume is a concern, but in a powerful bull market, overbought conditions often signal strength. A breakout above \u20b94200 could lead to further gains, with targets set at \u20b94300, \u20b94400, and \u20b94500. A stop-loss at \u20b94050 is recommended to manage downside risk.",
+  "council_debate": {
+    "quant": "The momentum for DATAPATTNS is currently strong, underscored by a high ADX of 40.41 and a robust RSI at 73.44, indicating upward price strength despite being in an overbought stochastic zone. However, caution is warranted due to declining volume trends and a volatile market environment, as indicated by the deteriorating OBV and consecutive declining volume bars.",
+    "risk_manager": "In the current sideways market regime characterized by a relatively low VIX of 16.81 and a PCR of 1.0, there is a nuanced balance between potential upside and downside risks, particularly as promoters of major companies increase stock buybacks to stabilize their share prices amid prevailing market uncertainties. Despite some positive news in the market, such as notable stock performance from companies like Data Patterns and Emmvee Photovoltaic, caution is warranted due to the overbought condition reflected in the RSI readings and recent declining volume trends, which could signal a potential reversal or correction.",
+    "contrarian": "Buying DATA PATTERNS INDIA LTD (DATAPATTNS) at \u20b94153.40 is unwise given its current overbought conditions, with an RSI of 73.44 and a price significantly above its 20-day simple moving average, suggesting a potential price correction. Additionally, with declining volume trends and a consensus score that indicates strong bearish signals, the stock appears to be on shaky ground despite recent gains, indicating that a pullback may be imminent."
+  },
+  "_cached_at": 1777437715.892902,
+  "_cache_price": 4153.39990234375,
+  "_cache_vol": 3.444257626109295
+}

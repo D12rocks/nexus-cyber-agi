@@ -1,0 +1,44 @@
+{
+  "symbol": "HEXT",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong MACD, ADX, and Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 520.5,
+    "reasoning": "The stock is in a strong bull rally with indicators showing sustained buying interest. Buying on breakout aligns with the current market momentum."
+  },
+  "targets": {
+    "t1": 530.0,
+    "t2": 540.0,
+    "t3": 550.0,
+    "t4_trail": 555.0
+  },
+  "stop_loss_price": 505.0,
+  "intraday_target": 525.0,
+  "eod_prediction": 535.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential profit-taking",
+    "Broader market sentiment shift",
+    "Overbought technical indicators"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9520.5 with strong volume",
+  "analysis": "Despite overbought conditions, the overall market is in a powerful bull rally, and Hexaware Technologies Ltd shows strong upward momentum. The alignment of MACD, ADX, and volume surge supports a bullish stance. Buying on breakout is recommended to capitalize on the ongoing momentum.",
+  "council_debate": {
+    "quant": "HEXAWARE TECHNOLOGIES LTD (HEXT) demonstrates strong upward momentum, as indicated by its RSI of 68.48, ADX of 31.75, and confirmation from On-Balance Volume (OBV) suggesting sustained buying interest. However, caution is warranted due to the stochastic oscillator being in the overbought zone, which could signal a potential short-term pullback in price.",
+    "risk_manager": "In a sideways market characterized by a VIX of 18.73 and a PCR of 1.0, the overall volatility is moderate, suggesting a period of consolidation rather than strong directional moves. While Hexaware Technologies shows strong momentum and positive technical indicators, the high RSI of 68.48 and overbought stochastic readings indicate potential downside risk as profit-taking could ensue, particularly if broader market sentiment shifts unfavorably.",
+    "contrarian": "Buying HEXT at the current price of \u20b9515.15 is a risky proposition, especially given the overbought conditions indicated by an RSI of 68.48 and a stochastics reading above 93, suggesting a potential price correction could be imminent. Furthermore, the stock is trading significantly above its 20-day simple moving average, which may elevate the risk of a pullback as investors might seek to lock in profits."
+  },
+  "_cached_at": 1779255927.7807941,
+  "_cache_price": 515.1500244140625,
+  "_cache_vol": 2.117422716364186
+}

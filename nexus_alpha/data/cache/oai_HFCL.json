@@ -1,0 +1,44 @@
+{
+  "symbol": "HFCL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.78,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX and RSI overbought, volume surge, OBV confirmation",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 145.5,
+    "reasoning": "The stock is in a powerful bull rally with strong momentum indicators. Buying on breakout aligns with the current market strength."
+  },
+  "targets": {
+    "t1": 150.0,
+    "t2": 155.0,
+    "t3": 160.0,
+    "t4_trail": 165.0
+  },
+  "stop_loss_price": 138.0,
+  "intraday_target": 147.0,
+  "eod_prediction": 148.5,
+  "catalysts": [
+    "Positive sector news",
+    "Strong market rally",
+    "Increased buying interest"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "Potential profit-taking",
+    "High P/E ratio"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9145.5 with sustained volume.",
+  "analysis": "Despite the overbought condition, the strong ADX and volume surge suggest continued upward momentum. The market's bullish nature supports buying breakouts, with a focus on managing risk through a well-placed stop loss.",
+  "council_debate": {
+    "quant": "HFCL exhibits strong bullish momentum, as indicated by its exceptionally high Relative Strength Index (RSI) of 85.26 and a robust trend strength reflected in the ADX of 94.84, suggesting a strong upward trend despite the recent price pullback. Additionally, the significant volume surge ratio of 2.67 confirms increasing buying interest, further reinforcing the momentum for potential continuation towards resistance levels, despite currently being in an overbought condition.",
+    "risk_manager": "In the current sideways market regime, coupled with a VIX of approximately 17 and a PCR of 1.0, HFCL poses a downside risk due to its overbought RSI and the potential for profit-taking after a significant surge in share price. Moreover, despite positive sector news, the lack of a confirmed breakout and bearish stochastic signals suggest that investors should proceed with caution, as the stock may face downward pressure in the near term.",
+    "contrarian": "Buying HFCL Limited at \u20b9142.11 is a terrible idea given its extremely high RSI of 85.26, indicating it is in an overbought condition, and the looming bearish stochastic cross, suggesting that a price pullback is likely. Additionally, the trailing P/E ratio of 383.24 is unsustainably high, implying that the current price is not justified by its earnings, leaving investors vulnerable to significant corrections."
+  },
+  "_cached_at": 1778225366.41506,
+  "_cache_price": 142.11000061035156,
+  "_cache_vol": 2.6678210908977236
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "MPHASIS",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "EMA crossover, ADX stable, volume surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 2350,
+    "reasoning": "The stock is showing strong bullish momentum with a positive EMA crossover and volume surge, indicating a potential breakout above recent resistance levels."
+  },
+  "targets": {
+    "t1": 2400,
+    "t2": 2450,
+    "t3": 2500,
+    "t4_trail": 2550
+  },
+  "stop_loss_price": 2280,
+  "intraday_target": 2380,
+  "eod_prediction": 2425,
+  "catalysts": [
+    "Positive earnings report",
+    "Sector rotation into tech",
+    "Institutional buying"
+  ],
+  "risk_factors": [
+    "Market volatility due to geopolitical tensions",
+    "Sector-specific regulatory changes",
+    "Macroeconomic downturn"
+  ],
+  "watch_condition": "Monitor for sustained volume above average and RSI maintaining above 70.",
+  "analysis": "Mphasis Limited is currently exhibiting strong bullish momentum, supported by a positive EMA crossover and a significant volume surge. Despite the broader market's volatility, the stock's technical indicators suggest a potential breakout. The risk manager's concerns about market uncertainty are valid, but in the context of a powerful bull rally, the stock's overbought status is a sign of strength. The contrarian view highlights valuation concerns, but the current market dynamics favor momentum plays. A buy setup is recommended, with a focus on breakout levels and maintaining a disciplined stop-loss strategy.",
+  "council_debate": {
+    "quant": "Mphasis Limited currently exhibits bullish momentum, as indicated by the positive trends in its RSI, EMA cross, and ADX, coupled with a substantial volume surge ratio of 2.20, confirming upward price movement. Additionally, with the price hovering just above the 20-day SMA and strong volume health, the likelihood of continued upward momentum appears favorable, despite a recent bearish supertrend indication.",
+    "risk_manager": "In the current trending down regime, combined with a VIX at 18.5 and a put-call ratio of 1.0, the market exhibits increased uncertainty, suggesting potential downside risks as investor sentiment shifts towards caution. Stocks like HUL and Force Motors are experiencing notable declines, indicating underlying weaknesses that could magnify volatility, especially in a market where high-volume movements, such as the one seen with Mphasis, may not be sufficient to offset overall bearish trends.",
+    "contrarian": "Buying Mphasis Limited at the current price of \u20b92324.60 is a risky move given the stock's proximity to its 52-week high of \u20b93037.20, coupled with weak consensus strength and a recent trend signal indicating a potential downturn. Additionally, with a trailing P/E ratio of 24.64 and a price-to-book ratio of 4.35, the stock appears overvalued, particularly in a sector where growth is increasingly uncertain and macroeconomic conditions continue to pose risks."
+  },
+  "_cached_at": 1777536164.9632351,
+  "_cache_price": 2324.60009765625,
+  "_cache_vol": 2.2037994895821695
+}

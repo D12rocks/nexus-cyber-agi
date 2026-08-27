@@ -1,0 +1,44 @@
+{
+  "symbol": "WHIRLPOOL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, OBV",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1005.0,
+    "reasoning": "The stock is in a strong uptrend with confirmed volume support and momentum indicators. Buying on breakout aligns with the current bull market conditions."
+  },
+  "targets": {
+    "t1": 1025.0,
+    "t2": 1050.0,
+    "t3": 1075.0,
+    "t4_trail": 1100.0
+  },
+  "stop_loss_price": 980.0,
+  "intraday_target": 1015.0,
+  "eod_prediction": 1030.0,
+  "catalysts": [
+    "Strong earnings report",
+    "Positive industry outlook",
+    "Increased consumer demand"
+  ],
+  "risk_factors": [
+    "Market volatility",
+    "Potential profit-taking",
+    "High debt-to-equity ratio"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91005.0 with sustained volume.",
+  "analysis": "Despite the overbought conditions, the current bull market environment and strong technical indicators suggest that Whirlpool is poised for further gains. The momentum is accelerating, and the volume surge supports a breakout strategy. While there are risks associated with high valuations and market volatility, the overall sentiment remains bullish, and the potential for further upside is significant.",
+  "council_debate": {
+    "quant": "WHIRLPOOL exhibits strong momentum signals, highlighted by a high RSI of 74.78 and a robust ADX of 38.21, indicating a strong and established trend. Additionally, significant volume anomalies such as a 1.75x surge and confirmation from the On-Balance Volume (OBV) suggest that buying pressure is intensifying, supporting a bullish outlook.",
+    "risk_manager": "In a sideways market with a VIX of 17.92 and a put-call ratio of 1.0, the potential for volatility remains heightened, suggesting a cautious approach as sentiment may shift. Although Whirlpool's technical indicators show strong upward momentum, it is currently overbought, which indicates a risk of price correction due to profit-taking or adverse market influences.",
+    "contrarian": "Buying Whirlpool of India Ltd. at the current price of \u20b9997.0 is a risky move, as the relative strength index (RSI) of 74.77 and a stochastics reading indicating overbought conditions suggest that the stock is overpriced and potentially due for a correction. Additionally, the high trailing P/E ratio of 38.06 and substantial debt-to-equity ratio of 6.33 raise concerns about its financial health, making it difficult to justify further price appreciation in the near term."
+  },
+  "_cached_at": 1777368533.277453,
+  "_cache_price": 997.0,
+  "_cache_vol": 1.7508103243326947
+}

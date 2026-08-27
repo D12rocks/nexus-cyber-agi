@@ -1,0 +1,39 @@
+{
+  "symbol": "TATAINVEST",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong bullish indicators but overbought RSI",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 731.3,
+    "reasoning": "Current price is at an ideal entry point, but RSI is above 72 indicating potential overbought conditions."
+  },
+  "targets": {
+    "t1": 764.51,
+    "t2": 797.72,
+    "t3": 830.93,
+    "t4_trail": 864.14
+  },
+  "stop_loss_price": 681.48,
+  "intraday_target": 764.51,
+  "eod_prediction": 797.72,
+  "catalysts": [
+    "Strong volume confirmation",
+    "Positive sector performance",
+    "Market stability in financial services"
+  ],
+  "risk_factors": [
+    "High PE ratio indicating potential overvaluation",
+    "RSI nearing overbought territory",
+    "Market volatility could impact performance"
+  ],
+  "watch_condition": "Monitor for a dip or consolidation before entry",
+  "analysis": "TATAINVEST shows strong bullish signals with significant volume, but the RSI indicates it may be overbought. A pullback could provide a better entry opportunity.",
+  "_cached_at": 1776843209.4756732,
+  "_cache_price": 731.2999877929688,
+  "_cache_vol": 2.634552737275034
+}

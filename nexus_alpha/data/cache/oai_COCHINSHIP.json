@@ -1,0 +1,44 @@
+{
+  "symbol": "COCHINSHIP",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Volume Surge, Positive MACD, Bullish HMA and EMA",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1805,
+    "reasoning": "The stock is in a strong uptrend with robust technical indicators. Despite overbought conditions, the bull market context suggests further upside potential."
+  },
+  "targets": {
+    "t1": 1825,
+    "t2": 1850,
+    "t3": 1875,
+    "t4_trail": 1900
+  },
+  "stop_loss_price": 1770,
+  "intraday_target": 1815,
+  "eod_prediction": 1830,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market rally",
+    "Positive volume trends"
+  ],
+  "risk_factors": [
+    "Overbought RSI and Stochastic",
+    "High trailing PE ratio",
+    "Potential market sentiment shift"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91805 with sustained volume.",
+  "analysis": "Cochin Shipyard Limited is exhibiting strong bullish momentum, supported by a high ADX and positive MACD. While the stock is overbought, the current bull market environment suggests that this is a sign of strength rather than exhaustion. The risk of a pullback exists, but the potential for further gains outweighs the downside risk. A breakout above \u20b91805 could signal a continuation of the uptrend.",
+  "council_debate": {
+    "quant": "Cochin Shipyard Limited exhibits strong upward momentum as indicated by a MACD histogram of 11.84, a high ADX of 71.72 suggesting a robust trend, and a positive on-balance volume (OBV) confirming upward price movement. However, the high RSI of 71.79 and stochastic reading in the overbought zone indicate potential price exhaustion, warranting caution for any immediate bullish positions.",
+    "risk_manager": "In the current BLEED_HARVEST regime, the VIX at 17.14 indicates relatively low volatility, yet the PCR of 1.0 reflects a balanced market sentiment with a cautious outlook. Despite COCHIN SHIPYARD LIMITED showing strong technical indicators, the overbought conditions highlighted by its high RSI and MFI suggest potential downside risk, particularly in the context of broader market reluctance reflected in news sentiment and investor interest shifting towards foreign markets.",
+    "contrarian": "Buying Cochin Shipyard Limited at \u20b91797 is a terrible idea as the stock is currently overbought, with an RSI of 71.79 and a Stochastic Indicator in the overbought zone, indicating potential price corrections ahead. Additionally, despite strong recent price performance, the current trailing PE of 65.05 and a significant disparity from analyst targets suggest that the stock may be overvalued, making it a risky investment at this price point."
+  },
+  "_cached_at": 1778220346.54813,
+  "_cache_price": 1797.0,
+  "_cache_vol": 2.132510215439877
+}

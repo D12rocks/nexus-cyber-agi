@@ -1,0 +1,37 @@
+{
+  "symbol": "JBMA",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.65,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge with SuperTrend UP, but conflicting MACD and VWAP signals.",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 549.22,
+    "reasoning": "The current price is slightly above the EMA9, suggesting a potential dip to the EMA9 level for a better entry point."
+  },
+  "targets": {
+    "t1": 602.46,
+    "t2": 643.22,
+    "t3": 683.98,
+    "t4_trail": 724.74
+  },
+  "stop_loss_price": 500.56,
+  "intraday_target": 602.46,
+  "eod_prediction": 561.7,
+  "catalysts": [
+    "Electric bus market growth potential",
+    "Recent volume surge indicating interest"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Overbought MFI"
+  ],
+  "watch_condition": "Monitor for a dip to EMA9 or a breakout above R1.",
+  "analysis": "**Volume Surge**: The stock has experienced a significant volume surge, 3.07x the average, which is a primary signal for potential breakout. However, the volume health is cautionary, with recent volume only 45% of the 10-bar average.\n\n**Technical Indicators**: \n- **SuperTrend** is UP, indicating a bullish trend, but the MACD is neutral, and VWAP suggests sellers are dominant.\n- **RSI** is in the sweet spot at 52.7, indicating neither overbought nor oversold conditions.\n- **MFI** is overbought at 85, which could signal a potential pullback.\n\n**Fundamentals**: \n- **PE Ratios**: Trailing PE is high at 175.53, suggesting the stock might be overvalued compared to its earnings. Forward PE is more reasonable at 28.34.\n- **Debt**: The debt-to-equity ratio is high at 218.256, which is a concern for financial stability.\n- **Ownership**: Promoter ownership is strong at 83.01%, but institutional ownership is low at 1.53%.\n\n**Market Sentiment**: \n- **Social Chatter**: No significant retail chatter detected, which could mean the stock is not on the radar of retail investors yet.\n- **Broker Research**: Mixed insights with some positive outlooks on the electric bus market, which could benefit JBM Auto.\n\n**Conclusion**: While the volume surge and SuperTrend UP are promising, conflicting signals from MACD and VWAP, along with high debt levels, suggest caution. The stock is worth watching for a better entry point on a dip or a confirmed breakout above resistance levels.",
+  "_cached_at": 1775214375.226281,
+  "_cache_price": 561.7000122070312,
+  "_cache_vol": 3.0743227480081767
+}

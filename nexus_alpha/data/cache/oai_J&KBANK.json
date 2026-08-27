@@ -1,0 +1,44 @@
+{
+  "symbol": "J&K Bank Ltd.",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "MACD bullish crossover, ADX strong, RSI overbought",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 143.5,
+    "reasoning": "The stock is in a strong upward momentum with significant volume support, indicating a potential breakout above resistance levels."
+  },
+  "targets": {
+    "t1": 148.0,
+    "t2": 152.0,
+    "t3": 157.0,
+    "t4_trail": 160.0
+  },
+  "stop_loss_price": 137.0,
+  "intraday_target": 145.0,
+  "eod_prediction": 150.0,
+  "catalysts": [
+    "Increased institutional interest",
+    "Strong quarterly earnings report",
+    "Positive macroeconomic indicators"
+  ],
+  "risk_factors": [
+    "Market volatility due to geopolitical tensions",
+    "Potential interest rate hikes",
+    "Retail investor churn"
+  ],
+  "watch_condition": "Monitor for any signs of volume drop or bearish reversal patterns.",
+  "analysis": "J&K Bank Ltd. is showing strong bullish momentum supported by technical indicators such as a MACD bullish crossover and a strong ADX. Despite the RSI indicating overbought conditions, the current bull market suggests this is a sign of strength. The stock is poised for a breakout, and buying on breakout levels could yield favorable returns. However, investors should remain cautious of market volatility and set appropriate stop-loss levels to mitigate risks.",
+  "council_debate": {
+    "quant": "J&K Bank's current price momentum is strong, with an RSI of 68, indicating it is nearing overbought territory, yet it continues to show robust upward price movement supported by a significant volume surge ratio of over 2, suggesting increased investor interest and confidence. Additionally, the strong ADX of 33.88 confirms the momentum's strength, while positive indicators such as the Chaikin oscillator and the EMA positioning imply sustained bullish sentiment in the stock.",
+    "risk_manager": "In the current sideways market regime and with a VIX of 17.16, J&K Bank's technical indicators suggest a strong upward trend accompanied by healthy volume, yet the market's overall bearish sentiment, as reflected by the recent decline in major indices like the Sensex, presents considerable downside risk. Additionally, while institutional interest is increasing, the ownership churn among retail investors indicates potential volatility, and any negative macroeconomic news could further exacerbate the stock's vulnerability.",
+    "contrarian": "Buying J&K Bank Ltd. at the current price of \u20b9141.44 is a poor decision, as the stock is showing signs of being overbought with an RSI close to 68 and stochastic indicators indicating it is in an overbought zone. Furthermore, the lack of significant volume support and the recent \"buy exhaustion\" signal raise concerns that any positive momentum may be short-lived, making this a risky time to invest."
+  },
+  "_cached_at": 1778214933.774987,
+  "_cache_price": 141.44000244140625,
+  "_cache_vol": 2.012995951795413
+}

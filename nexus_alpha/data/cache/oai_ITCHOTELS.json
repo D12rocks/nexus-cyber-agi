@@ -1,0 +1,37 @@
+{
+  "symbol": "ITCHOTELS",
+  "action": "WATCH",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 147.1,
+    "reasoning": "Current price is at a resistance level with bearish divergence in OBV, indicating potential weakness."
+  },
+  "targets": {
+    "t1": 155.16,
+    "t2": 163.22,
+    "t3": 171.28,
+    "t4_trail": 179.34
+  },
+  "stop_loss_price": 135.01,
+  "intraday_target": 150,
+  "eod_prediction": 145,
+  "catalysts": [
+    "Market sentiment shifts",
+    "Sector recovery signs"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Weak consumer spending"
+  ],
+  "watch_condition": "Monitor for bullish signals or volume increase above 1.5x average.",
+  "analysis": "The stock is currently in a downtrend with bearish signals dominating. Although volume is strong, the lack of bullish indicators suggests caution before entering.",
+  "_cached_at": 1775544843.9527192,
+  "_cache_price": 147.10000610351562,
+  "_cache_vol": 3.5421993928935653
+}

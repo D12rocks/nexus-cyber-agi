@@ -1,0 +1,78 @@
+# ============================================================
+# SECRETS & CREDENTIALS - NEVER COMMIT THESE
+# ============================================================
+.env
+.env.*
+!.env.example
+access_token.txt
+*.pem
+*.key
+
+# ============================================================
+# LIVE TRADING DATA & STATE FILES
+# ============================================================
+nexus_state.json
+nexus_pro_state.json
+nexus_trade_history.json
+nexus_trade_journal.json
+nexus_trades_v4.csv
+nexus_journal.csv
+nexus_mythos_memory.json
+nexus_learning_weights.json
+super_executor_state.json
+super_executor_journal.csv
+nutana_alpha_report.json
+nutana_alpha_report_v2.json
+agent_research.json
+
+# ============================================================
+# LOGS
+# ============================================================
+*.log
+backend.log
+frontend.log
+executor.log
+researcher.log
+researcher_new.log
+nutana_cron.log
+
+# ============================================================
+# PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ============================================================
+# NODE / FRONTEND
+# ============================================================
+node_modules/
+.next/
+out/
+*.local
+
+# ============================================================
+# MACOS
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ============================================================
+# SCRATCH & TEMP
+# ============================================================
+scratch/
+# yfinance cache
+.yf_cache/
+.claude/
+.vscode/
+.nexus_last_uuid
+.nexus_session_stats

@@ -1,0 +1,38 @@
+{
+  "symbol": "TITAGARH",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with bullish technicals",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 711.55,
+    "reasoning": "The stock is experiencing a significant volume breakout, with a 29.16x average volume surge, indicating strong buying interest. The SuperTrend is up, and the VWAP is above, suggesting buyers are in control. The RSI is in a favorable range, and the stock has outperformed the NIFTY over the past five days. Institutional and promoter ownership is solid, and broker consensus is a strong buy, with a target price significantly higher than the current price."
+  },
+  "targets": {
+    "t1": 745.89,
+    "t2": 780.23,
+    "t3": 814.57,
+    "t4_trail": 848.91
+  },
+  "stop_loss_price": 660.04,
+  "intraday_target": 745.89,
+  "eod_prediction": 780.23,
+  "catalysts": [
+    "Approval for shipyard expansion",
+    "Strong broker recommendations",
+    "Recent stake increases by institutional investors"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Overbought stochastic indicator"
+  ],
+  "watch_condition": "Monitor for any reversal signals or volume exhaustion",
+  "analysis": "**Volume Surge:** The primary signal is a massive volume surge at 29.16x the average, indicating strong market interest and potential for a breakout. \n\n**Retail Chatter:** There's a noticeable increase in retail chatter on platforms like X and Reddit, focusing on recent approvals and expansions, which could drive further interest.\n\n**Institutional Activity:** Recent stake increases by institutional investors and promoters suggest confidence in the company's future prospects.\n\n**Broker Research:** Multiple brokers, including Jefferies and Motilal Oswal, have issued strong buy recommendations, with target prices significantly above the current market price.\n\n**Fundamentals:** While the trailing PE is high, the forward PE suggests expected earnings growth. The debt-to-equity ratio is manageable, and the company has a healthy profit margin.\n\n**Technical Indicators:** The SuperTrend is up, and the VWAP indicates buyers are in control. The RSI is in a favorable range, though the stochastic indicator is overbought, warranting caution.\n\n**Conclusion:** Given the strong volume breakout, bullish technical indicators, and positive broker and institutional sentiment, a buy decision is warranted with a close watch on any reversal signals.",
+  "_cached_at": 1775623208.1802828,
+  "_cache_price": 711.5499877929688,
+  "_cache_vol": 29.159190928848258
+}

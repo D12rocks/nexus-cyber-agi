@@ -1,0 +1,44 @@
+{
+  "symbol": "LATENTVIEW",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.78,
+  "signals_aligned": 3,
+  "momentum_status": "Rising",
+  "indicator_confluence": "RSI and OBV confirm bullish momentum",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 450.75,
+    "reasoning": "The stock is showing strong momentum characteristics with volume confirmation, suggesting a breakout opportunity."
+  },
+  "targets": {
+    "t1": 470.0,
+    "t2": 485.0,
+    "t3": 500.0,
+    "t4_trail": 515.0
+  },
+  "stop_loss_price": 435.0,
+  "intraday_target": 460.0,
+  "eod_prediction": 475.0,
+  "catalysts": [
+    "Strong market rally",
+    "Positive investor sentiment",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "Potential overvaluation",
+    "Market volatility",
+    "Profit-taking pressures"
+  ],
+  "watch_condition": "Monitor for breakout above 450.75 with sustained volume",
+  "analysis": "Latent View Analytics Ltd is demonstrating strong bullish momentum with a rising RSI and volume surge, indicating potential for further price appreciation. Despite concerns of overvaluation, the current bull market environment supports buying breakouts. Traders should be vigilant of any sudden negative catalysts and manage risks accordingly.",
+  "council_debate": {
+    "quant": "LATENT VIEW ANALYTICS LTD shows strong momentum characteristics, with an RSI of 63.46 indicating an upward bias while remaining below overbought levels. The stock's volume surge ratio of 2.02 and positive On-Balance Volume (OBV) confirm bullish investor interest, suggestive of sustained upward price movement in the near term.",
+    "risk_manager": "In the current sideways market regime with a VIX of approximately 18.73, indicating a moderate level of volatility, there's a balanced risk environment; however, traders should remain cautious of any sudden negative catalysts. Stocks like Latent View Analytics, which show overbought signals and a weak trend strength, could be susceptible to pullbacks, necessitating vigilant risk management practices.",
+    "contrarian": "Despite the recent uptick in price, Latent View Analytics Ltd is trading at a significant premium with a trailing P/E ratio of 34.12, suggesting it may be overvalued compared to its earnings. Additionally, the stock's RSI of 63.46 indicates that it is nearing overbought territory, coupled with profit-taking pressures indicated by an \"exhaustion\" signal, which could lead to a pullback in the near term as investors reassess the high entry point."
+  },
+  "_cached_at": 1779256081.269878,
+  "_cache_price": 327.25,
+  "_cache_vol": 2.0205658012609575
+}

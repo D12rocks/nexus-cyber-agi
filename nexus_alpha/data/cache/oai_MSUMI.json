@@ -1,0 +1,44 @@
+{
+  "symbol": "MSUMI",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI above 60, ADX above 25, Chaikin oscillator positive",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 43.0,
+    "reasoning": "The stock is showing strong momentum and is likely to break out above its recent resistance levels."
+  },
+  "targets": {
+    "t1": 45.0,
+    "t2": 47.5,
+    "t3": 50.0,
+    "t4_trail": 52.0
+  },
+  "stop_loss_price": 40.0,
+  "intraday_target": 44.5,
+  "eod_prediction": 46.0,
+  "catalysts": [
+    "Strong market rally",
+    "Increased volume participation",
+    "Positive technical indicators"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "High P/E ratio",
+    "Economic uncertainties"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b943.00 with sustained volume",
+  "analysis": "Motherson Sumi (MSUMI) is currently in a strong upward trend, supported by technical indicators such as RSI, ADX, and Chaikin oscillator. Despite being near its 52-week high, the overall market conditions and momentum suggest a potential breakout. The risk is mitigated by setting a stop loss at \u20b940.00, while targets are set to capitalize on the bullish momentum.",
+  "council_debate": {
+    "quant": "MOTHERSON SUMI WRNG IND L (MSUMI) is currently exhibiting strong upward momentum, as indicated by its RSI of 62.14 and a price firmly above its 20-day SMA, signaling continued buying interest. Additionally, the substantial volume surge ratio of 2.32 suggests increased participation in the stock, supporting the bullish trend as indicated by the ADX of 27.36 and confirmed by the positive Chaikin oscillator.",
+    "risk_manager": "In a sideways market characterized by a VIX of 17.62 and a put-call ratio of 1.0, the current risk landscape suggests a cautious approach to volatility, as options traders are not signaling extreme fear or greed. Given the mixed news regarding rising inflation risks and cautious outlooks in certain sectors like FMCG, investors should remain vigilant, particularly in the face of potential market corrections spurred by economic uncertainties.",
+    "contrarian": "Buying Motherson Sumi's stock (MSUMI) at its current price of \u20b941.97 is risky, as it is soaring close to its 52-week high of \u20b953.59 and is in overbought territory with an RSI of 62.14, indicating that further increases may be limited or lead to a correction. Additionally, the stock's elevated trailing P/E ratio of 44.14 suggests it is overvalued compared to its earnings, and recent bearish news flow further signals potential vulnerabilities in its performance ahead."
+  },
+  "_cached_at": 1777352410.756063,
+  "_cache_price": 41.970001220703125,
+  "_cache_vol": 2.3241553440207565
+}

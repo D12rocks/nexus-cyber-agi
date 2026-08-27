@@ -1,0 +1,38 @@
+{
+  "symbol": "JSWINFRA",
+  "action": "WATCH",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 235.15,
+    "reasoning": "Current market conditions are bearish, and while volume is high, the lack of bullish signals suggests waiting for a clearer reversal."
+  },
+  "targets": {
+    "t1": 244.63,
+    "t2": 254.11,
+    "t3": 263.6,
+    "t4_trail": 273.08
+  },
+  "stop_loss_price": 220.93,
+  "intraday_target": 240,
+  "eod_prediction": 230,
+  "catalysts": [
+    "Sector recovery",
+    "Potential government infrastructure spending"
+  ],
+  "risk_factors": [
+    "Market volatility",
+    "Sector downturn",
+    "High PE ratio"
+  ],
+  "watch_condition": "Monitor for bullish signals or a breakout above \u20b9240",
+  "analysis": "JSW Infrastructure is currently in a downtrend with weak bullish signals. The high volume indicates interest, but the lack of confirmation from other indicators suggests caution.",
+  "_cached_at": 1775456804.7436469,
+  "_cache_price": 235.14999389648438,
+  "_cache_vol": 1.7559831397835652
+}

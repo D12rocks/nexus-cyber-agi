@@ -1,0 +1,34 @@
+{
+  "symbol": "MEDANTA",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 1000.4,
+    "reasoning": "Current price is at resistance; waiting for a dip could provide a better entry."
+  },
+  "targets": {
+    "t1": 1039.11,
+    "t2": 1077.81,
+    "t3": 1116.52,
+    "t4_trail": 1155.23
+  },
+  "stop_loss_price": 942.34,
+  "intraday_target": 1039.11,
+  "eod_prediction": 1000.4,
+  "catalysts": [],
+  "risk_factors": [
+    "Market volatility due to high VIX",
+    "Sector performance may impact stock movement"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "The stock shows strong volume but lacks sufficient bullish signals for a clear buy. Given the current market trend and resistance levels, it's prudent to watch for a better entry point.",
+  "_cached_at": 1775214495.5124109,
+  "_cache_price": 1000.4000244140625,
+  "_cache_vol": 2.1034156360106606
+}

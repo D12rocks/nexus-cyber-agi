@@ -1,0 +1,44 @@
+{
+  "symbol": "TEJASNET",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High RSI, Volume Surge, Bullish Trend",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 750.0,
+    "reasoning": "The stock is in a powerful bull rally, and overbought conditions indicate extreme strength. Buying on breakout aligns with the current market momentum."
+  },
+  "targets": {
+    "t1": 780.0,
+    "t2": 810.0,
+    "t3": 840.0,
+    "t4_trail": 860.0
+  },
+  "stop_loss_price": 720.0,
+  "intraday_target": 770.0,
+  "eod_prediction": 785.0,
+  "catalysts": [
+    "Strong market rally",
+    "High volume surge",
+    "Positive sector outlook"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "High debt-to-equity ratio",
+    "Potential market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above 750.0 with sustained volume.",
+  "analysis": "Tejas Networks Limited is exhibiting strong momentum in a bullish market environment. Despite overbought indicators, the current market rally suggests buying on breakout is a viable strategy. The risk is mitigated by setting a stop loss and monitoring for sustained volume.",
+  "council_debate": {
+    "quant": "Tejas Networks Limited exhibits strong momentum characterized by a high RSI of 76.63 and a significant volume surge ratio of 1.78, indicating robust buying interest in the stock. However, the stock is currently in the overbought zone, as suggested by both the RSI and Stochastic indicators, potentially signaling a nearing correction despite the prevailing upward trend.",
+    "risk_manager": "In the current sideways market regime characterized by a VIX of 16.71 and a PCR of 1.0, the downside risk appears manageable but requires vigilance, especially given the potential for sudden volatility shifts. Tejas Networks Limited, while showing strong trend indicators and bullish signals, exhibits signs of overbought conditions (with an RSI of 76.63), suggesting that investors should prepare for possible corrections in the near term, particularly as sentiment can quickly shift in a sideways market environment.",
+    "contrarian": "Buying Tejas Networks Limited (TEJASNET) right now is a terrible idea given its overbought conditions, as indicated by an RSI of 76.63 and a stochastic indicating overbought status, suggesting an impending correction. Additionally, the company's alarming debt-to-equity ratio of 142.52 and negative profit margins raise significant concerns about its financial stability and long-term growth potential, making this an ill-timed purchase."
+  },
+  "_cached_at": 1778212414.194834,
+  "_cache_price": 528.9000244140625,
+  "_cache_vol": 1.7841161217676103
+}

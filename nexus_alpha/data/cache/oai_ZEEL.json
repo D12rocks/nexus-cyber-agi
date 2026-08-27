@@ -1,0 +1,44 @@
+{
+  "symbol": "ZEEL",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX, Positive MACD, Above SMA and VWAP",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 94.5,
+    "reasoning": "The stock is showing strong momentum indicators with a bullish MACD and ADX, suggesting a breakout is imminent. The current market rally supports buying on strength."
+  },
+  "targets": {
+    "t1": 97.5,
+    "t2": 100.0,
+    "t3": 103.0,
+    "t4_trail": 105.0
+  },
+  "stop_loss_price": 89.0,
+  "intraday_target": 96.0,
+  "eod_prediction": 98.5,
+  "catalysts": [
+    "Strong market rally",
+    "Positive sector sentiment",
+    "Potential upcoming earnings report"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility",
+    "Overbought RSI"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b994.5 with sustained volume.",
+  "analysis": "Despite the overbought RSI, the strong ADX and MACD suggest continued upward momentum. The current bull market environment favors buying breakouts, and ZEEL's position above key moving averages supports a bullish outlook. However, caution is advised due to potential volatility and financial leverage risks.",
+  "council_debate": {
+    "quant": "ZEE Entertainment (ZEEL) is currently experiencing strong upward momentum, highlighted by an ADX value of nearly 50, indicating a robust trend strength, along with a bullish MACD histogram and a price situated well above its 20-day SMA. However, caution is warranted as the RSI is nearing overbought territory at 66, and recent volume shows only 47% of the 10-bar average, suggesting potential volatility ahead.",
+    "risk_manager": "In the current sideways market regime, with a VIX of approximately 17.5 and a PCR of 1.0, the likelihood of increased volatility remains moderate, suggesting potential downside risks if broader economic conditions deteriorate. Specifically, stocks like Zee Entertainment, while showing some bullish signals, could face headwinds given their recent negative performance relative to the 200-day moving average and high levels of market uncertainty reflected in its recent volume health indicators.",
+    "contrarian": "Buying ZEE Entertainment (ZEEL) at the current price of \u20b992.92 is unwise given that the stock is showing overbought signals, as indicated by its RSI of 66.11 and stochastic readings placing it in the overbought zone, suggesting that a price correction could be imminent. Additionally, with a high debt-to-equity ratio of 2.465, financial instability poses a significant risk, reflecting the company's heavy reliance on debt financing that could strain future performance."
+  },
+  "_cached_at": 1777435261.792566,
+  "_cache_price": 92.91999816894531,
+  "_cache_vol": 2.3517945067400223
+}

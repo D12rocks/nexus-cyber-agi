@@ -1,0 +1,37 @@
+{
+  "symbol": "HEG",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.7,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong bullish indicators but overbought RSI",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 655.95,
+    "reasoning": "Current price is at a high with RSI above 73, suggesting a potential pullback before a stronger entry."
+  },
+  "targets": {
+    "t1": 684.75,
+    "t2": 713.56,
+    "t3": 742.36,
+    "t4_trail": 771.16
+  },
+  "stop_loss_price": 612.74,
+  "intraday_target": 684.75,
+  "eod_prediction": 713.56,
+  "catalysts": [
+    "Strong volume confirmation",
+    "Positive sector performance"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Potential for profit-taking"
+  ],
+  "watch_condition": "Monitor for a dip or consolidation before entry.",
+  "analysis": "HEG shows strong bullish momentum with significant volume, but the high RSI indicates it may be overbought. A pullback could provide a better entry point.",
+  "_cached_at": 1776745002.379869,
+  "_cache_price": 655.9500122070312,
+  "_cache_vol": 3.9000945438544763
+}

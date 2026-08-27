@@ -1,0 +1,44 @@
+{
+  "symbol": "BANDHANBNK",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge, ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 200.5,
+    "reasoning": "The stock is in a strong bullish trend with momentum indicators aligning. A breakout above the current resistance level could lead to further gains."
+  },
+  "targets": {
+    "t1": 205.0,
+    "t2": 210.0,
+    "t3": 215.0,
+    "t4_trail": 220.0
+  },
+  "stop_loss_price": 190.0,
+  "intraday_target": 202.5,
+  "eod_prediction": 207.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive market sentiment",
+    "Bull market rally"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Potential sector earnings volatility",
+    "Market correction risk"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9200.5",
+  "analysis": "BANDHANBNK is exhibiting strong bullish momentum, supported by a high RSI and volume surge. Despite being overbought, the current bull market conditions favor buying breakouts. The stock is trading above its 20-day SMA, and a breakout above \u20b9200.5 could lead to further upside. However, caution is advised due to potential corrections and sector earnings volatility.",
+  "council_debate": {
+    "quant": "BANDHANBNK shows strong momentum characterized by an RSI of 73.06, indicating it is overbought, alongside a significant price increase that is above its 20-day simple moving average (SMA) of \u20b9170.88, suggesting a bullish trend. Additionally, the volume surge ratio of 7.26 coupled with a healthy OBV trend confirms upward price movement, reinforcing the strength of the current bullish momentum.",
+    "risk_manager": "Given the current market conditions characterized by a sideways regime and a VIX of 18.40, the potential for significant price movements in BANDHANBNK is limited, indicating a relatively stable trading environment. However, with the stock trading near its 52-week high and showing overbought indicators, including a high RSI and MFI, investors should be cautious of potential corrections, especially in light of recent earnings reports within the sector that demonstrate mixed performance.",
+    "contrarian": "Buying Bandhan Bank Limited at the current price of \u20b9198.47 is risky as its Relative Strength Index (RSI) is at an overbought level of 73.06, indicating that the stock may face a correction soon. Additionally, with the market consensus score being negative and the analyst target price falling below the current price at \u20b9175.67, there are significant indicators suggesting that the stock may not have much upside potential right now."
+  },
+  "_cached_at": 1777541300.28627,
+  "_cache_price": 198.47000122070312,
+  "_cache_vol": 7.2627759791396285
+}

@@ -1,0 +1,39 @@
+{
+  "symbol": "RHIM",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, SuperTrend UP, HMA UP",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 392.25,
+    "reasoning": "The stock exhibits a strong volume surge, aligning with a bullish SuperTrend and HMA. The immediate entry is supported by the current price action and technical indicators."
+  },
+  "targets": {
+    "t1": 410.03,
+    "t2": 427.81,
+    "t3": 445.59,
+    "t4_trail": 463.36
+  },
+  "stop_loss_price": 365.58,
+  "intraday_target": 410.03,
+  "eod_prediction": 427.81,
+  "catalysts": [
+    "Strong institutional and promoter ownership",
+    "Positive broker consensus and target price",
+    "Recent profit and revenue growth"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Debt to equity ratio is elevated",
+    "Market volatility due to geopolitical tensions"
+  ],
+  "watch_condition": "Monitor for any reversal signals or volume exhaustion",
+  "analysis": "**Volume Surge & Technicals:**\n- The primary signal is a significant volume surge at 2.52x the average, indicating strong market interest.\n- SuperTrend has flipped to UP, and HMA is also trending upwards, suggesting a bullish momentum.\n- RSI is in the sweet spot at 54.3, supporting further upward movement.\n\n**Fundamentals:**\n- Institutional ownership stands at 16.81%, with promoters holding a substantial 70.71%, indicating confidence in the company's prospects.\n- The broker consensus is a strong buy, with an analyst target price of \u20b9628.67, suggesting significant upside potential.\n- The trailing PE is high at 47.16, but the forward PE is more reasonable at 22.86, indicating expected earnings growth.\n- The debt to equity ratio is high at 10.315, which could pose a risk if not managed properly.\n\n**Market Sentiment & Chatter:**\n- There is a noticeable increase in retail chatter on platforms like X and Reddit, which often precedes price movements.\n- Recent news highlights positive earnings growth, with a 30% increase in Q3 profits, boosting investor confidence.\n\n**Conclusion:**\n- Given the strong volume breakout, bullish technical indicators, and positive fundamental outlook, a BUY action is recommended with immediate entry at the current price of \u20b9392.25.\n- The risk-reward ratio is acceptable at 1.5, with targets set based on ATR calculations. The stop loss is strategically placed to manage downside risk.",
+  "_cached_at": 1775621240.150958,
+  "_cache_price": 392.25,
+  "_cache_vol": 2.5205978576783963
+}

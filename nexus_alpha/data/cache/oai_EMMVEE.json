@@ -1,0 +1,44 @@
+{
+  "symbol": "EMMVEE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Bullish MACD, Volume Surge, Bullish OBV Divergence",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 265.0,
+    "reasoning": "The stock is trading above key moving averages and a breakout above \u20b9265.00 could signal further upside potential."
+  },
+  "targets": {
+    "t1": 275.0,
+    "t2": 285.0,
+    "t3": 295.0,
+    "t4_trail": 300.0
+  },
+  "stop_loss_price": 255.0,
+  "intraday_target": 270.0,
+  "eod_prediction": 280.0,
+  "catalysts": [
+    "Strong trend indicated by high ADX",
+    "Bullish divergence in OBV",
+    "Trading above 20-day SMA and VWAP"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Weak institutional ownership",
+    "Potential downward momentum from bearish stochastic"
+  ],
+  "watch_condition": "Monitor for sustained volume above average to confirm breakout strength.",
+  "analysis": "Despite recent declines, EMMVEE PHOTOVOLTAIC PWR shows strong bullish indicators with a high ADX and bullish OBV divergence. The stock is positioned for a potential breakout in a powerful bull market, making it a favorable buy opportunity. However, investors should remain cautious of financial instability and ensure volume supports the breakout.",
+  "council_debate": {
+    "quant": "The current momentum for EMMVEE PHOTOVOLTAIC PWR is characterized by a high ADX of 58.60, indicating a strong trend, along with a bullish divergence in the On-Balance Volume (OBV), suggesting potential upward movement despite a recent price decline. Furthermore, the stock is trading above the 20-day simple moving average (SMA) and the Volume-weighted Average Price (VWAP), which supports the likelihood of a rebound provided that the volume surge and other bullish indicators hold.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 18.18 and a put-call ratio of 1.0, overall market volatility is moderate, suggesting a balanced sentiment among traders. However, specific stocks like Edelweiss Financial have demonstrated sharp declines due to disappointing earnings reports, reflecting potential downside risks in individual stock performances amid an otherwise stable market environment.",
+    "contrarian": "Buying EMMVEE at the current price of \u20b9262.49 is risky given its recent significant decline of nearly 10%, coupled with a bearish stochastic signal indicating potential downward momentum. Additionally, the high debt-to-equity ratio of 214.9 and weak institutional ownership (only 11.97%) suggest underlying financial instability that could hinder future growth despite optimistic analyst ratings."
+  },
+  "_cached_at": 1777543663.434365,
+  "_cache_price": 262.489990234375,
+  "_cache_vol": 7.003943367961215
+}

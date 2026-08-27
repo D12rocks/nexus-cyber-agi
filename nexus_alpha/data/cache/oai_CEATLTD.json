@@ -1,0 +1,42 @@
+{
+  "symbol": "CEAT",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.55,
+  "signals_aligned": 2,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Bearish MACD, Bearish EMA, Bullish OBV Divergence",
+  "risk_reward_ratio": 0.8,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 3400,
+    "reasoning": "Awaiting confirmation of reversal signals or a dip to a stronger support level."
+  },
+  "targets": {
+    "t1": 3576,
+    "t2": 3650,
+    "t3": 3750,
+    "t4_trail": 3868
+  },
+  "stop_loss_price": 3350,
+  "intraday_target": 3500,
+  "eod_prediction": 3480,
+  "catalysts": [
+    "Potential reversal in broader market sentiment",
+    "Upcoming earnings report"
+  ],
+  "risk_factors": [
+    "High VIX indicating market volatility",
+    "Bearish sentiment in the broader market"
+  ],
+  "watch_condition": "Monitor for a bullish reversal signal or a breakout above \u20b93576.",
+  "analysis": "CEAT Limited is currently in a downtrend with bearish technical indicators, including a MACD and EMA crossover. Despite the broader bull market, the stock faces significant resistance levels and a high VIX, suggesting caution. The stock's RSI is not in the oversold territory, indicating limited immediate upside potential. However, a bullish divergence in OBV suggests underlying buying interest, warranting a watchful approach for potential reversal signals.",
+  "council_debate": {
+    "quant": "CEAT Limited is currently experiencing a moderate downward trend, as indicated by a bearish MACD and EMA crossover, with strong resistance levels around \u20b93576 and \u20b93868. Despite a significant volume surge and a bullish divergence on the On-Balance Volume (OBV), the stock's oversold RSI and negative price movements suggest caution for momentum traders.",
+    "risk_manager": "Given the current market context of a \"TRENDING_DOWN\" regime, coupled with a relatively high VIX of 18.49 and a put-call ratio (PCR) of 1.0 indicating bearish sentiment, the downside risk for CEAT stock appears significant. Recent earnings reports show a decline in profitability for the company, alongside a broader market trend of declining stock values, suggesting that investors should exercise caution and consider selling rather than buying at this juncture.",
+    "contrarian": "Buying CEAT Limited at \u20b93447.5 is a terrible idea given the recent price decline of nearly 5% and its current RSI of 43.99, indicating the stock is neither overbought nor oversold, but lacks upward momentum. Furthermore, the weakness in technical indicators like a bearish EMA cross, decreasing supertrend value, and a market that is characterized as \"MODERATE\" with volatility, suggests that the potential for further declines outweighs any possible upside in the near term."
+  },
+  "_cached_at": 1777538801.4213572,
+  "_cache_price": 3447.5,
+  "_cache_vol": 11.131266662344139
+}

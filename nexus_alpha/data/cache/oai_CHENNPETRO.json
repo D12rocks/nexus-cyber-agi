@@ -1,0 +1,44 @@
+{
+  "symbol": "CHENNPETRO",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong MACD, ADX, and volume surge ratio",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1125,
+    "reasoning": "The stock is in a strong uptrend with robust momentum indicators. Buying on breakout aligns with the current bull market conditions."
+  },
+  "targets": {
+    "t1": 1150,
+    "t2": 1175,
+    "t3": 1200,
+    "t4_trail": 1225
+  },
+  "stop_loss_price": 1100,
+  "intraday_target": 1135,
+  "eod_prediction": 1160,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential profit-taking",
+    "Sector volatility",
+    "Global economic uncertainties"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b91125 with sustained volume.",
+  "analysis": "CHENNPETRO is exhibiting strong bullish momentum, supported by key technical indicators such as MACD and ADX. Despite the contrarian view highlighting overbought conditions, the current bull market environment suggests that these conditions are indicative of strength rather than vulnerability. The stock's price action, supported by a healthy volume surge, suggests a continuation of the upward trend. Investors should consider buying on breakout above \u20b91125, with a focus on maintaining a disciplined stop-loss strategy to mitigate potential risks.",
+  "council_debate": {
+    "quant": "CHENNPETRO currently exhibits strong momentum, as indicated by its RSI of 62.30 and a healthy volume surge ratio of 2.35, signaling robust buyer interest. Additionally, the stock's price is comfortably above key moving averages, and with an ADX of 31.48 indicating a strong trend, upward price movement is likely to continue.",
+    "risk_manager": "In a sideways market with moderate volatility (VIX at 18.18) and a PCR of 1.0, the downside risk for stocks like Chennai Petroleum Corporation Ltd. is heightened due to potential profit-taking from overbought conditions and a weakening fundamental sentiment, evidenced by bearish news surrounding key sector players. The recent bearish trend in other stocks, such as Edelweiss Financial, exacerbates concerns, suggesting that investors should remain cautious as price action may be influenced by external economic factors and overall market sentiment.",
+    "contrarian": "Buying CHENNPETRO at \u20b91123 is a risky proposition given its current overbought condition, as indicated by an RSI of 62 and stochastic readings suggesting bearish momentum. Additionally, its high valuation metrics, such as a trailing P/E ratio of 5.41 and considerable debt to equity of 17.68, could signal vulnerability to market corrections and increased scrutiny from investors."
+  },
+  "_cached_at": 1777543507.577812,
+  "_cache_price": 1123.050048828125,
+  "_cache_vol": 2.346856151862746
+}

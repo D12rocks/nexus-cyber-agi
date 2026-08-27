@@ -1,0 +1,35 @@
+{
+  "symbol": "CEMINDIA",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 60,
+  "signals_aligned": 3,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Mixed",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 913.05,
+    "reasoning": "Given the current market conditions and the stock's overbought RSI, a dip entry would allow for a more favorable risk-reward setup."
+  },
+  "targets": {
+    "t1": 1013.15,
+    "t2": 1063.2,
+    "t3": 1113.25,
+    "t4_trail": 963.1
+  },
+  "stop_loss_price": 913.05,
+  "intraday_target": 1013.15,
+  "eod_prediction": 963.1,
+  "catalysts": [],
+  "risk_factors": [
+    "Low volume (0.5x avg)",
+    "High RSI (80) indicating potential overbought conditions",
+    "Exhausted volume health"
+  ],
+  "watch_condition": "Monitor for volume increase above 1.5x average to confirm bullish momentum",
+  "analysis": "The current volume at 0.5x average indicates a lack of strong buying interest despite the bullish signals from SuperTrend and EMA. The RSI at 80 suggests overbought conditions, which could lead to a pullback. The ADX at 73 indicates a strong trend, but the fading momentum suggests caution. Therefore, while the stock is technically strong, the low volume and high RSI necessitate a watchful approach rather than an aggressive buy.",
+  "_cached_at": 1778212429.351945,
+  "_cache_price": 963.0999755859375,
+  "_cache_vol": 0.4960990503059589
+}

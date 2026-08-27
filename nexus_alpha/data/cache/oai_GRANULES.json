@@ -1,0 +1,44 @@
+{
+  "symbol": "GRANULES",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI overbought, Bullish MACD cross, Strong ADX",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 780,
+    "reasoning": "The stock is in a strong upward trajectory with bullish indicators. Buying on breakout confirms continued momentum."
+  },
+  "targets": {
+    "t1": 800,
+    "t2": 820,
+    "t3": 840,
+    "t4_trail": 850
+  },
+  "stop_loss_price": 750,
+  "intraday_target": 790,
+  "eod_prediction": 795,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Institutional buying"
+  ],
+  "risk_factors": [
+    "Market volatility",
+    "Profit-taking at highs",
+    "Global economic uncertainties"
+  ],
+  "watch_condition": "Monitor for sustained volume above average",
+  "analysis": "Granules India Limited is exhibiting strong bullish momentum, supported by a bullish MACD cross and a high ADX, indicating a robust trend. Despite the overbought RSI, the current bull market conditions suggest that this is a sign of strength rather than a reversal signal. The stock is poised for a breakout, and buying at this juncture aligns with the market's bullish sentiment. However, caution is advised due to potential market volatility and profit-taking at highs.",
+  "council_debate": {
+    "quant": "Granules India Limited demonstrates strong momentum, as indicated by an RSI of 75.53 and a bullish MACD cross, suggesting that the stock is in an upward trajectory. With a volume surge ratio of 1.50 alongside an ADX of 73.56, the momentum is confirmed to be robust, although the stock is currently in an overbought condition, warranting caution for potential pullbacks.",
+    "risk_manager": "In the current market regime characterized as SIDEWAYS, the recent drop in major indices like Sensex and Nifty amidst a VIX of 19.34 suggests increasing volatility and potential downside risk, particularly for stocks with elevated RSI levels indicating overbought conditions, such as Granules India. Additionally, the presence of mixed news flow\u2014highlighting both bullish stock movements and overall market declines\u2014illustrates the complexity of navigating investments during a period of uncertainty and could lead to swift drawdowns if investor sentiment shifts further.",
+    "contrarian": "Buying Granules India Limited at \u20b9770 is a terrible idea due to its overbought conditions, with both the RSI and stochastic indicators signaling extreme overvaluation, suggesting a high probability of a price correction. Additionally, the stock is trading near its fifty-two week high, which raises the risk of a pullback as profit-taking could further exacerbate the downward pressure on its price."
+  },
+  "_cached_at": 1779251069.4403882,
+  "_cache_price": 770.0,
+  "_cache_vol": 1.4970358955615803
+}

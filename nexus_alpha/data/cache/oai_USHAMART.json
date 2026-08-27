@@ -1,0 +1,44 @@
+{
+  "symbol": "USHAMART.NS",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong alignment among ADX, MACD, and moving averages",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 485.5,
+    "reasoning": "The stock is in a strong upward momentum with robust technical indicators. Buying on breakout ensures entry at a confirmed upward trend."
+  },
+  "targets": {
+    "t1": 495.0,
+    "t2": 505.0,
+    "t3": 515.0,
+    "t4_trail": 520.0
+  },
+  "stop_loss_price": 470.0,
+  "intraday_target": 490.0,
+  "eod_prediction": 500.0,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market rally",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential sector volatility",
+    "Overbought conditions"
+  ],
+  "watch_condition": "Monitor for any sudden market sentiment changes or sector-specific news.",
+  "analysis": "Usha Martin Ltd. exhibits strong upward momentum supported by technical indicators such as ADX, MACD, and moving averages. Despite nearing overbought conditions, the current bull market environment suggests that overbought is a sign of strength. The stock's volume surge and positive OBV further confirm the upward trend. While external market factors and high debt levels pose risks, the overall setup favors a bullish outlook with a focus on buying breakouts.",
+  "council_debate": {
+    "quant": "Usha Martin Ltd. (USHAMART.NS) exhibits strong upward momentum, indicated by an RSI of 67.92 and a trend strength categorized as \"STRONG\" due to an ADX reading of 43.89, suggesting robust price movement. Coupled with a significant volume surge ratio of 2.04 and positive OBV confirming the upward trend, the stock presents a favorable environment for continued appreciation despite approaching overbought conditions as indicated by the stochastic oscillator.",
+    "risk_manager": "In a sideways market with a VIX at 17.11 and a PCR of 1.0, indicating a neutral market sentiment, Usha Martin Ltd's share price shows strong momentum and technical indicators suggesting an upward trend; however, the recent drop in other bank stocks and the controversial HDFC Bank news could signal potential volatility and downside risk for the broader market. Additionally, the company's RSI nearing overbought territory and the given exhaustion signals necessitate caution, implying that while Usha Martin exhibits strong performance, profit-taking could be prudent in light of external pressures that may impact overall confidence in the sector.",
+    "contrarian": "Buying Usha Martin Ltd. (USHAMART) at \u20b9481.20 may be a terrible idea given its overbought condition, with an RSI of 67.92 and stochastics indicating a near-term exhaustion in buying momentum, leading to potential price corrections. Furthermore, the high debt-to-equity ratio of 6.92 raises concerns about the company's financial stability, which could pose significant risks if market conditions shift or if the sector experiences a downturn."
+  },
+  "_cached_at": 1778223072.751651,
+  "_cache_price": 481.20001220703125,
+  "_cache_vol": 2.0391176331152345
+}

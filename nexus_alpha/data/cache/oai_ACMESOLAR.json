@@ -1,0 +1,40 @@
+{
+  "symbol": "ACMESOLAR",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Volume surge, SuperTrend up, VWAP above",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 278.6,
+    "reasoning": "The stock is showing a strong volume breakout with a 3.92x average volume, indicating significant buying interest. The SuperTrend is up, and the VWAP is above, suggesting buyers are in control. The RSI is in a favorable range, and the stock is outperforming the NIFTY over the past 5 days."
+  },
+  "targets": {
+    "t1": 293.96,
+    "t2": 309.32,
+    "t3": 324.68,
+    "t4_trail": 340.04
+  },
+  "stop_loss_price": 255.56,
+  "intraday_target": 293.96,
+  "eod_prediction": 309.32,
+  "catalysts": [
+    "Strong volume breakout",
+    "Positive broker consensus",
+    "Institutional interest",
+    "Sectoral strength in utilities"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Overbought stochastic",
+    "Market trending down"
+  ],
+  "watch_condition": "Monitor for any reversal signals or volume exhaustion",
+  "analysis": "ACME Solar Holdings Ltd is currently positioned as a strong buy due to a confluence of technical and fundamental factors. The stock has experienced a significant volume surge, nearly 4 times its average, which is a primary signal for a potential breakout. The SuperTrend indicator is positive, and the VWAP is above, indicating that buyers are in control. The stock is also outperforming the NIFTY index, adding to its bullish sentiment.\n\nFrom a fundamental perspective, the stock has a trailing PE of 34.61 and a forward PE of 26.99, suggesting potential growth. The price-to-book ratio stands at 3.51, which is reasonable given the sector. However, the high debt-to-equity ratio of 271.78 is a concern, although it is somewhat mitigated by the strong promoter ownership of 83.53% and institutional ownership of 7.80%.\n\nBroker consensus is strong, with a target price of \u20b9325.56, aligning with the technical targets derived from the ATR. Recent broker research and social media chatter have been positive, further supporting the bullish case.\n\nIn conclusion, despite the broader market trending down, ACME Solar's technical indicators, volume breakout, and positive broker sentiment make it a compelling buy. However, investors should be cautious of the high debt levels and monitor for any signs of reversal or volume exhaustion.",
+  "_cached_at": 1775449453.6615849,
+  "_cache_price": 278.6000061035156,
+  "_cache_vol": 3.9243661532979415
+}

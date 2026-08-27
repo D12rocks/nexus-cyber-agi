@@ -1,0 +1,44 @@
+{
+  "symbol": "NEWGEN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.78,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong ADX and Chaikin Oscillator alignment with bullish RSI and stochastics.",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 512.5,
+    "reasoning": "The stock is exhibiting strong momentum with a bullish stochastic crossover and increasing volume, suggesting a breakout above current resistance levels."
+  },
+  "targets": {
+    "t1": 556.67,
+    "t2": 605.33,
+    "t3": 650.0,
+    "t4_trail": 675.0
+  },
+  "stop_loss_price": 490.0,
+  "intraday_target": 525.0,
+  "eod_prediction": 530.0,
+  "catalysts": [
+    "Strong market rally",
+    "Increasing volume",
+    "Bullish technical indicators"
+  ],
+  "risk_factors": [
+    "Proximity to fifty-two week high",
+    "High GARCH volatility",
+    "Potential market volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9512.5 with sustained volume.",
+  "analysis": "NEWGEN Software Tech Ltd is currently in a strong bullish phase, supported by robust technical indicators and market conditions. Despite being in the overbought zone, the overall market rally and strong momentum suggest potential for further gains. A breakout above \u20b9512.5 could lead to significant price appreciation towards the identified targets.",
+  "council_debate": {
+    "quant": "NEWGEN Software Tech Ltd is currently exhibiting strong momentum, as evidenced by a robust RSI of 61.86 and a bullish stochastic crossover, indicating continued upward pressure. The increasing volume, highlighted by a volume surge ratio of 1.45 and a healthy OBV trend, further supports the bullish momentum, suggesting potential for further price appreciation towards resistance levels at \u20b9556.67 and \u20b9605.33.",
+    "risk_manager": "In a sideways market with the VIX at 18.18 and a put-call ratio of 1.0, downside risk appears moderate but is underscored by a mixed sentiment stemming from recent news, such as the 10% drop in Edelweiss Financial shares, indicating potential volatility in individual stocks. Investors should remain cautious, especially given the high GARCH volatility percentage and the stock's proximity to its fifty-two week high, which may pose a risk of retraction following the current surge in Newgen Software\u2019s share price.",
+    "contrarian": "Buying NEWGEN Software Tech Ltd at \u20b9508.0 is ill-advised given its current status in the overbought zone, as indicated by a high RSI of 61.86 and a Money Flow Index (MFI) of 81.12, suggesting the stock may soon correct. Additionally, the stock is trading significantly above its 20-day simple moving average (SMA) of \u20b9466.64, indicating that current prices may not be sustainable, potentially leading to a sharp decline."
+  },
+  "_cached_at": 1777543353.6306188,
+  "_cache_price": 508.0,
+  "_cache_vol": 1.4456332701578594
+}

@@ -1,0 +1,72 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  --nexus-bg: #050505;
+  --nexus-text: #ffffff;
+  --nexus-glow: #00ff88;
+  --nexus-red: #ff3333;
+  --nexus-cyan: #00ffff;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.glass {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.01);
+}
+
+.glow-green {
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.15), inset 0 0 10px rgba(0, 255, 136, 0.05);
+  border-color: rgba(0, 255, 136, 0.2);
+}
+
+.glow-red {
+  box-shadow: 0 0 25px rgba(255, 51, 51, 0.15), inset 0 0 10px rgba(255, 51, 51, 0.05);
+  border-color: rgba(255, 51, 51, 0.2);
+}
+
+.cognitive-stream {
+  background: linear-gradient(180deg, rgba(0, 255, 136, 0.02) 0%, rgba(0,0,0,0) 100%);
+  border-top: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 136, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 136, 0.6);
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

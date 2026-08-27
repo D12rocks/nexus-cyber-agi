@@ -1,0 +1,44 @@
+{
+  "symbol": "PIRAMALFIN",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 2015.0,
+    "reasoning": "The stock is showing strong momentum indicators with a bullish MACD and volume surge, suggesting potential for further gains. Buying on breakout aligns with the current bull market conditions."
+  },
+  "targets": {
+    "t1": 2050.0,
+    "t2": 2075.0,
+    "t3": 2100.0,
+    "t4_trail": 2125.0
+  },
+  "stop_loss_price": 1980.0,
+  "intraday_target": 2040.0,
+  "eod_prediction": 2065.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive sector outlook",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential profit-taking",
+    "Global market volatility",
+    "Foreign outflows from Indian shares"
+  ],
+  "watch_condition": "Monitor for sustained volume and price action above \u20b92015.0",
+  "analysis": "Piramal Finance Limited is currently exhibiting strong bullish momentum, supported by a high RSI and significant volume surge. Despite overbought conditions, the ongoing bull rally suggests that these are signs of strength. The stock is positioned for a breakout, with potential upside targets set at \u20b92050.0 and beyond. However, caution is advised due to potential profit-taking and global market volatility.",
+  "council_debate": {
+    "quant": "Piramal Finance Limited is exhibiting strong momentum indicators, evidenced by its high RSI of 70.84 and a significant volume surge ratio of 21.65, indicating robust buying interest and potential for further upward movement. With the price currently above key moving averages and a bullish MACD histogram, the momentum trend appears favorable for continued gains, despite overbought conditions as indicated by the stochastic oscillator and MFI.",
+    "risk_manager": "In the current market regime characterized as SIDEWAYS, the presence of a moderate VIX of 17.39 and a PCR of 1.0 indicates a balanced sentiment among investors, suggesting caution amidst potential volatility. Additionally, with foreign outflows from Indian shares peaking and several stocks displaying overbought conditions, including Piramal Finance, there is increased downside risk as profit-taking could occur if bullish momentum falters.",
+    "contrarian": "Buying Piramal Finance Limited (PIRAMALFIN) at the current price of \u20b92010.0 is a poor decision, as the stock is in an overbought condition with an RSI of 70.84, suggesting a potential price correction ahead. Additionally, its significant trading volume surge and proximity to its 52-week high of \u20b92073.2 indicate a potential exhaustion of buying momentum, making it susceptible to a downward pullback."
+  },
+  "_cached_at": 1777452935.44485,
+  "_cache_price": 2010.0,
+  "_cache_vol": 21.654095717916736
+}

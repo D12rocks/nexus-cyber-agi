@@ -1,0 +1,44 @@
+{
+  "symbol": "SAPPHIRE",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, MACD, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 195.0,
+    "reasoning": "The stock is showing strong momentum with a bullish MACD and volume surge. Despite being overbought, the bull market context suggests further upside potential."
+  },
+  "targets": {
+    "t1": 200.0,
+    "t2": 205.0,
+    "t3": 210.0,
+    "t4_trail": 215.0
+  },
+  "stop_loss_price": 188.0,
+  "intraday_target": 198.0,
+  "eod_prediction": 202.0,
+  "catalysts": [
+    "Bull market rally",
+    "Strong sector performance",
+    "Positive earnings outlook"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Macroeconomic pressures",
+    "Earnings volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9195.00 with sustained volume.",
+  "analysis": "Sapphire Foods India Ltd is currently in a strong upward trend, supported by bullish technical indicators. Despite the overbought RSI, the ongoing bull market suggests that this is a sign of strength rather than a reversal. The stock is poised for a breakout, and investors should consider buying on a confirmed move above \u20b9195.00, with a stop loss set at \u20b9188.00 to manage downside risk. The potential for further gains is supported by the current market rally and sector strength.",
+  "council_debate": {
+    "quant": "Sapphire Foods India Ltd is currently demonstrating strong upward momentum, as indicated by notable indicators like the rising MACD histogram, a healthy volume surge with a ratio of 16.54, and a bullish Chaikin oscillator. However, with an RSI of 65.54 and being in the overbought territory, caution is warranted as price appreciation may face short-term resistance.",
+    "risk_manager": "In the current sideways market regime, characterized by a VIX of 17.39 and a put/call ratio of 1.0, there is a notable degree of uncertainty surrounding market movements, particularly in the wake of significant foreign outflows from Indian shares and the upcoming tech earnings reports. While individual stocks like Sapphire Foods are experiencing short-term rallies, overall market sentiment suggests potential downside risks could arise from macroeconomic pressures and earnings volatility, warranting cautious positioning for investors.",
+    "contrarian": "Buying SAPPHIRE Foods India Ltd at \u20b9193.49 is a poor decision given its current overbought status, with an RSI of 65.54 and an MFI of 87.78, indicating that the stock price may be unsustainably high and likely to correct. Additionally, the company's high debt-to-equity ratio of 99.23 raises concerns about its financial stability and ability to manage obligations, suggesting that investor confidence may wane in the near future."
+  },
+  "_cached_at": 1777453025.824679,
+  "_cache_price": 193.49000549316406,
+  "_cache_vol": 16.535580301416047
+}

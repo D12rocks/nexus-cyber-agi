@@ -1,0 +1,34 @@
+{
+  "symbol": "IEX",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 4,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Mixed signals with some bullish indicators but conflicting volume behavior.",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 126.45,
+    "reasoning": "Current price is at ideal entry, but volume confirmation is needed for a strong bullish move."
+  },
+  "targets": {
+    "t1": 130.48,
+    "t2": 134.51,
+    "t3": 138.54,
+    "t4_trail": 142.56
+  },
+  "stop_loss_price": 120.41,
+  "intraday_target": 130.48,
+  "eod_prediction": 128.0,
+  "catalysts": [],
+  "risk_factors": [
+    "Market volatility due to sideways regime",
+    "Potential for false breakout given low ADX"
+  ],
+  "watch_condition": "Monitor for increased volume and bullish confirmation before entry.",
+  "analysis": "IEX shows a mixed setup with some bullish indicators like SuperTrend and EMA alignment, but the volume behavior is conflicting. Given the sideways market regime, it\u2019s prudent to watch for a clearer entry signal.",
+  "_cached_at": 1777004752.0503712,
+  "_cache_price": 126.44999694824219,
+  "_cache_vol": 5.066629464966584
+}

@@ -1,0 +1,37 @@
+{
+  "symbol": "JKTYRE",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 0,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 433.85,
+    "reasoning": "Current price is at resistance levels, waiting for a dip could provide a better entry."
+  },
+  "targets": {
+    "t1": 453.65,
+    "t2": 473.46,
+    "t3": 493.26,
+    "t4_trail": 513.06
+  },
+  "stop_loss_price": 404.14,
+  "intraday_target": 453.65,
+  "eod_prediction": 440,
+  "catalysts": [
+    "Strong volume indicating interest",
+    "Sector performance improving"
+  ],
+  "risk_factors": [
+    "High D/E ratio",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "While JK Tyre shows strong volume, the lack of bullish signals and the current market regime suggest caution. A dip towards support could present a more favorable entry.",
+  "_cached_at": 1775622589.902637,
+  "_cache_price": 433.8500061035156,
+  "_cache_vol": 4.50499156555358
+}

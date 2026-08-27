@@ -1,0 +1,44 @@
+{
+  "symbol": "VIJAYA",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, ADX, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1278.5,
+    "reasoning": "The stock is in a strong uptrend with significant buying pressure. Entering on a breakout above the current resistance level aligns with the ongoing bullish momentum."
+  },
+  "targets": {
+    "t1": 1300.0,
+    "t2": 1325.0,
+    "t3": 1350.0,
+    "t4_trail": 1375.0
+  },
+  "stop_loss_price": 1250.0,
+  "intraday_target": 1290.0,
+  "eod_prediction": 1310.0,
+  "catalysts": [
+    "Strong quarterly earnings report",
+    "Positive industry news",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "Potential market correction",
+    "High RSI indicating overbought conditions",
+    "Geopolitical tensions affecting market sentiment"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or weakening momentum.",
+  "analysis": "Despite the overbought RSI, the strong ADX and volume surge indicate a robust uptrend. In a powerful bull rally, overbought conditions can signal strength rather than weakness. The stock is poised for further gains, especially if it breaks above the current resistance level. However, caution is advised with a set stop-loss to mitigate potential downside risks.",
+  "council_debate": {
+    "quant": "The strong momentum for VIJAYA, indicated by an RSI of 90.53 and a bullish ADX of 69.19, suggests that the stock is in an overbought territory but remains within a robust uptrend. Coupled with a significant volume surge ratio of 7.97 and a confirmed upward on-balance volume (OBV), this reflects ongoing buying pressure, although caution is advised due to the overbought conditions indicated by both RSI and MFI readings exceeding 90.",
+    "risk_manager": "In the current sideways market regime, the relatively stable VIX at 17.18 and a put-call ratio (PCR) of 1.0 suggest a balanced sentiment among investors, indicating that neither bullish nor bearish sentiment dominates. However, the high RSI (90.53) and overbought conditions in Vijaya Diagnostic's stock, compounded by an upcoming correction signal, point to a potential downside risk, emphasizing the importance of cautious positioning amid a rally-driven market environment.",
+    "contrarian": "Buying VIJAYA Diagnostics at \u20b91274.20 is a poor decision given its extremely high RSI of 90.53, signaling it is significantly overbought, which often precedes a price correction. Furthermore, the stock is trading well above its 20-day simple moving average and near its 52-week high, making it vulnerable to a pullback as investor enthusiasm wanes."
+  },
+  "_cached_at": 1778225455.9608488,
+  "_cache_price": 1274.199951171875,
+  "_cache_vol": 7.974198326933993
+}

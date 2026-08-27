@@ -1,0 +1,39 @@
+{
+  "symbol": "EIDPARRY",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 7,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge, bullish technicals, and institutional interest",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 877.75,
+    "reasoning": "The stock is experiencing a significant volume surge, indicating strong institutional buying interest. The technical indicators are bullish, and the stock is outperforming the NIFTY index. The immediate entry is supported by the current bullish momentum and volume health."
+  },
+  "targets": {
+    "t1": 905.6,
+    "t2": 933.44,
+    "t3": 961.29,
+    "t4_trail": 989.14
+  },
+  "stop_loss_price": 835.98,
+  "intraday_target": 905.6,
+  "eod_prediction": 933.44,
+  "catalysts": [
+    "Strong volume surge indicating institutional buying",
+    "Bullish technical indicators",
+    "Outperformance against NIFTY",
+    "Positive broker research insights"
+  ],
+  "risk_factors": [
+    "Potential market volatility due to sideways regime",
+    "High debt-to-equity ratio"
+  ],
+  "watch_condition": "Monitor for any sudden reversal in volume or technical indicators",
+  "analysis": "**EID Parry (India) Ltd. Analysis**\n\n**1. Expected Target Price:**\n   - Analyst target price is \u20b91355, significantly higher than the current price, indicating potential upside.\n   - ATR-based targets: T1 at \u20b9905.60, T2 at \u20b9933.44, T3 at \u20b9961.29, and T4_trail at \u20b9989.14.\n\n**2. Retail Chatter & Institutional Catalysts:**\n   - No significant retail chatter, but institutional buying is evident from the volume surge (3.86x average).\n   - Recent news highlights increased institutional interest in similar sector stocks.\n\n**3. Volume Buildup:**\n   - Volume is 3.86 times the average, indicating aggressive institutional buying.\n   - No signs of volume exhaustion, supporting a bullish outlook.\n\n**4. Stake Increases:**\n   - Institutional ownership at 21.30% and promoter ownership at 48.02% provide a stable shareholder base.\n\n**5. Broker Research Insights:**\n   - Positive insights from Motilal Oswal and HDFC Securities, indicating a favorable outlook.\n\n**6. Fundamental Overview:**\n   - PE Ratio: Trailing PE at 13.14 and Forward PE at 11.57, suggesting the stock is reasonably valued.\n   - Price to Book: 1.80, indicating a fair valuation.\n   - Profit Margins: 3.17%, showing profitability.\n   - Debt to Equity: 18.388, which is relatively high and a potential risk factor.\n\n**Conclusion:**\nEID Parry (India) Ltd. presents a compelling buy opportunity due to its strong volume surge, bullish technical indicators, and institutional interest. The stock's fundamentals are solid, with a reasonable valuation and profitability. However, the high debt-to-equity ratio is a risk factor to monitor. Immediate entry is recommended to capitalize on the current momentum, with a stop loss at \u20b9835.98 to manage downside risk.",
+  "_cached_at": 1776935699.416262,
+  "_cache_price": 877.75,
+  "_cache_vol": 3.8572352979423528
+}

@@ -1,0 +1,34 @@
+{
+  "symbol": "JYOTICNC",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.6,
+  "signals_aligned": 0,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.3,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 762.75,
+    "reasoning": "Current price is at a resistance level, waiting for a dip could provide a better entry."
+  },
+  "targets": {
+    "t1": 803.01,
+    "t2": 843.26,
+    "t3": 883.52,
+    "t4_trail": 923.78
+  },
+  "stop_loss_price": 702.36,
+  "intraday_target": 803.01,
+  "eod_prediction": 762.75,
+  "catalysts": [],
+  "risk_factors": [
+    "Market volatility due to ranging conditions",
+    "Potential reversal at resistance levels"
+  ],
+  "watch_condition": "Monitor for bullish signals to confirm entry",
+  "analysis": "The stock shows strong volume but lacks sufficient bullish signals for a clear buy. Given the current resistance and fading momentum, it's prudent to watch for a better entry point.",
+  "_cached_at": 1776762235.9458408,
+  "_cache_price": 762.75,
+  "_cache_vol": 6.641668071815276
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "TENNIND",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong alignment between MACD, ADX, and Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 625.0,
+    "reasoning": "The stock is in a strong upward trend with indicators suggesting continued momentum. Entering on a breakout ensures alignment with the prevailing bullish sentiment."
+  },
+  "targets": {
+    "t1": 640.0,
+    "t2": 655.0,
+    "t3": 670.0,
+    "t4_trail": 680.0
+  },
+  "stop_loss_price": 610.0,
+  "intraday_target": 635.0,
+  "eod_prediction": 645.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings report",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential market volatility",
+    "Overbought technical indicators"
+  ],
+  "watch_condition": "Monitor for any signs of reversal or significant market news that could impact sentiment.",
+  "analysis": "TENNIND is exhibiting strong bullish momentum supported by key technical indicators such as a high ADX and bullish MACD. Despite the overbought conditions, the current bull market environment suggests that these are signs of strength rather than caution. The stock's price is significantly above the 20-day SMA, indicating sustained buying interest. However, investors should remain vigilant of broader market conditions and any potential shifts in sentiment.",
+  "council_debate": {
+    "quant": "The strong upward momentum for TENNIND is supported by a high ADX of 33.16 alongside strong positive indicators such as a price significantly above the 20-day SMA and a bullish MACD histogram, suggesting sustained buying interest. Additionally, with a high volume surge ratio of 20.71 and an overbought MFI at 94.71, there's robust confirmation of current upward price movement, although caution is warranted due to potential overextension.",
+    "risk_manager": "In the current sideways market regime, the VIX at 18.4 suggests relatively low volatility, but the PCR of 1.0 indicates a balanced outlook between bullish and bearish sentiments, which may lead to increased downside risk should market sentiment shift unexpectedly. Given the mixed news flow around various stocks, including the drop of HUL and Force Motors, investors should exercise caution, particularly with TENNECO CLEAN AIR INDIA (TENNIND), which, despite its recent price increase and strong trend signals, may face volatility if broader market conditions deteriorate.",
+    "contrarian": "Buying TENNECO CLEAN AIR INDIA L (TENNIND) at its current price of \u20b9619.80 is risky due to its overbought condition, as indicated by an RSI of 66.67 and an MFI of 94.71, suggesting potential price retracement. Additionally, a significant reliance on volume surges and an elevated debt-to-equity ratio of 2.447 raises concerns about sustainability and market volatility, which could adversely impact future performance."
+  },
+  "_cached_at": 1777541197.8171,
+  "_cache_price": 619.7999877929688,
+  "_cache_vol": 20.706068983565554
+}

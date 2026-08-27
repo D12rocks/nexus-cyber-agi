@@ -1,0 +1,39 @@
+{
+  "symbol": "ARE&M",
+  "action": "WATCH",
+  "sentiment": "NEUTRAL",
+  "confidence_score": 0.7,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong bullish indicators but overbought RSI",
+  "risk_reward_ratio": 1.4,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 898.7,
+    "reasoning": "Current price is at a high with RSI at 74, suggesting a potential pullback before a more favorable entry."
+  },
+  "targets": {
+    "t1": 933.96,
+    "t2": 969.21,
+    "t3": 1004.47,
+    "t4_trail": 1039.73
+  },
+  "stop_loss_price": 845.81,
+  "intraday_target": 933.96,
+  "eod_prediction": 969.21,
+  "catalysts": [
+    "Strong volume confirmation",
+    "Positive sector performance",
+    "Recent bullish momentum"
+  ],
+  "risk_factors": [
+    "High RSI indicating overbought conditions",
+    "Potential profit-taking",
+    "Market volatility"
+  ],
+  "watch_condition": "Monitor for a dip to enter at a better price",
+  "analysis": "The stock shows strong bullish signals with significant volume, but the high RSI indicates it may be overbought. A pullback could provide a better entry point.",
+  "_cached_at": 1776852240.8569138,
+  "_cache_price": 898.7000122070312,
+  "_cache_vol": 42.411100635272255
+}

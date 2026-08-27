@@ -1,0 +1,35 @@
+{
+  "symbol": "PGEL",
+  "action": "WATCH",
+  "sentiment": "BEARISH",
+  "confidence_score": 0.6,
+  "signals_aligned": 1,
+  "momentum_status": "Fading",
+  "indicator_confluence": "Weak",
+  "risk_reward_ratio": 1.2,
+  "entry": {
+    "timing": "on_dip",
+    "ideal_entry": 439.85,
+    "reasoning": "Current market conditions are bearish, and while volume is high, the lack of bullish signals suggests caution."
+  },
+  "targets": {
+    "t1": 468.81,
+    "t2": 497.78,
+    "t3": 526.74,
+    "t4_trail": 555.71
+  },
+  "stop_loss_price": 396.4,
+  "intraday_target": 468.81,
+  "eod_prediction": 439.85,
+  "catalysts": [],
+  "risk_factors": [
+    "High PE ratio indicating overvaluation",
+    "Weak sector performance",
+    "High volatility (VIX at 26.2)"
+  ],
+  "watch_condition": "Monitor for bullish signals or a reversal pattern before considering entry.",
+  "analysis": "PGEL is currently in a downtrend with weak bullish signals. The high volume indicates interest, but the overall bearish sentiment and lack of confirmation suggest waiting for a clearer entry point.",
+  "_cached_at": 1775456018.6446579,
+  "_cache_price": 439.8500061035156,
+  "_cache_vol": 2.547280109039469
+}

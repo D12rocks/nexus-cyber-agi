@@ -1,0 +1,44 @@
+{
+  "symbol": "SBFC",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Bullish MACD, Strong Volume",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 102.5,
+    "reasoning": "The stock is showing strong bullish momentum with a high ADX and MACD, suggesting a breakout potential. Entering on a breakout above recent highs aligns with the current bull market conditions."
+  },
+  "targets": {
+    "t1": 105.0,
+    "t2": 110.0,
+    "t3": 115.0,
+    "t4_trail": 120.0
+  },
+  "stop_loss_price": 97.5,
+  "intraday_target": 104.0,
+  "eod_prediction": 107.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive macroeconomic indicators",
+    "Increased institutional buying"
+  ],
+  "risk_factors": [
+    "High debt-to-equity ratio",
+    "Potential interest rate hikes",
+    "Sector-specific earnings concerns"
+  ],
+  "watch_condition": "Monitor for any reversal signals or significant changes in market sentiment.",
+  "analysis": "SBFC Finance Limited is currently in a strong bullish trend, supported by technical indicators such as a high ADX and bullish MACD. Despite the high debt-to-equity ratio, the overall market conditions favor buying breakouts in a bull rally. The stock's momentum and volume suggest further upside potential, making it a suitable candidate for a breakout trade.",
+  "council_debate": {
+    "quant": "SBFC Finance Limited is currently demonstrating strong bullish momentum, as indicated by its high ADX of 54.42, confirming a strong trend, along with a MACD indicating bullish conditions. The significant volume surge ratio of 2.60 and an RSI of 66.97 further support the momentum, suggesting continued upward potential in the stock's price.",
+    "risk_manager": "In a sideways market environment, characterized by a VIX of 17.18 and a put-call ratio of 1.0, there is an elevated risk of market volatility as investor sentiment remains neutral, potentially leading to sudden price swings. While small and mid-cap stocks are experiencing rallies, caution is warranted given the mixed signals in recent news, including muted earnings forecasts in certain sectors, which may exacerbate downside risks for individual stocks amidst a lack of clear directional momentum.",
+    "contrarian": "Buying SBFC Finance Limited at \u20b9100 may not be prudent given its high debt-to-equity ratio of 192.25, indicating substantial financial leverage that could pose risks if interest rates rise or economic conditions falter. Additionally, despite recent bullish signals, the price is significantly above its 20-day SMA (\u20b995.11), suggesting a potential overvaluation and risk of a correction, especially with sentiment now pivoting towards caution in the financial sector."
+  },
+  "_cached_at": 1778225634.618717,
+  "_cache_price": 100.0,
+  "_cache_vol": 2.604990531795071
+}

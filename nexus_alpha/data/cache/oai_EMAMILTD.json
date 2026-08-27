@@ -1,0 +1,38 @@
+{
+  "symbol": "EMAMILTD",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 5,
+  "momentum_status": "Rising",
+  "indicator_confluence": "Strong volume surge with bullish technicals",
+  "risk_reward_ratio": 1.5,
+  "entry": {
+    "timing": "immediate",
+    "ideal_entry": 456.45,
+    "reasoning": "The stock is showing a strong volume surge at 2.76x average, indicating aggressive institutional buying. The bullish technical indicators, including a positive SuperTrend and VWAP above the price, suggest buyers are in control. The stock's fundamentals, with a strong broker consensus and a target price significantly above the current level, further support a buy decision."
+  },
+  "targets": {
+    "t1": 470.65,
+    "t2": 484.85,
+    "t3": 499.05,
+    "t4_trail": 513.25
+  },
+  "stop_loss_price": 435.15,
+  "intraday_target": 470.65,
+  "eod_prediction": 484.85,
+  "catalysts": [
+    "Strong institutional buying",
+    "Positive broker consensus",
+    "Bullish technical indicators"
+  ],
+  "risk_factors": [
+    "High RSI indicating potential overbought conditions",
+    "Declining volume bars"
+  ],
+  "watch_condition": "Monitor for any reversal signals or significant news updates.",
+  "analysis": "**Volume Surge & Technicals:**\n- The primary signal is a significant volume surge at 2.76x the average, suggesting strong institutional interest.\n- Technical indicators are bullish, with the SuperTrend in an upward direction and VWAP indicating buyers' control.\n- The RSI is slightly high at 66, but not in the overbought territory, allowing room for further upside.\n\n**Fundamentals:**\n- Emami Limited has a trailing PE of 25.12 and a forward PE of 22.38, indicating reasonable valuation levels.\n- The company has a strong promoter ownership of 56.97% and institutional ownership of 30.67%, reflecting confidence from major stakeholders.\n- Profit margins are healthy at 20.81%, and the debt-to-equity ratio is manageable at 2.457.\n\n**Broker Research & Stake Changes:**\n- Broker consensus is a strong buy, with a target price of \u20b9607.087, significantly above the current price.\n- Recent broker reports from HDFC Securities and ICICI Direct highlight positive quarterly results and future growth prospects.\n\n**Market Sentiment & News:**\n- While there is no major retail chatter, the stock's performance is supported by institutional buying and positive broker sentiment.\n- Recent news highlights the company's strong quarterly results, which could act as a catalyst for further price appreciation.\n\n**Conclusion:**\n- Given the strong volume signal, bullish technicals, and supportive fundamentals, a buy decision is recommended with a target range of \u20b9470.65 to \u20b9513.25. The risk-reward ratio is favorable at 1.5, and the stop-loss is set at \u20b9435.15 to manage downside risk.",
+  "_cached_at": 1776831009.2502148,
+  "_cache_price": 456.45001220703125,
+  "_cache_vol": 2.7565011168875397
+}

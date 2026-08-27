@@ -1,0 +1,44 @@
+{
+  "symbol": "COHANCE LIFESCIENCES LTD",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 4,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "High ADX, Volume Surge, Positive Chaikin Oscillator",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 485.0,
+    "reasoning": "The stock is in a strong uptrend with high ADX and volume surge, indicating a potential breakout opportunity."
+  },
+  "targets": {
+    "t1": 500.0,
+    "t2": 520.0,
+    "t3": 540.0,
+    "t4_trail": 550.0
+  },
+  "stop_loss_price": 460.0,
+  "intraday_target": 495.0,
+  "eod_prediction": 510.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook",
+    "Bull market conditions"
+  ],
+  "risk_factors": [
+    "Overbought RSI",
+    "Potential market correction",
+    "High volatility"
+  ],
+  "watch_condition": "Monitor for breakout above \u20b9485 with sustained volume.",
+  "analysis": "COHANCE LIFESCIENCES LTD is exhibiting strong bullish momentum, supported by high ADX and volume surge. Despite being in the overbought zone, the current bull market conditions favor buying breakouts. The stock's price action above its 20-day SMA and positive momentum indicators suggest further upside potential. However, investors should remain cautious of potential corrections and manage risk with a stop-loss strategy.",
+  "council_debate": {
+    "quant": "COHANCE LIFESCIENCES LTD is exhibiting strong momentum as indicated by its high ADX of 73, suggesting a robust trend, coupled with price activity significantly above its 20-day SMA and a bullish MACD histogram. Additionally, the RSI near 74 and the overbought stochastic suggest the potential for continued upward movement, although caution is advised due to elevated risk levels indicated by both the RSI and the high volume surge ratio.",
+    "risk_manager": "In the current SIDEWAYS market regime, with a VIX of 18.40 indicating moderate volatility, investors need to be cautious about potential downside risks, particularly as many stocks are showing overbought conditions. The mixed signals from recent earnings reports and the market's volatility underscore the importance of thorough analysis before making buy or sell decisions.",
+    "contrarian": "Despite current strong momentum indicators, COHANCE LIFESCIENCES LTD is at a precariously high price of \u20b9483.5, significantly above its 20-day simple moving average of \u20b9369.40, indicating potential overvaluation. Furthermore, with an RSI of 74.12 and the stock classified in the overbought zone, a correction could be imminent, making now a risky time to invest."
+  },
+  "_cached_at": 1777541255.061121,
+  "_cache_price": 483.5,
+  "_cache_vol": 2.8946168375896844
+}

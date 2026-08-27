@@ -1,0 +1,44 @@
+{
+  "symbol": "ANURAS",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.85,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "Strong upward momentum with volume confirmation",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1375.0,
+    "reasoning": "The stock is showing strong momentum and is positioned above key moving averages, indicating a potential breakout opportunity."
+  },
+  "targets": {
+    "t1": 1400.0,
+    "t2": 1450.0,
+    "t3": 1500.0,
+    "t4_trail": 1550.0
+  },
+  "stop_loss_price": 1320.0,
+  "intraday_target": 1385.0,
+  "eod_prediction": 1395.0,
+  "catalysts": [
+    "Strong technical indicators",
+    "Bull market conditions",
+    "Volume surge"
+  ],
+  "risk_factors": [
+    "High PE ratio",
+    "Potential market corrections",
+    "Mixed economic signals"
+  ],
+  "watch_condition": "Monitor for any signs of momentum fading or significant market corrections.",
+  "analysis": "Anupam Rasayan India Ltd (ANURAS) is currently exhibiting strong bullish momentum, supported by technical indicators and volume trends. Despite concerns about valuation, the overall market conditions and technical setup suggest a favorable environment for a breakout. The risk is mitigated by setting a stop loss and monitoring market conditions closely.",
+  "council_debate": {
+    "quant": "ANUPAM RASAYAN INDIA LTD (ANURAS) is exhibiting strong upward momentum, supported by a high ADX of 41.45 and confirming volume trends with a volume surge ratio of 2.69. The current price of \u20b91364.80 is positioned well above key moving averages (SMA 20 at \u20b91320.71 and EMA 9 at \u20b91347.47), indicating sustained bullish momentum and a favorable risk-reward setup for potential upward price movement toward resistance levels.",
+    "risk_manager": "In the current sideways market regime, with the VIX at 16.71 indicating moderate volatility and a put-call ratio (PCR) of 1.0 suggesting balanced sentiment, downside risk appears manageable. However, the mixed economic signals from company earnings reports and varying bullish indicators may lead to temporary fluctuations, highlighting the need for vigilant monitoring of potential downturns in momentum, particularly for stocks like Anupam Rasayan India Ltd., which, despite showing strong technical indicators, is experiencing a slight price decline.",
+    "contrarian": "Buying Anupam Rasayan India Ltd (ANURAS) at the current price of \u20b91364.80 is unwise given its high trailing PE ratio of 88.97 and forward PE of 62.69, suggesting that the stock is overvalued compared to its earnings potential. Additionally, with a lack of significant volume momentum despite a strong price performance, along with potential analyst target estimates significantly lower at \u20b9976.43, an investment now carries considerable downside risk in the face of possible market corrections."
+  },
+  "_cached_at": 1778212478.388726,
+  "_cache_price": 1364.800048828125,
+  "_cache_vol": 2.694110493665625
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "WELCORP",
+  "action": "BUY",
+  "sentiment": "BULLISH",
+  "confidence_score": 0.75,
+  "signals_aligned": 3,
+  "momentum_status": "Accelerating",
+  "indicator_confluence": "RSI, ADX, Volume Surge",
+  "risk_reward_ratio": 2.5,
+  "entry": {
+    "timing": "on_breakout",
+    "ideal_entry": 1265.0,
+    "reasoning": "The stock is in a strong uptrend with robust momentum indicators. Despite being overbought, the bull market context suggests further upside potential."
+  },
+  "targets": {
+    "t1": 1300.0,
+    "t2": 1350.0,
+    "t3": 1400.0,
+    "t4_trail": 1450.0
+  },
+  "stop_loss_price": 1200.0,
+  "intraday_target": 1280.0,
+  "eod_prediction": 1320.0,
+  "catalysts": [
+    "Strong sector performance",
+    "Positive earnings outlook",
+    "Bull market momentum"
+  ],
+  "risk_factors": [
+    "Overbought conditions",
+    "Potential market correction",
+    "Sector volatility"
+  ],
+  "watch_condition": "Monitor for sustained volume and price action above \u20b91265.0",
+  "analysis": "Welspun Corp Limited (WELCORP) is exhibiting strong momentum with an RSI of 89.92 and ADX of 86.08, indicating a powerful trend. Despite overbought conditions, the current bull market environment supports further gains. The stock's trading above key moving averages and volume surges suggest a continuation of the upward trajectory. However, investors should remain vigilant of potential pullbacks and adjust positions accordingly.",
+  "council_debate": {
+    "quant": "WELSPUN CORP LIMITED (WELCORP) displays robust momentum indicators, highlighted by an RSI of 89.92, suggesting the stock is significantly overbought, and an ADX of 86.08 indicating a strong trending environment. The combination of high volume surges and the price's consistent trading above both the VWAP and VAMA support an upward trajectory, despite the potential signals of exhaustion evident in the overbought conditions.",
+    "risk_manager": "In a sideways market with a VIX of 18.18, suggesting subdued volatility and uncertainty, the current economic landscape reflects mixed signals, as evidenced by fluctuating stock performances such as the recent 10% drop in Edelweiss Financial due to declining profits. With the Put-Call Ratio at 1.0 indicating a balanced sentiment, investors should remain cautious about potential downside risks, especially in high-stakes sectors like basic materials, where stocks such as Welspun Corp are exhibiting signs of overbought conditions and facing valuation pressures.",
+    "contrarian": "Buying Welspun Corp Limited (WELCORP) at \u20b91265.0 is a terrible idea due to its extremely high RSI of 89.92, indicating the stock is significantly overbought and ripe for a correction. Additionally, the current price is trading well above its 20-day simple moving average (SMA) of \u20b91058.82, suggesting that a pullback is imminent as the stock struggles to maintain its momentum in a potentially weakening market."
+  },
+  "_cached_at": 1777543373.988729,
+  "_cache_price": 1265.0,
+  "_cache_vol": 2.1637022338874314
+}
